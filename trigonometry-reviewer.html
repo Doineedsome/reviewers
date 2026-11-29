@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A chapter-by-chapter guide to trig functions, identities, graphs, inverse trig and logarithms." />
+  <meta name="theme-color" content="#172033" />
+  <title>Trigonometry &amp; Precalculus | Reviewer Hub</title>
+
+  <!-- MathJax Configuration for rendering LaTeX equations -->
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        processEscapes: true
+      },
+      options: {
+        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+      }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <style>
+:root{color-scheme:light;--accent:#7357e8;--wash:#f0edff;--ink:#172033;--muted:#6b778c;--line:#e5e9f0;--paper:#fff;--canvas:#f5f7fb;--shadow:0 14px 40px rgba(24,38,65,.07);--radius:17px}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}body{margin:0;background:var(--canvas);color:var(--ink);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}a{color:var(--accent);text-underline-offset:3px}button,input{font:inherit}header{position:relative;isolation:isolate;overflow:hidden;padding:clamp(3.3rem,8vw,6rem) 1.25rem clamp(2.8rem,6vw,4.3rem);text-align:center;color:#fff;background:radial-gradient(ellipse at 15% 0%,#ffffff1a,transparent 40%),linear-gradient(135deg,#111a2f 0%,#202c49 65%,var(--accent) 160%)}header:after{content:"";position:absolute;z-index:-1;width:420px;height:420px;border:1px solid #ffffff17;border-radius:50%;right:-150px;top:-230px;box-shadow:0 0 0 38px #ffffff08,0 0 0 78px #ffffff06}header h1{margin:.7rem auto .75rem;max-width:950px;font-size:clamp(2rem,5vw,3.65rem);line-height:1.08;letter-spacing:-.045em;color:#fff}header p{max-width:740px;margin:.7rem auto 0;color:#d9e1f1;font-size:clamp(.95rem,1.5vw,1.1rem)}.eyebrow{font-size:.7rem;letter-spacing:.16em;font-weight:800;color:#d6def0;text-transform:uppercase}.hero-mark{display:inline-flex;align-items:center;gap:.55rem;padding:.38rem .75rem;border:1px solid #ffffff30;border-radius:999px;background:#ffffff12}.hero-mark i{width:7px;height:7px;border-radius:50%;background:#9ee8d9}.reading-progress{position:fixed;inset:0 0 auto;z-index:120;height:3px}.reading-progress span{display:block;width:0;height:100%;background:var(--accent);transition:width .08s linear}.sitebar{position:sticky;top:3px;z-index:80;display:flex;align-items:center;gap:.7rem;padding:.62rem max(1rem,calc((100vw - 1100px)/2));border-bottom:1px solid #e1e6ef;background:#fffffff0;backdrop-filter:blur(15px)}.back-home,.print-action,.clear-search{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);text-decoration:none;font-size:.83rem;font-weight:700;white-space:nowrap;padding:.53rem .75rem;transition:transform .18s,border-color .18s,background .18s}.back-home:hover,.print-action:hover,.clear-search:hover{transform:translateY(-1px);border-color:var(--accent);background:var(--wash)}.search-wrap{position:relative;display:flex;align-items:center;gap:.45rem;max-width:460px;flex:1;margin:auto}.search-wrap input{width:100%;min-width:90px;padding:.59rem .75rem .59rem 2.15rem;border:1px solid var(--line);border-radius:10px;background:#f8f9fc;outline:none}.search-wrap input:focus{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 15%,transparent)}.search-icon{position:absolute;left:.77rem;color:#8792a6;pointer-events:none}.clear-search{padding:.55rem .65rem;font-size:.78rem}.clear-search:disabled{opacity:.45;cursor:default;transform:none}.search-status{max-width:1100px;min-height:1.2rem;margin:.25rem auto 0;padding:0 1.25rem;color:var(--muted);font-size:.8rem}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}main,.container{max-width:1100px;margin:1.35rem auto 4rem;padding:0 1.25rem}.container{padding-top:.5rem}.toc-box,nav.toc{margin:1.4rem 0 2rem;padding:1.2rem 1.35rem;border:1px solid var(--line);border-radius:var(--radius);background:var(--paper);box-shadow:var(--shadow)}.toc-box>strong,nav.toc h2{display:block;margin:0 0 .7rem;color:var(--ink);font-size:1rem}nav.toc h2{border:0;padding:0}.toc-grid,nav.toc ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.35rem 1.2rem;margin:.5rem 0 0;padding-left:1.2rem;font-size:.88rem}.toc-grid a,nav.toc a{color:var(--accent);font-weight:600;text-decoration:none}.toc-grid a:hover,nav.toc a:hover{text-decoration:underline}.term-banner{display:flex;align-items:center;justify-content:space-between;gap:.55rem 1rem;flex-wrap:wrap;margin:2.15rem 0 1rem;padding:1.1rem 1.35rem;border-radius:var(--radius);background:linear-gradient(115deg,var(--accent),color-mix(in srgb,var(--accent) 70%,#111a2f));color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--accent) 13%,transparent)}.term-banner h2{margin:0;color:inherit;font-size:clamp(1rem,2vw,1.25rem);line-height:1.35}.term-banner span{font-size:.78rem;color:#ffffffd9;font-weight:650}.term-banner.t2,.term-banner.dg{background:linear-gradient(115deg,#117a74,#155c73)}.term-banner.t3,.term-banner.sm{background:linear-gradient(115deg,#6551ce,#443a91)}.term-banner.ms,.term-banner.au{background:linear-gradient(115deg,#ad6817,#76511d)}.term-banner.qz{background:linear-gradient(115deg,#202c43,#384762)}.term-banner.ex{background:linear-gradient(115deg,#2858aa,#3c79bf)}.module,.quiz-card,.chapter{margin:0 0 1rem;padding:clamp(1rem,3vw,1.55rem);border:1px solid var(--line);border-radius:var(--radius);background:var(--paper);box-shadow:0 7px 25px #18264109}.module:hover{box-shadow:var(--shadow)}.module-header{display:flex;align-items:flex-start;justify-content:space-between;gap:.5rem 1rem;flex-wrap:wrap;margin-bottom:.95rem;padding-bottom:.75rem;border-bottom:1px solid var(--line)}.module-header h3{margin:0;color:var(--ink);font-size:clamp(1.05rem,2vw,1.23rem);line-height:1.4;letter-spacing:-.02em}.week-tag,.tag{display:inline-flex;align-items:center;border-radius:999px;padding:.24rem .62rem;background:var(--wash);color:var(--accent);font-size:.72rem;font-weight:800}.week-tag.t2,.tag.dg{background:#e9f6f4;color:#117a74}.week-tag.t3,.tag.sm{background:#f0edff;color:#6551ce}.week-tag.ms,.tag.au{background:#fff4df;color:#9a6418}h2{color:var(--ink)}h4{margin:1.35rem 0 .5rem;padding-left:.7rem;border-left:3px solid var(--accent);font-size:1rem;line-height:1.42;color:#23304a}.module h4:first-child{margin-top:.45rem}p{margin:.55rem 0 .85rem}ul,ol{margin:.4rem 0 .9rem;padding-left:1.3rem}li{margin:.23rem 0}.callout,.formula-box,.math-block,.example,.example-box,.diagram-box{margin:.9rem 0;padding:.95rem 1.05rem;border:1px solid var(--line);border-radius:12px;background:#f9faff}.callout{font-size:.93rem}.callout-title,.example-head,.example-box .box-title{display:block;margin-bottom:.3rem;font-weight:800}.callout.formula,.callout.key,.formula-box{background:var(--wash);border-color:color-mix(in srgb,var(--accent) 18%,white)}.callout.tip{background:#eef9f5;border-color:#cceadd}.callout.warn,.note-box{background:#fff6ed;border-color:#f3d7b8}.callout.marisci,.callout.note{background:#fff8e9;border-color:#efdfb2}.example,.example-box{border-left:3px solid var(--accent)}.diagram-box{text-align:center}.diagram-box svg{max-width:100%;height:auto}.diagram-caption{margin-top:.35rem;color:var(--muted);font-size:.79rem;font-weight:650}.math,.chem{font-family:"Cambria Math","STIX Two Math",Georgia,serif}.math-block,.formula-box{text-align:center;overflow-x:auto;font-size:1rem}.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .15em;font-size:.92em;line-height:1.15}.frac .num{border-bottom:1.5px solid currentColor;padding:0 .25em 1px}.frac .den{padding:1px .25em 0}.sqrt{display:inline-block;border-top:1.5px solid currentColor;padding:0 2px;margin-left:1px}.seg{text-decoration:overline;text-decoration-thickness:1.5px}code{padding:.1rem .34rem;border-radius:5px;background:#eef1f6;color:#202b40;font:.88em ui-monospace,SFMono-Regular,Consolas,monospace}table{width:100%;border-collapse:collapse;margin:.9rem 0;font-size:.88rem}th,td{border:1px solid var(--line);padding:.58rem .68rem;text-align:left;vertical-align:top}th{background:#f2f4f9;color:#25324b;font-weight:750}tr:nth-child(even) td{background:#fafbfe}.center-table th,.center-table td{text-align:center}.table-wrap{max-width:100%;overflow-x:auto;margin:.9rem 0}.two-col{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));align-items:start;gap:.9rem;margin:.8rem 0}.two-col>*{min-width:0}.quiz-card{padding:1.05rem 1.15rem}.quiz-q{margin-bottom:.6rem;font-weight:750}.options{display:grid;gap:.4rem;margin-bottom:.65rem}.options label{display:flex;align-items:flex-start;gap:.5rem;padding:.5rem .65rem;border:1px solid var(--line);border-radius:9px;background:white;cursor:pointer}.options label:hover{background:var(--wash);border-color:color-mix(in srgb,var(--accent) 30%,white)}.options input{margin-top:.35rem;accent-color:var(--accent)}.sol-btn,.check-all-btn,.decoder-row button{border:0;border-radius:9px;padding:.52rem .82rem;background:#202c43;color:#fff;font-size:.83rem;font-weight:750;transition:transform .15s,opacity .15s}.sol-btn:hover,.check-all-btn:hover,.decoder-row button:hover{transform:translateY(-1px);opacity:.9}.check-all-btn{background:var(--accent);padding:.63rem .95rem}.sol-box{display:none;margin-top:.7rem;padding:.78rem .95rem;border:1px solid #cde8d9;border-radius:9px;background:#f0faf4;font-size:.91rem}.sol-box.open{display:block}.quiz-controls{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin:1rem 0}.score-pill{padding:.48rem .7rem;border-radius:9px;background:#edf0f5;font-size:.86rem;font-weight:750}.decoder-box{padding:1rem;border:1px solid #e2dafa;border-radius:12px;background:#f8f5ff}.decoder-row{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin:.6rem 0}.decoder-row input{max-width:240px;padding:.58rem .68rem;border:1px solid #c9b9f3;border-radius:9px}.decoder-row button{background:var(--accent)}.decoder-out{min-height:1.3em;font-weight:700}.c-chip{display:inline-block;width:12px;height:12px;margin-right:5px;border:1px solid #0003;border-radius:3px;vertical-align:middle}.chapter{margin:2rem 0;padding:1.15rem 1.3rem}h1.chapter-title{margin:.1rem 0 1.15rem;padding:.85rem 1.05rem;border-radius:12px;background:linear-gradient(115deg,var(--accent),color-mix(in srgb,var(--accent) 70%,#121a2c));color:#fff;font-size:clamp(1.25rem,3vw,1.7rem);line-height:1.3}h2{margin-top:1.65rem;padding-bottom:.38rem;border-bottom:1px solid var(--line);font-size:1.2rem}h3{font-size:1.1rem}.back-to-top{display:inline-block;margin:.6rem 0;color:var(--accent);font-size:.84rem;font-weight:650;text-decoration:none}.hidden-section,[hidden]{display:none!important}@media(max-width:720px){body{font-size:15px}.sitebar{gap:.4rem;padding:.52rem .65rem}.back-home,.print-action{padding:.52rem .58rem;font-size:.78rem}.search-wrap{max-width:none}.clear-search{font-size:0;padding:.55rem}.toc-grid,nav.toc ol{grid-template-columns:1fr}.term-banner{align-items:flex-start;flex-direction:column}.table-wrap,table{font-size:.82rem}th,td{padding:.48rem .52rem}}@media(max-width:420px){.sitebar{flex-wrap:wrap}.back-home{order:0}.print-action{order:1;margin-left:auto}.search-wrap{order:2;flex-basis:100%;max-width:none}.search-status{margin-top:.35rem}.hero-mark{font-size:.65rem}header p{font-size:.94rem}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}@media print{body{background:white;color:#111;font-size:10.5pt}.reading-progress,.sitebar,.search-status,.back-to-top,.sol-btn,.quiz-controls,.decoder-box{display:none!important}header{padding:1rem;background:white!important;color:#111!important}header h1,header p{color:#111!important}main,.container{max-width:none;margin:0;padding:0}.module,.quiz-card,.chapter,.toc-box,nav.toc{box-shadow:none;border-color:#bbb;break-inside:avoid}.hidden-section,[hidden]{display:block!important}.sol-box{display:block!important}a{color:#111;text-decoration:none}.term-banner,h1.chapter-title{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+</style>
+</head>
+<body>
+
+  <div class="container" id="top">
+    <div class="reading-progress" role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
+    <header class="doc-header">
+      <div class="hero-mark"><i aria-hidden="true"></i><span class="eyebrow">TRIGONOMETRY · COMPLETE STUDY GUIDE</span></div>
+      <h1>Trigonometry &amp; Precalculus</h1><p>A chapter-by-chapter guide to trig functions, identities, graphs, inverse trig and logarithms.</p>
+    </header>
+    <div class="sitebar" aria-label="Reviewer tools">
+      <a class="back-home" href="index.html" aria-label="Return to the Reviewer Hub">← <span>Reviewer hub</span></a>
+      <form class="search-wrap" role="search" onsubmit="return false">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <label class="sr-only" for="review-search">Search this reviewer</label>
+        <input id="review-search" type="search" placeholder="Search topics, formulas, examples…" autocomplete="off" />
+        <button class="clear-search" id="clear-search" type="button" aria-label="Clear search" disabled>Clear</button>
+      </form>
+      <button class="print-action" type="button" onclick="window.print()">Print / PDF</button>
+    </div>
+    <p class="search-status" id="search-status" aria-live="polite">All topics visible</p>
+    <nav class="toc" id="topics">
+      <h2>Table of Contents</h2>
+      <ol>
+        <li><a href="#ch1">Chapter 1: Trigonometric Functions</a></li>
+        <li><a href="#ch2">Chapter 2: Acute Angles and Right Triangles</a></li>
+        <li><a href="#ch3">Chapter 3: Application of Trigonometry</a></li>
+        <li><a href="#ch4">Chapter 4: Trigonometric Identities</a></li>
+        <li><a href="#ch5">Chapter 5: Angular Measure</a></li>
+        <li><a href="#ch6">Chapter 6: Graphs of Trigonometric Functions</a></li>
+        <li><a href="#ch7">Chapter 7: Inverse Trigonometric Functions</a></li>
+        <li><a href="#ch8">Chapter 8: Exponential and Logarithmic Functions</a></li>
+      </ol>
+    </nav>
+
+    <!-- ==================== CHAPTER 1 ==================== -->
+    <section class="chapter" id="ch1">
+      <h1 class="chapter-title">Chapter 1: Trigonometric Functions</h1>
+
+      <h2>1.1 The Rectangular Coordinate System</h2>
+      <p>Before defining trigonometric functions for <em>any</em> angle, we need a coordinate system to locate points in a flat plane.</p>
+      <ul>
+        <li><strong>Axes and Origin:</strong> Two perpendicular number lines intersect at the <strong>origin</strong> $(0, 0)$. The horizontal line is the <strong>$x$-axis</strong>, and the vertical line is the <strong>$y$-axis</strong>.</li>
+        <li><strong>Ordered Pairs $(x, y)$:</strong> Every point $P$ in the plane is uniquely identified by $(x, y)$, where $x$ is the horizontal directed distance from the $y$-axis and $y$ is the vertical directed distance from the $x$-axis.</li>
+        <li><strong>Quadrants:</strong> The axes divide the plane into four <strong>quadrants</strong>, numbered counterclockwise using Roman numerals:
+          <ul>
+            <li><strong>Quadrant I (QI):</strong> $x &gt; 0, y &gt; 0$ &nbsp; $(+, +)$</li>
+            <li><strong>Quadrant II (QII):</strong> $x &lt; 0, y &gt; 0$ &nbsp; $(-, +)$</li>
+            <li><strong>Quadrant III (QIII):</strong> $x &lt; 0, y &lt; 0$ &nbsp; $(-, -)$</li>
+            <li><strong>Quadrant IV (QIV):</strong> $x &gt; 0, y &lt; 0$ &nbsp; $(+, -)$</li>
+          </ul>
+          <em>Note:</em> Points directly on the $x$-axis or $y$-axis do <strong>not</strong> belong to any quadrant.
+        </li>
+        <li><strong>Distance Formula:</strong> Derived from the Pythagorean Theorem, the distance $d$ between $(x_1, y_1)$ and $(x_2, y_2)$ is:
+          $$d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$$
+        </li>
+        <li><strong>Radius Vector ($r$):</strong> The distance from the origin $(0,0)$ to any point $P(x,y)$ is denoted by $r$:
+          $$r = \sqrt{x^2 + y^2}$$
+          Because $r$ is a distance, <strong>$r$ is always positive</strong> ($r &gt; 0$) for any point other than the origin.
+        </li>
+      </ul>
+
+      <h2>1.2 Angles</h2>
+      <p>In geometry, an angle is static. In trigonometry, an angle is dynamic—it measures <strong>rotation</strong>.</p>
+      <ul>
+        <li><strong>Parts of an Angle:</strong> An angle is formed by rotating a ray around its endpoint (the <strong>vertex</strong>).
+          <ul>
+            <li><strong>Initial side:</strong> The starting position of the ray.</li>
+            <li><strong>Terminal side:</strong> The ending position of the ray after rotation.</li>
+          </ul>
+        </li>
+        <li><strong>Direction of Rotation:</strong>
+          <ul>
+            <li><strong>Positive angle:</strong> Counterclockwise rotation.</li>
+            <li><strong>Negative angle:</strong> Clockwise rotation.</li>
+          </ul>
+        </li>
+        <li><strong>Standard Position:</strong> An angle is in <strong>standard position</strong> if its vertex is at the origin $(0,0)$ and its initial side lies along the <strong>positive $x$-axis</strong>.</li>
+        <li><strong>Quadrantal Angles:</strong> An angle in standard position whose terminal side lies on the $x$-axis or $y$-axis (e.g., $0^\circ, \pm 90^\circ, \pm 180^\circ, \pm 270^\circ, \pm 360^\circ$).</li>
+        <li><strong>Coterminal Angles:</strong> Angles in standard position that have the <strong>exact same terminal side</strong> (even if they rotated a different number of times or in opposite directions). Since one full revolution is $360^\circ$, two angles are coterminal if they differ by an integer multiple of $360^\circ$:
+          $$\text{Coterminal angle} = \theta + 360^\circ k \quad (\text{where } k \text{ is any integer } \dots,-2,-1,0,1,2,\dots)$$
+          <em>Example:</em> For $45^\circ$, a positive coterminal angle is $45^\circ + 360^\circ(1) = 405^\circ$, and a negative one is $45^\circ + 360^\circ(-1) = -315^\circ$.
+        </li>
+      </ul>
+
+      <h2>1.3 Definition of the Six Trigonometric Functions</h2>
+      <p>Let $\theta$ be an angle in standard position, and let $P(x, y)$ be <strong>any</strong> point (other than the origin) on the terminal side of $\theta$. Let $r = \sqrt{x^2 + y^2} &gt; 0$. By similar triangles, the ratios of $x$, $y$, and $r$ depend <em>only</em> on the angle $\theta$, not on how far $P$ is from the origin.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Function</th>
+              <th>Abbreviation</th>
+              <th>Definition</th>
+              <th>Domain Restriction (Undefined when...)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Sine</strong></td>
+              <td>$\sin\theta$</td>
+              <td>$\dfrac{y}{r}$</td>
+              <td>Never undefined ($r &gt; 0$)</td>
+            </tr>
+            <tr>
+              <td><strong>Cosine</strong></td>
+              <td>$\cos\theta$</td>
+              <td>$\dfrac{x}{r}$</td>
+              <td>Never undefined ($r &gt; 0$)</td>
+            </tr>
+            <tr>
+              <td><strong>Tangent</strong></td>
+              <td>$\tan\theta$</td>
+              <td>$\dfrac{y}{x}$</td>
+              <td>$x = 0$ (terminal side on $y$-axis)</td>
+            </tr>
+            <tr>
+              <td><strong>Cosecant</strong></td>
+              <td>$\csc\theta$</td>
+              <td>$\dfrac{r}{y}$</td>
+              <td>$y = 0$ (terminal side on $x$-axis)</td>
+            </tr>
+            <tr>
+              <td><strong>Secant</strong></td>
+              <td>$\sec\theta$</td>
+              <td>$\dfrac{r}{x}$</td>
+              <td>$x = 0$ (terminal side on $y$-axis)</td>
+            </tr>
+            <tr>
+              <td><strong>Cotangent</strong></td>
+              <td>$\cot\theta$</td>
+              <td>$\dfrac{x}{y}$</td>
+              <td>$y = 0$ (terminal side on $x$-axis)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="formula-box">
+        <strong>Reciprocal Pairs:</strong>
+        $$\csc\theta = \frac{1}{\sin\theta}, \qquad \sec\theta = \frac{1}{\cos\theta}, \qquad \cot\theta = \frac{1}{\tan\theta}$$
+      </div>
+
+      <div class="example-box">
+        <span class="box-title">Worked Example</span>
+        <p>The terminal side of $\theta$ in standard position passes through $(-3, 4)$. Find all six trigonometric functions of $\theta$.</p>
+        <ol>
+          <li>Identify $x = -3$, $y = 4$.</li>
+          <li>Find $r$: $r = \sqrt{(-3)^2 + 4^2} = \sqrt{9 + 16} = \sqrt{25} = 5$.</li>
+          <li>Compute the ratios:
+            <ul>
+              <li>$\sin\theta = \frac{y}{r} = \frac{4}{5}$, &nbsp; $\csc\theta = \frac{r}{y} = \frac{5}{4}$</li>
+              <li>$\cos\theta = \frac{x}{r} = -\frac{3}{5}$, &nbsp; $\sec\theta = \frac{r}{x} = -\frac{5}{3}$</li>
+              <li>$\tan\theta = \frac{y}{x} = -\frac{4}{3}$, &nbsp; $\cot\theta = \frac{x}{y} = -\frac{3}{4}$</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+
+      <h2>1.4 Finding Trigonometric Functions &amp; Angles in Standard Form</h2>
+
+      <h3>A. Algebraic Signs by Quadrant</h3>
+      <p>Because $r$ is always positive, the sign ($+$ or $-$) of each trig function depends solely on the signs of $x$ and $y$ in that quadrant:</p>
+      <ul>
+        <li><strong>QI ($x&gt;0, y&gt;0$):</strong> <strong>All</strong> six functions are positive.</li>
+        <li><strong>QII ($x&lt;0, y&gt;0$):</strong> Only <strong>$\sin\theta$</strong> and its reciprocal <strong>$\csc\theta$</strong> are positive.</li>
+        <li><strong>QIII ($x&lt;0, y&lt;0$):</strong> Only <strong>$\tan\theta$</strong> and its reciprocal <strong>$\cot\theta$</strong> are positive (negative divided by negative is positive).</li>
+        <li><strong>QIV ($x&gt;0, y&lt;0$):</strong> Only <strong>$\cos\theta$</strong> and its reciprocal <strong>$\sec\theta$</strong> are positive.</li>
+      </ul>
+      <div class="note-box">
+        <span class="box-title">Memory Aid ("ASTC"):</span> Moving through QI &rarr; QII &rarr; QIII &rarr; QIV: <strong>"All Students Take Calculus"</strong> tells you which primary functions are positive (<strong>A</strong>ll, <strong>S</strong>ine, <strong>T</strong>angent, <strong>C</strong>osine).
+      </div>
+
+      <h3>B. Functions of Quadrantal Angles</h3>
+      <p>Pick a convenient point $1$ unit from the origin ($r = 1$) on each axis: $0^\circ \to (1, 0)$, $90^\circ \to (0, 1)$, $180^\circ \to (-1, 0)$, and $270^\circ \to (0, -1)$.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>$\theta$</th>
+              <th>$\sin\theta$</th>
+              <th>$\cos\theta$</th>
+              <th>$\tan\theta$</th>
+              <th>$\csc\theta$</th>
+              <th>$\sec\theta$</th>
+              <th>$\cot\theta$</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>$0^\circ$</strong></td><td>$0$</td><td>$1$</td><td>$0$</td><td>Undefined</td><td>$1$</td><td>Undefined</td></tr>
+            <tr><td><strong>$90^\circ$</strong></td><td>$1$</td><td>$0$</td><td>Undefined</td><td>$1$</td><td>Undefined</td><td>$0$</td></tr>
+            <tr><td><strong>$180^\circ$</strong></td><td>$0$</td><td>$-1$</td><td>$0$</td><td>Undefined</td><td>$-1$</td><td>Undefined</td></tr>
+            <tr><td><strong>$270^\circ$</strong></td><td>$-1$</td><td>$0$</td><td>Undefined</td><td>$-1$</td><td>Undefined</td><td>$0$</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><em>(Angles like $360^\circ, 450^\circ,$ etc., have the exact same values as their coterminal quadrantal angle.)</em></p>
+
+      <h3>C. Finding the Other Five Functions</h3>
+      <p>If you are given <em>one</em> trig value and enough sign/quadrant information to pinpoint the quadrant, you can find the other five.</p>
+      <div class="example-box">
+        <span class="box-title">Worked Example</span>
+        <p>Given $\tan\theta = -\frac{5}{12}$ and $\cos\theta &gt; 0$, find the remaining five trigonometric functions.</p>
+        <ol>
+          <li><strong>Locate the Quadrant:</strong> $\tan\theta &lt; 0 \implies$ QII or QIV. $\cos\theta &gt; 0 \implies$ QI or QIV. Intersection: $\theta$ is in <strong>QIV</strong>, where $x &gt; 0$ and $y &lt; 0$.</li>
+          <li><strong>Assign $x, y, r$:</strong> Since $\tan\theta = \frac{y}{x} = -\frac{5}{12}$ and $x &gt; 0, y &lt; 0$, let $x = 12$ and $y = -5$. Then $r = \sqrt{12^2 + (-5)^2} = \sqrt{144 + 25} = \sqrt{169} = 13$.</li>
+          <li><strong>Compute the remaining five:</strong>
+            <ul>
+              <li>$\sin\theta = -\frac{5}{13}$, &nbsp; $\csc\theta = -\frac{13}{5}$</li>
+              <li>$\cos\theta = \frac{12}{13}$, &nbsp; $\sec\theta = \frac{13}{12}$</li>
+              <li>$\cot\theta = -\frac{12}{5}$</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+
+      <h3>D. Reference Angles &amp; Functions of Special Angles</h3>
+      <p>A <strong>reference angle ($\theta'$)</strong> is the <strong>positive acute angle</strong> ($0^\circ &lt; \theta' &lt; 90^\circ$) formed between the terminal side of $\theta$ and the <strong>$x$-axis</strong> (never the $y$-axis!).</p>
+      <p>Let $\theta_{\text{cot}}$ be the coterminal angle of $\theta$ between $0^\circ$ and $360^\circ$:</p>
+      <ul>
+        <li><strong>QI:</strong> $\theta' = \theta_{\text{cot}}$</li>
+        <li><strong>QII:</strong> $\theta' = 180^\circ - \theta_{\text{cot}}$</li>
+        <li><strong>QIII:</strong> $\theta' = \theta_{\text{cot}} - 180^\circ$</li>
+        <li><strong>QIV:</strong> $\theta' = 360^\circ - \theta_{\text{cot}}$</li>
+      </ul>
+      <p><strong>Reference Angle Theorem:</strong> Any trigonometric function of $\theta$ has the <strong>same absolute value</strong> as the function of its reference angle $\theta'$. You simply attach the correct $+$ or $-$ sign based on the quadrant of $\theta$.</p>
+
+      <h4>Special Angles: $30^\circ, 45^\circ, 60^\circ$</h4>
+      <p>These values come from two special right triangles:</p>
+      <ol>
+        <li><strong>$45^\circ\text{-}45^\circ\text{-}90^\circ$ Triangle:</strong> Cut a square of side $1$ diagonally. Legs are $1$ and $1$; hypotenuse is $\sqrt{1^2+1^2} = \sqrt{2}$.</li>
+        <li><strong>$30^\circ\text{-}60^\circ\text{-}90^\circ$ Triangle:</strong> Cut an equilateral triangle of side $2$ in half. Hypotenuse is $2$, short leg (opposite $30^\circ$) is $1$, long leg (opposite $60^\circ$) is $\sqrt{2^2-1^2} = \sqrt{3}$.</li>
+      </ol>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>$\theta$</th>
+              <th>$\sin\theta$</th>
+              <th>$\cos\theta$</th>
+              <th>$\tan\theta$</th>
+              <th>$\csc\theta$</th>
+              <th>$\sec\theta$</th>
+              <th>$\cot\theta$</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>$30^\circ$</strong></td><td>$\dfrac{1}{2}$</td><td>$\dfrac{\sqrt{3}}{2}$</td><td>$\dfrac{\sqrt{3}}{3}$</td><td>$2$</td><td>$\dfrac{2\sqrt{3}}{3}$</td><td>$\sqrt{3}$</td></tr>
+            <tr><td><strong>$45^\circ$</strong></td><td>$\dfrac{\sqrt{2}}{2}$</td><td>$\dfrac{\sqrt{2}}{2}$</td><td>$1$</td><td>$\sqrt{2}$</td><td>$\sqrt{2}$</td><td>$1$</td></tr>
+            <tr><td><strong>$60^\circ$</strong></td><td>$\dfrac{\sqrt{3}}{2}$</td><td>$\dfrac{1}{2}$</td><td>$\sqrt{3}$</td><td>$\dfrac{2\sqrt{3}}{3}$</td><td>$2$</td><td>$\dfrac{\sqrt{3}}{3}$</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="example-box">
+        <span class="box-title">Worked Example</span>
+        <p>Find the exact value of $\cos(210^\circ)$ and $\sec(-45^\circ)$.</p>
+        <ul>
+          <li><strong>For $\cos(210^\circ)$:</strong> $210^\circ$ is in <strong>QIII</strong>, where cosine is <strong>negative</strong>. Its reference angle is $\theta' = 210^\circ - 180^\circ = 30^\circ$.
+            $$\cos(210^\circ) = -\cos(30^\circ) = -\frac{\sqrt{3}}{2}$$
+          </li>
+          <li><strong>For $\sec(-45^\circ)$:</strong> $-45^\circ$ is coterminal with $315^\circ$ in <strong>QIV</strong>, where secant is <strong>positive</strong>. Its reference angle is $45^\circ$.
+            $$\sec(-45^\circ) = +\sec(45^\circ) = \sqrt{2}$$
+          </li>
+        </ul>
+      </div>
+      <a class="back-to-top" href="#top">&uarr; Back to Top</a>
+    </section>
+
+    <!-- ==================== CHAPTER 2 ==================== -->
+    <section class="chapter" id="ch2">
+      <h1 class="chapter-title">Chapter 2: Acute Angles and Right Triangles</h1>
+
+      <h2>2.1 Trigonometric Functions of Acute Angles</h2>
+      <p>When an acute angle $A$ ($0^\circ &lt; A &lt; 90^\circ$) is placed in Quadrant I of the coordinate plane, dropping a vertical line from $P(x, y)$ to the $x$-axis forms a <strong>right triangle</strong>: $y$ is the side <strong>opposite</strong> angle $A$ ($\text{Opp}$), $x$ is the side <strong>adjacent</strong> to angle $A$ ($\text{Adj}$), and $r$ is the <strong>hypotenuse</strong> ($\text{Hyp}$).</p>
+
+      <div class="formula-box">
+        <strong>SOH-CAH-TOA Definitions:</strong>
+        $$\sin A = \frac{\text{Opp}}{\text{Hyp}} \qquad \cos A = \frac{\text{Adj}}{\text{Hyp}} \qquad \tan A = \frac{\text{Opp}}{\text{Adj}}$$
+        $$\csc A = \frac{\text{Hyp}}{\text{Opp}} \qquad \sec A = \frac{\text{Hyp}}{\text{Adj}} \qquad \cot A = \frac{\text{Adj}}{\text{Opp}}$$
+      </div>
+
+      <p><em>Crucial Note:</em> "Opposite" and "Adjacent" are relative to the chosen acute angle. In right triangle $ABC$ with right angle $C = 90^\circ$, the side opposite $A$ ($a$) is adjacent to $B$, and vice versa.</p>
+
+      <h3>Cofunction Relationships</h3>
+      <p>In right triangle $ABC$, $A + B = 90^\circ$ (they are <strong>complementary angles</strong>). Notice that $\sin A = \frac{a}{c} = \cos B = \cos(90^\circ - A)$. Thus, for any acute angle $A$, <strong>any trigonometric function of an angle equals the cofunction of its complement</strong>:</p>
+      <ul>
+        <li>$\sin A = \cos(90^\circ - A)$ and $\cos A = \sin(90^\circ - A)$</li>
+        <li>$\tan A = \cot(90^\circ - A)$ and $\cot A = \tan(90^\circ - A)$</li>
+        <li>$\sec A = \csc(90^\circ - A)$ and $\csc A = \sec(90^\circ - A)$</li>
+      </ul>
+
+      <h3>Finding Functions from an Angle &amp; Finding Angles from a Function</h3>
+      <ol>
+        <li><strong>Angle &rarr; Function Value (Calculator in DEGREE mode!):</strong>
+          <ul>
+            <li>For $\sin, \cos, \tan$: Enter directly (e.g., $\sin 28^\circ \approx 0.4695$).</li>
+            <li>For $\csc, \sec, \cot$: Calculators do not have dedicated buttons for these. Use reciprocals: $\sec 40^\circ = \frac{1}{\cos 40^\circ} \approx 1.3054$ (Do <strong>NOT</strong> press $\cos^{-1}$!).</li>
+          </ul>
+        </li>
+        <li><strong>Function Value &rarr; Acute Angle:</strong>
+          <ul>
+            <li>Use the <strong>inverse trigonometric buttons</strong> ($\sin^{-1}, \cos^{-1}, \tan^{-1}$).</li>
+            <li><em>Example:</em> If $\sin A = 0.6293$, then $A = \sin^{-1}(0.6293) \approx 39.0^\circ$.</li>
+            <li><em>Example with reciprocal:</em> If $\cot A = 2.5$, then $\tan A = \frac{1}{2.5} = 0.4$, so $A = \tan^{-1}(0.4) \approx 21.8^\circ$.</li>
+          </ul>
+        </li>
+      </ol>
+
+      <h2>2.2 Solving Right Triangles</h2>
+      <p>Standard labeling for right triangle $ABC$: Vertices/Angles are $A$, $B$, and right angle $C = 90^\circ$; sides opposite those angles are $a$, $b$, and hypotenuse $c$.</p>
+      <p><strong>To "solve" a right triangle</strong> means to find the measures of all unknown sides and angles. You always need <strong>two pieces of information</strong> (besides the $90^\circ$ angle), at least <strong>one of which must be a side</strong>.</p>
+      <div class="note-box">
+        <span class="box-title">Best Practice:</span> Always use the <strong>given</strong> numbers (rather than rounded intermediate answers) whenever possible to avoid rounding errors!
+      </div>
+
+      <h3>Case 1: Given a Side and an Acute Angle</h3>
+      <div class="example-box">
+        <span class="box-title">Worked Example</span>
+        <p>Solve right triangle $ABC$ ($C = 90^\circ$) given $A = 35^\circ$ and $a = 7$.</p>
+        <ol>
+          <li><strong>Find angle $B$:</strong> $B = 90^\circ - 35^\circ = 55^\circ$.</li>
+          <li><strong>Find side $b$:</strong> Relate given $a$ ($\text{Opp}$ to $A$) and unknown $b$ ($\text{Adj}$ to $A$) using tangent:
+            $$\tan 35^\circ = \frac{7}{b} \implies b = \frac{7}{\tan 35^\circ} \approx 10.00$$
+          </li>
+          <li><strong>Find hypotenuse $c$:</strong> Relate given $a$ ($\text{Opp}$ to $A$) and $c$ ($\text{Hyp}$) using sine:
+            $$\sin 35^\circ = \frac{7}{c} \implies c = \frac{7}{\sin 35^\circ} \approx 12.20$$
+          </li>
+        </ol>
+        <p><em>(Sanity check: Largest angle $C$ has longest side $c=12.20$; smallest angle $A$ has shortest side $a=7$; $7^2 + 10.00^2 \approx 149 \approx 12.20^2$.)</em></p>
+      </div>
+
+      <h3>Case 2: Given Any Two Sides</h3>
+      <div class="example-box">
+        <span class="box-title">Worked Example</span>
+        <p>Solve right triangle $ABC$ ($C = 90^\circ$) given $a = 5$ and $c = 13$.</p>
+        <ol>
+          <li><strong>Find side $b$</strong> using the Pythagorean Theorem:
+            $$a^2 + b^2 = c^2 \implies 5^2 + b^2 = 13^2 \implies b^2 = 169 - 25 = 144 \implies b = 12$$
+          </li>
+          <li><strong>Find angle $A$</strong> using given sides $a$ and $c$:
+            $$\sin A = \frac{5}{13} \implies A = \sin^{-1}\left(\frac{5}{13}\right) \approx 22.62^\circ$$
+          </li>
+          <li><strong>Find angle $B$:</strong>
+            $$B = 90^\circ - 22.62^\circ = 67.38^\circ$$
+          </li>
+        </ol>
+      </div>
+      <a class="back-to-top" href="#top">&uarr; Back to Top</a>
+    </section>
+
+    <!-- ==================== CHAPTER 3 ==================== -->
+    <section class="chapter" id="ch3">
+      <h1 class="chapter-title">Chapter 3: Application of Trigonometry</h1>
+
+      <h2>3.1 Right Triangle Applications</h2>
+
+      <h3>Angle of Elevation and Angle of Depression</h3>
+      <p>Both angles are <strong>always measured from a HORIZONTAL line</strong> (never from a vertical wall or pole!).</p>
+      <ul>
+        <li><strong>Angle of Elevation:</strong> The angle between the horizontal line of sight and the line of sight looking <strong>up</strong> at an object.</li>
+        <li><strong>Angle of Depression:</strong> The angle between the horizontal line of sight and the line of sight looking <strong>down</strong> at an object.</li>
+      </ul>
+      <p><em>Key Geometry Fact:</em> Because the observer's top horizontal line and the ground's bottom horizontal line are parallel, the <strong>angle of depression from the top equals the angle of elevation from the bottom</strong> (alternate interior angles).</p>
+
+      <div class="example-box">
+        <span class="box-title">Worked Example (Elevation / Depression)</span>
+        <p>From the top of a $120\text{-foot}$ cliff, a ranger spots a boat at an angle of depression of $28^\circ$. How far is the boat from the base of the cliff?</p>
+        <ol>
+          <li>Draw a right triangle: vertical side (cliff) $= 120$, horizontal distance from base to boat $= x$.</li>
+          <li>The angle of depression at the top is $28^\circ$, so the angle of elevation at the boat is also $28^\circ$.</li>
+          <li>$\tan 28^\circ = \frac{120}{x} \implies x = \frac{120}{\tan 28^\circ} \approx 225.7\text{ ft}$.</li>
+        </ol>
+      </div>
+
+      <h3>Bearing (Navigation)</h3>
+      <p>There are two standard ways to state a bearing:</p>
+      <ol>
+        <li><strong>Method 1: True Bearing (Azimuth):</strong> A single three-digit angle (e.g., $065^\circ$, $210^\circ$) measured <strong>clockwise from due North</strong>. (North $= 000^\circ$, East $= 090^\circ$, South $= 180^\circ$, West $= 270^\circ$).</li>
+        <li><strong>Method 2: Compass (Quadrant) Bearing:</strong> Written as <strong>N $\theta$ E</strong>, <strong>N $\theta$ W</strong>, <strong>S $\theta$ E</strong>, or <strong>S $\theta$ W</strong>, where $\theta$ is an acute angle ($0^\circ &lt; \theta &lt; 90^\circ$) measured from the <strong>North-South line</strong> toward East or West.
+          <br><em>Example:</em> $\text{S } 30^\circ \text{ W}$ means start facing South, then rotate $30^\circ$ toward the West (in True Bearing, $180^\circ + 30^\circ = 210^\circ$).
+        </li>
+      </ol>
+
+      <div class="example-box">
+        <span class="box-title">Worked Example (Bearing)</span>
+        <p>A ship leaves port and sails $20\text{ miles}$ due East, then turns and sails $35\text{ miles}$ due North. What is the ship's distance and compass bearing from the port?</p>
+        <ol>
+          <li>Distance: $d = \sqrt{20^2 + 35^2} = \sqrt{400 + 1225} = \sqrt{1625} \approx 40.3\text{ miles}$.</li>
+          <li>Angle $\theta$ from North (adjacent $= 35$, opposite $= 20$):
+            $$\tan\theta = \frac{20}{35} \implies \theta = \tan^{-1}\left(\frac{20}{35}\right) \approx 29.7^\circ$$
+          </li>
+          <li>Since the ship is North and East of port, the compass bearing is <strong>$\text{N } 29.7^\circ \text{ E}$</strong> (or True Bearing <strong>$029.7^\circ$</strong>).</li>
+        </ol>
+      </div>
+
+      <h2>3.2 Oblique Triangles</h2>
+      <p>An <strong>oblique triangle</strong> is any triangle that does <strong>not</strong> contain a $90^\circ$ angle (either all three angles are acute, or one angle is obtuse). Standard labeling still applies: sides $a, b, c$ are opposite angles $A, B, C$, and $A + B + C = 180^\circ$.</p>
+
+      <h3>A. The Law of Sines</h3>
+      <div class="formula-box">
+        $$\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C} \qquad \left(\text{or flipped: } \frac{\sin A}{a} = \frac{\sin B}{b} = \frac{\sin C}{c}\right)$$
+      </div>
+      <p><strong>When to use:</strong> When you know a complete opposite pair ($a$ and $A$) plus one more measurement:</p>
+      <ul>
+        <li><strong>AAS</strong> (Angle-Angle-Side) or <strong>ASA</strong> (Angle-Side-Angle): Always gives <strong>1 unique triangle</strong>.</li>
+        <li><strong>SSA</strong> (Side-Side-Angle): <strong>The Ambiguous Case!</strong></li>
+      </ul>
+
+      <h4>The Ambiguous Case (SSA)</h4>
+      <p>Suppose you are given $A$, $a$, and $b$. Because $\sin B = \sin(180^\circ - B)$, solving for $\sin B$ can yield <strong>0, 1, or 2 triangles</strong>:</p>
+      <ul>
+        <li><strong>If $A$ is obtuse ($A \ge 90^\circ$):</strong>
+          <ul>
+            <li>If $a \le b$: <strong>0 triangles</strong> (opposite side must be longest!).</li>
+            <li>If $a &gt; b$: <strong>1 triangle</strong>.</li>
+          </ul>
+        </li>
+        <li><strong>If $A$ is acute ($A &lt; 90^\circ$):</strong> Let the height of the triangle be $h = b \sin A$.
+          <ul>
+            <li>If $a &lt; h$: <strong>0 triangles</strong> (side $a$ is too short to reach the base; mathematically $\sin B &gt; 1$).</li>
+            <li>If $a = h$: <strong>1 right triangle</strong> ($\sin B = 1 \implies B = 90^\circ$).</li>
+            <li>If $a \ge b$: <strong>1 triangle</strong> ($a$ swings past the vertex on one side only).</li>
+            <li>If $h &lt; a &lt; b$: <strong>2 triangles!</strong> ($B_1$ is acute, and $B_2 = 180^\circ - B_1$ is obtuse; both keep $A + B &lt; 180^\circ$).</li>
+          </ul>
+        </li>
+      </ul>
+
+      <div class="example-box">
+        <span class="box-title">Worked Example (Ambiguous Case)</span>
+        <p>Solve triangle(s) with $A = 30^\circ$, $a = 7$, $b = 10$.</p>
+        <ol>
+          <li>Check height: $h = 10 \sin 30^\circ = 5$. Since $5 &lt; 7 &lt; 10$ ($h &lt; a &lt; b$), there are <strong>2 triangles</strong>.</li>
+          <li>Find $B$: $\frac{\sin B}{10} = \frac{\sin 30^\circ}{7} \implies \sin B = \frac{10(0.5)}{7} = \frac{5}{7} \approx 0.7143$.</li>
+          <li><strong>Triangle 1 (Acute $B_1$):</strong>
+            <ul>
+              <li>$B_1 = \sin^{-1}(5/7) \approx 45.58^\circ$</li>
+              <li>$C_1 = 180^\circ - 30^\circ - 45.58^\circ = 104.42^\circ$</li>
+              <li>$c_1 = \frac{7 \sin 104.42^\circ}{\sin 30^\circ} \approx 13.56$</li>
+            </ul>
+          </li>
+          <li><strong>Triangle 2 (Obtuse $B_2$):</strong>
+            <ul>
+              <li>$B_2 = 180^\circ - 45.58^\circ = 134.42^\circ$ (Valid because $30^\circ + 134.42^\circ &lt; 180^\circ$)</li>
+              <li>$C_2 = 180^\circ - 30^\circ - 134.42^\circ = 15.58^\circ$</li>
+              <li>$c_2 = \frac{7 \sin 15.58^\circ}{\sin 30^\circ} \approx 3.76$</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+
+      <h3>B. The Law of Cosines</h3>
+      <p>Think of this as the Pythagorean Theorem corrected for non-$90^\circ$ angles (when $C=90^\circ$, $\cos 90^\circ = 0$, leaving $c^2 = a^2 + b^2$):</p>
+      <div class="formula-box">
+        $$a^2 = b^2 + c^2 - 2bc\cos A \qquad b^2 = a^2 + c^2 - 2ac\cos B \qquad c^2 = a^2 + b^2 - 2ab\cos C$$
+        <p style="margin:0.5rem 0 0 0;">Solved for the angles: $\quad \cos C = \dfrac{a^2 + b^2 - c^2}{2ab} \quad$ (and similarly for $\cos A, \cos B$)</p>
+      </div>
+      <p><strong>When to use:</strong></p>
+      <ul>
+        <li><strong>SAS</strong> (Two sides and the included angle between them).</li>
+        <li><strong>SSS</strong> (All three sides). <em>Tip:</em> In SSS, <strong>always find the largest angle first</strong> (opposite the longest side)! Cosine naturally distinguishes between acute ($\cos &gt; 0$) and obtuse ($\cos &lt; 0$) angles, whereas sine does not.</li>
+      </ul>
+
+      <div class="example-box">
+        <span class="box-title">Worked Example (SSS)</span>
+        <p>Find the angles of triangle $ABC$ with $a = 5$, $b = 7$, $c = 10$.</p>
+        <ol>
+          <li>Find the largest angle $C$ (opposite $c=10$) first:
+            $$\cos C = \frac{5^2 + 7^2 - 10^2}{2(5)(7)} = \frac{25 + 49 - 100}{70} = -\frac{13}{35} \implies C = \cos^{-1}\left(-\frac{13}{35}\right) \approx 111.80^\circ$$
+          </li>
+          <li>Use the Law of Sines for acute angle $A$:
+            $$\frac{\sin A}{5} = \frac{\sin 111.80^\circ}{10} \implies \sin A \approx 0.4642 \implies A \approx 27.66^\circ$$
+          </li>
+          <li>Find $B$: $B = 180^\circ - 111.80^\circ - 27.66^\circ = 40.54^\circ$.</li>
+        </ol>
+      </div>
+      <p><em>(Bonus: Area of an oblique triangle is $\text{Area} = \frac{1}{2}ab\sin C$ for SAS, or Heron's formula $\sqrt{s(s-a)(s-b)(s-c)}$ where $s = \frac{a+b+c}{2}$ for SSS.)</em></p>
+      <a class="back-to-top" href="#top">&uarr; Back to Top</a>
+    </section>
+
+    <!-- ==================== CHAPTER 4 ==================== -->
+    <section class="chapter" id="ch4">
+      <h1 class="chapter-title">Chapter 4: Trigonometric Identities</h1>
+      <p>An <strong>identity</strong> is an equation that is true for <strong>every</strong> value of the variable for which both sides are defined (as opposed to a conditional equation, which is only true for specific values).</p>
+
+      <h2>4.1 The Fundamental Identities &amp; Proving Identities</h2>
+      <div class="formula-box">
+        <ol style="margin:0;">
+          <li><strong>Reciprocal Identities:</strong> $\quad \csc\theta = \dfrac{1}{\sin\theta}, \quad \sec\theta = \dfrac{1}{\cos\theta}, \quad \cot\theta = \dfrac{1}{\tan\theta}$</li>
+          <li style="margin-top:0.5rem;"><strong>Quotient Identities:</strong> $\quad \tan\theta = \dfrac{\sin\theta}{\cos\theta}, \qquad \cot\theta = \dfrac{\cos\theta}{\sin\theta}$</li>
+          <li style="margin-top:0.5rem;"><strong>Pythagorean Identities:</strong> Start with $x^2 + y^2 = r^2$, divide by $r^2$:
+            $$\sin^2\theta + \cos^2\theta = 1$$
+            Divide by $\cos^2\theta$: $\mathbf{\tan^2\theta + 1 = \sec^2\theta}$ &nbsp;|&nbsp; Divide by $\sin^2\theta$: $\mathbf{1 + \cot^2\theta = \csc^2\theta}$
+          </li>
+        </ol>
+      </div>
+
+      <h3>Strategies for Proving Identities</h3>
+      <div class="note-box">
+        <span class="box-title">Rule #1:</span> <strong>Work on ONE side at a time</strong> (usually the more complicated side) and transform it step-by-step until it matches the other side. Do <strong>not</strong> move terms across the $=$ sign!
+      </div>
+      <ul>
+        <li><strong>Strategy 1:</strong> Convert everything to $\sin\theta$ and $\cos\theta$.</li>
+        <li><strong>Strategy 2:</strong> Combine fractions using a common denominator, or split a single fraction $\frac{a+b}{c} = \frac{a}{c} + \frac{b}{c}$.</li>
+        <li><strong>Strategy 3:</strong> Factor (GCF or difference of squares like $1 - \cos^2\theta = (1-\cos\theta)(1+\cos\theta)$).</li>
+        <li><strong>Strategy 4:</strong> Multiply numerator and denominator by a <strong>conjugate</strong> (e.g., multiply $1 - \cos\theta$ by $1 + \cos\theta$ to create $1 - \cos^2\theta = \sin^2\theta$).</li>
+      </ul>
+
+      <div class="example-box">
+        <span class="box-title">Worked Proof</span>
+        <p>Prove $\dfrac{1 - \cos x}{\sin x} = \dfrac{\sin x}{1 + \cos x}$.</p>
+        <p>Start with the Left-Hand Side (LHS) and multiply top and bottom by $(1 + \cos x)$:</p>
+        $$\text{LHS} = \frac{1 - \cos x}{\sin x} \cdot \frac{1 + \cos x}{1 + \cos x} = \frac{1 - \cos^2 x}{\sin x(1 + \cos x)} = \frac{\sin^2 x}{\sin x(1 + \cos x)} = \frac{\sin x}{1 + \cos x} = \text{RHS} \quad \blacksquare$$
+      </div>
+
+      <h2>4.2 The General Addition Formula (Sum and Difference)</h2>
+      <p><em>Warning:</em> $\sin(\alpha + \beta) \neq \sin\alpha + \sin\beta$! Trigonometric functions do <strong>not</strong> distribute like multiplication.</p>
+      <div class="formula-box">
+        <ul>
+          <li><strong>Cosine</strong> <em>(Same function together, <strong>Opposite</strong> sign)</em>:
+            $$\cos(\alpha + \beta) = \cos\alpha\cos\beta - \sin\alpha\sin\beta \qquad \cos(\alpha - \beta) = \cos\alpha\cos\beta + \sin\alpha\sin\beta$$
+          </li>
+          <li><strong>Sine</strong> <em>(Mixed functions, <strong>Same</strong> sign)</em>:
+            $$\sin(\alpha + \beta) = \sin\alpha\cos\beta + \cos\alpha\sin\beta \qquad \sin(\alpha - \beta) = \sin\alpha\cos\beta - \cos\alpha\sin\beta$$
+          </li>
+          <li><strong>Tangent:</strong>
+            $$\tan(\alpha + \beta) = \frac{\tan\alpha + \tan\beta}{1 - \tan\alpha\tan\beta} \qquad \tan(\alpha - \beta) = \frac{\tan\alpha - \tan\beta}{1 + \tan\alpha\tan\beta}$$
+          </li>
+        </ul>
+      </div>
+
+      <div class="example-box">
+        <span class="box-title">Worked Example</span>
+        <p>Find the exact value of $\cos(75^\circ)$ by writing $75^\circ = 45^\circ + 30^\circ$:</p>
+        $$\cos(45^\circ + 30^\circ) = \cos 45^\circ \cos 30^\circ - \sin 45^\circ \sin 30^\circ = \left(\frac{\sqrt{2}}{2}\right)\left(\frac{\sqrt{3}}{2}\right) - \left(\frac{\sqrt{2}}{2}\right)\left(\frac{1}{2}\right) = \frac{\sqrt{6} - \sqrt{2}}{4}$$
+      </div>
+
+      <h3>Deriving Co-function, Negative Argument, and Reciprocal Identities</h3>
+      <ol>
+        <li><strong>Co-function Identities:</strong> Substitute $\alpha = 90^\circ, \beta = \theta$ into $\cos(\alpha - \beta)$:
+          $$\cos(90^\circ - \theta) = \cos 90^\circ \cos\theta + \sin 90^\circ \sin\theta = (0)\cos\theta + (1)\sin\theta = \sin\theta$$
+          Similarly: $\sin(90^\circ - \theta) = \cos\theta$, $\tan(90^\circ - \theta) = \cot\theta$, $\sec(90^\circ - \theta) = \csc\theta$.
+        </li>
+        <li><strong>Negative-Argument (Even/Odd) Identities:</strong> Substitute $\alpha = 0^\circ, \beta = \theta$:
+          <ul>
+            <li><strong>Cosine and Secant are EVEN</strong> (absorb the negative): $\cos(-\theta) = \cos\theta$, $\sec(-\theta) = \sec\theta$.</li>
+            <li><strong>Sine, Cosecant, Tangent, and Cotangent are ODD</strong> (negative pulls out): $\sin(-\theta) = -\sin\theta$, $\csc(-\theta) = -\csc\theta$, $\tan(-\theta) = -\tan\theta$, $\cot(-\theta) = -\cot\theta$.</li>
+          </ul>
+        </li>
+        <li><strong>Reciprocal Identities:</strong> Still hold for negative arguments and sums, e.g., $\csc(\alpha+\beta) = \frac{1}{\sin(\alpha+\beta)}$.</li>
+      </ol>
+
+      <h2>4.3 Double and Half-Angle Identities</h2>
+      <div class="formula-box">
+        <p><strong>Double-Angle Identities</strong> (set $\alpha = \beta = \theta$):</p>
+        <ul>
+          <li>$\sin(2\theta) = 2\sin\theta\cos\theta$</li>
+          <li>$\cos(2\theta) = \cos^2\theta - \sin^2\theta = 1 - 2\sin^2\theta = 2\cos^2\theta - 1$ &nbsp;<em>(all 3 forms!)</em></li>
+          <li>$\tan(2\theta) = \dfrac{2\tan\theta}{1 - \tan^2\theta}$</li>
+        </ul>
+        <p><strong>Power-Reducing Identities:</strong></p>
+        $$\sin^2 u = \frac{1 - \cos(2u)}{2}, \qquad \cos^2 u = \frac{1 + \cos(2u)}{2}, \qquad \tan^2 u = \frac{1 - \cos(2u)}{1 + \cos(2u)}$$
+        <p><strong>Half-Angle Identities</strong> (let $u = \theta/2$):</p>
+        $$\sin\left(\frac{\theta}{2}\right) = \pm\sqrt{\frac{1 - \cos\theta}{2}}, \qquad \cos\left(\frac{\theta}{2}\right) = \pm\sqrt{\frac{1 + \cos\theta}{2}}$$
+        $$\tan\left(\frac{\theta}{2}\right) = \pm\sqrt{\frac{1 - \cos\theta}{1 + \cos\theta}} = \frac{1 - \cos\theta}{\sin\theta} = \frac{\sin\theta}{1 + \cos\theta}$$
+      </div>
+      <div class="note-box">
+        <span class="box-title">Crucial Rule:</span> For half-angles, choose <strong>either</strong> $+$ or $-$ (never both!) based on <strong>which quadrant $\frac{\theta}{2}$ is in</strong>, NOT the quadrant of $\theta$. (The rational forms of $\tan(\theta/2)$ automatically give the correct sign!)
+      </div>
+
+      <div class="example-box">
+        <span class="box-title">Worked Example</span>
+        <p>Find the exact value of $\sin(22.5^\circ)$. Since $22.5^\circ = \frac{45^\circ}{2}$ is in QI, sine is <strong>positive</strong>:</p>
+        $$\sin\left(\frac{45^\circ}{2}\right) = +\sqrt{\frac{1 - \cos 45^\circ}{2}} = \sqrt{\frac{1 - \frac{\sqrt{2}}{2}}{2}} = \sqrt{\frac{2 - \sqrt{2}}{4}} = \frac{\sqrt{2 - \sqrt{2}}}{2}$$
+      </div>
+
+      <h2>4.4 Product, Sum, and Difference Identities</h2>
+      <div class="formula-box">
+        <p><strong>Product-to-Sum Identities:</strong></p>
+        <ul>
+          <li>$\sin\alpha\cos\beta = \frac{1}{2}\big[\sin(\alpha + \beta) + \sin(\alpha - \beta)\big]$</li>
+          <li>$\cos\alpha\sin\beta = \frac{1}{2}\big[\sin(\alpha + \beta) - \sin(\alpha - \beta)\big]$</li>
+          <li>$\cos\alpha\cos\beta = \frac{1}{2}\big[\cos(\alpha + \beta) + \cos(\alpha - \beta)\big]$</li>
+          <li>$\sin\alpha\sin\beta = \frac{1}{2}\big[\cos(\alpha - \beta) - \cos(\alpha + \beta)\big]$</li>
+        </ul>
+        <p><strong>Sum-to-Product Identities:</strong></p>
+        <ul>
+          <li>$\sin x + \sin y = 2\sin\left(\frac{x+y}{2}\right)\cos\left(\frac{x-y}{2}\right)$</li>
+          <li>$\sin x - \sin y = 2\cos\left(\frac{x+y}{2}\right)\sin\left(\frac{x-y}{2}\right)$</li>
+          <li>$\cos x + \cos y = 2\cos\left(\frac{x+y}{2}\right)\cos\left(\frac{x-y}{2}\right)$</li>
+          <li>$\cos x - \cos y = -2\sin\left(\frac{x+y}{2}\right)\sin\left(\frac{x-y}{2}\right)$</li>
+        </ul>
+      </div>
+
+      <div class="example-box">
+        <span class="box-title">Worked Example</span>
+        <p>Express $\sin(75^\circ) + \sin(15^\circ)$ as a single exact value:</p>
+        $$\sin 75^\circ + \sin 15^\circ = 2\sin\left(\frac{75^\circ+15^\circ}{2}\right)\cos\left(\frac{75^\circ-15^\circ}{2}\right) = 2\sin 45^\circ\cos 30^\circ = 2\left(\frac{\sqrt{2}}{2}\right)\left(\frac{\sqrt{3}}{2}\right) = \frac{\sqrt{6}}{2}$$
+      </div>
+      <a class="back-to-top" href="#top">&uarr; Back to Top</a>
+    </section>
+
+    <!-- ==================== CHAPTER 5 ==================== -->
+    <section class="chapter" id="ch5">
+      <h1 class="chapter-title">Chapter 5: Angular Measure</h1>
+
+      <h2>5.1 Kinds of Angular Measure &amp; Degrees vs. Radians</h2>
+      <ol>
+        <li><strong>Degrees ($^\circ$):</strong> A full circle is divided into $360^\circ$. <strong>Degrees-Minutes-Seconds (DMS)</strong> splits each degree into $60$ minutes ($1^\circ = 60'$) and each minute into $60$ seconds ($1' = 60''$).
+          <br><em>DMS to Decimal:</em> $40^\circ 15' 36'' = 40 + \frac{15}{60} + \frac{36}{3600} = 40.26^\circ$.
+        </li>
+        <li><strong>Radians (rad):</strong> <strong>One radian</strong> is the central angle of a circle that intercepts an arc of length equal to the radius ($s = r$). Since circumference $C = 2\pi r$:
+          $$360^\circ = 2\pi\text{ radians} \implies \mathbf{180^\circ = \pi\text{ radians}} \quad (1\text{ rad} \approx 57.3^\circ)$$
+          <em>(If an angle is written without a degree symbol, e.g., $\sin 2$, it is ALWAYS in radians!)</em>
+        </li>
+      </ol>
+      <div class="formula-box">
+        <ul>
+          <li><strong>Degrees &rarr; Radians:</strong> Multiply by $\dfrac{\pi}{180^\circ}$. &nbsp;<em>(Example: $150^\circ \cdot \frac{\pi}{180^\circ} = \frac{5\pi}{6}\text{ rad}$)</em></li>
+          <li><strong>Radians &rarr; Degrees:</strong> Multiply by $\dfrac{180^\circ}{\pi}$. &nbsp;<em>(Example: $\frac{3\pi}{4} \cdot \frac{180^\circ}{\pi} = 135^\circ$)</em></li>
+        </ul>
+      </div>
+
+      <h2>5.2 The Circular Function (The Unit Circle)</h2>
+      <p>Consider a circle centered at the origin with radius <strong>$r = 1$</strong>, called the <strong>Unit Circle</strong> ($x^2 + y^2 = 1$). Wrapping a real number line around this circle starting at $(1, 0)$ (positive counterclockwise, negative clockwise) maps any real number $t$ to an arc length $t$ and central angle $t$ radians. Because $r = 1$:</p>
+      $$\sin t = y, \qquad \cos t = x, \qquad \tan t = \frac{y}{x}$$
+      <p>Every point $(x, y)$ on the unit circle is simply $(\cos t, \sin t)$! When viewed as functions of real numbers $t$, they are called <strong>Circular Functions</strong>.</p>
+      <ul>
+        <li><strong>Key QI Unit Circle Coordinates:</strong> $t=0 \to (1,0)$; &nbsp; $t=\frac{\pi}{6} \to (\frac{\sqrt{3}}{2}, \frac{1}{2})$; &nbsp; $t=\frac{\pi}{4} \to (\frac{\sqrt{2}}{2}, \frac{\sqrt{2}}{2})$; &nbsp; $t=\frac{\pi}{3} \to (\frac{1}{2}, \frac{\sqrt{3}}{2})$; &nbsp; $t=\frac{\pi}{2} \to (0,1)$.</li>
+      </ul>
+
+      <h2>5.3 Central Angle and Arc Length</h2>
+      <div class="formula-box">
+        $$s = r\theta \qquad \textbf{(CRITICAL: }\theta \textbf{ MUST BE IN RADIANS!)}$$
+      </div>
+      <div class="example-box">
+        <span class="box-title">Worked Example</span>
+        <p>Find the arc length on a circle of radius $10\text{ cm}$ intercepted by a $60^\circ$ central angle.</p>
+        <p>Convert $\theta$: $60^\circ \cdot \frac{\pi}{180^\circ} = \frac{\pi}{3}$. Then $s = r\theta = 10 \cdot \frac{\pi}{3} = \frac{10\pi}{3} \approx 10.47\text{ cm}$.</p>
+      </div>
+
+      <h2>5.4 Angular and Linear Velocities</h2>
+      <div class="formula-box">
+        <ul>
+          <li><strong>Angular Velocity ($\omega$):</strong> $\omega = \dfrac{\theta}{t}$ (in radians per unit time; $1\text{ rev} = 2\pi\text{ rad}$).</li>
+          <li><strong>Linear Velocity ($v$):</strong> $v = \dfrac{s}{t} = \dfrac{r\theta}{t} = r\omega$.</li>
+        </ul>
+      </div>
+      <div class="example-box">
+        <span class="box-title">Worked Example</span>
+        <p>A wheel with radius $0.5\text{ m}$ spins at $120\text{ rpm}$. Find its angular velocity ($\text{rad/s}$) and linear velocity ($\text{m/s}$).</p>
+        <ol>
+          <li>$\omega = \frac{120\text{ rev}}{1\text{ min}} \cdot \frac{2\pi\text{ rad}}{1\text{ rev}} \cdot \frac{1\text{ min}}{60\text{ s}} = 4\pi\text{ rad/s} \approx 12.57\text{ rad/s}$.</li>
+          <li>$v = r\omega = (0.5\text{ m})(4\pi\text{ rad/s}) = 2\pi\text{ m/s} \approx 6.28\text{ m/s}$.</li>
+        </ol>
+      </div>
+
+      <h2>5.5 Area of a Sector</h2>
+      <div class="formula-box">
+        $$A = \frac{\theta}{2\pi}(\pi r^2) = \mathbf{\frac{1}{2}r^2\theta} = \frac{1}{2}rs \qquad \textbf{(}\theta \textbf{ MUST BE IN RADIANS!)}$$
+      </div>
+      <div class="example-box">
+        <span class="box-title">Worked Example</span>
+        <p>Find the area of a sector with radius $10\text{ cm}$ and central angle $60^\circ$ ($\frac{\pi}{3}\text{ rad}$):</p>
+        <p>$A = \frac{1}{2}(10)^2\left(\frac{\pi}{3}\right) = \frac{50\pi}{3} \approx 52.36\text{ cm}^2$.</p>
+      </div>
+      <a class="back-to-top" href="#top">&uarr; Back to Top</a>
+    </section>
+
+    <!-- ==================== CHAPTER 6 ==================== -->
+    <section class="chapter" id="ch6">
+      <h1 class="chapter-title">Chapter 6: Graphs of Trigonometric Functions</h1>
+      <p>Because trigonometric functions repeat around the unit circle, they are <strong>periodic functions</strong>: $f(x + P) = f(x)$, where the smallest positive constant $P$ is the <strong>period</strong>.</p>
+
+      <h2>6.1 Graphs of Sine and Cosine Functions</h2>
+      <h3>Parent Functions</h3>
+      <ul>
+        <li><strong>$y = \sin x$:</strong> Domain $(-\infty, \infty)$; Range $[-1, 1]$; Period $2\pi$; Amplitude $1$; Odd (origin symmetry).
+          <br>5 Key Points on $[0, 2\pi]$: $(0,0) \to (\frac{\pi}{2}, 1) \to (\pi, 0) \to (\frac{3\pi}{2}, -1) \to (2\pi, 0)$.
+        </li>
+        <li><strong>$y = \cos x$:</strong> Domain $(-\infty, \infty)$; Range $[-1, 1]$; Period $2\pi$; Amplitude $1$; Even ($y$-axis symmetry).
+          <br>5 Key Points on $[0, 2\pi]$: $(0,1) \to (\frac{\pi}{2}, 0) \to (\pi, -1) \to (\frac{3\pi}{2}, 0) \to (2\pi, 1)$.
+        </li>
+      </ul>
+
+      <h3>General Transformations</h3>
+      <p>Always write the function in <strong>factored form</strong> (factor out $B$, assuming $B &gt; 0$):</p>
+      <div class="formula-box">
+        $$y = A\sin\big(B(x - C)\big) + D \qquad \text{or} \qquad y = A\cos\big(B(x - C)\big) + D$$
+        <ul>
+          <li><strong>Amplitude:</strong> $|A|$ (if $A &lt; 0$, reflected across the midline).</li>
+          <li><strong>Period:</strong> $P = \dfrac{2\pi}{B}$.</li>
+          <li><strong>Phase Shift:</strong> $C$ units ($+$ right, $-$ left).</li>
+          <li><strong>Vertical Shift (Midline):</strong> $y = D$. Range is $[D - |A|,\ D + |A|]$.</li>
+        </ul>
+      </div>
+
+      <div class="example-box">
+        <span class="box-title">Step-by-Step Worked Example</span>
+        <p>Graph one cycle of $y = -2\sin(3x - \pi) + 1$.</p>
+        <ol>
+          <li>Factor out $B$: $y = -2\sin\big(3(x - \frac{\pi}{3})\big) + 1$.</li>
+          <li>Traits: Amplitude $= 2$ (reflected); Period $P = \frac{2\pi}{3}$; Phase shift $= \frac{\pi}{3}$ right; Midline $y = 1$ (Range $[-1, 3]$).</li>
+          <li>Cycle interval: Starts at $\frac{\pi}{3}$, ends at $\frac{\pi}{3} + \frac{2\pi}{3} = \pi$. Step size $= \frac{P}{4} = \frac{\pi}{6}$.</li>
+          <li>Pattern (reflected sine: Midline &rarr; Min &rarr; Midline &rarr; Max &rarr; Midline):
+            $$\left(\frac{\pi}{3}, 1\right) \to \left(\frac{\pi}{2}, -1\right) \to \left(\frac{2\pi}{3}, 1\right) \to \left(\frac{5\pi}{6}, 3\right) \to (\pi, 1)$$
+          </li>
+        </ol>
+      </div>
+
+      <h2>6.2 Graphs of Tangent and Cotangent Functions</h2>
+      <ul>
+        <li><strong>$y = \tan x = \frac{\sin x}{\cos x}$:</strong> VAs at $x = \frac{\pi}{2} + \pi k$; Range $(-\infty, \infty)$; <strong>Period $\pi$</strong>; No amplitude. Central cycle on $(-\frac{\pi}{2}, \frac{\pi}{2})$ passes through $(-\frac{\pi}{4}, -1), (0, 0), (\frac{\pi}{4}, 1)$ (always increases).</li>
+        <li><strong>$y = \cot x = \frac{\cos x}{\sin x}$:</strong> VAs at $x = \pi k$; Range $(-\infty, \infty)$; <strong>Period $\pi$</strong>. Cycle on $(0, \pi)$ passes through $(\frac{\pi}{4}, 1), (\frac{\pi}{2}, 0), (\frac{3\pi}{4}, -1)$ (always decreases).</li>
+      </ul>
+      <p><strong>Transformations ($y = A\tan(Bx - C) + D$):</strong> Period $P = \dfrac{\pi}{|B|}$. Find two consecutive asymptotes by solving $-\frac{\pi}{2} &lt; Bx - C &lt; \frac{\pi}{2}$ (for $\tan$) or $0 &lt; Bx - C &lt; \pi$ (for $\cot$).</p>
+
+      <div class="example-box">
+        <span class="box-title">Worked Example</span>
+        <p>Find the period and two consecutive asymptotes for $y = 3\tan\left(2x + \frac{\pi}{2}\right)$.</p>
+        <p>Period: $P = \frac{\pi}{2}$. &nbsp; Asymptotes: $-\frac{\pi}{2} &lt; 2x + \frac{\pi}{2} &lt; \frac{\pi}{2} \implies -\pi &lt; 2x &lt; 0 \implies -\frac{\pi}{2} &lt; x &lt; 0$. VAs at $x = -\frac{\pi}{2}$ and $x = 0$.</p>
+      </div>
+
+      <h2>6.3 Graphs of Secant and Cosecant Functions</h2>
+      <p>Because $\sec x = \frac{1}{\cos x}$ and $\csc x = \frac{1}{\sin x}$, lightly sketch the <strong>reciprocal guide function</strong> ($\cos$ or $\sin$) first:</p>
+      <ul>
+        <li><strong>$y = \sec x$ (Guide: $\cos x$):</strong> VAs where $\cos x = 0$ ($x = \frac{\pi}{2} + \pi k$); Range $(-\infty, -1] \cup [1, \infty)$; Period $2\pi$.</li>
+        <li><strong>$y = \csc x$ (Guide: $\sin x$):</strong> VAs where $\sin x = 0$ ($x = \pi k$); Range $(-\infty, -1] \cup [1, \infty)$; Period $2\pi$.</li>
+      </ul>
+      <p><strong>Graphing Method:</strong> (1) Lightly dash the guide curve ($A\cos(\dots)+D$ or $A\sin(\dots)+D$); (2) Draw vertical asymptotes everywhere the guide curve crosses its midline $y = D$; (3) Draw upward U-shapes at every peak and downward U-shapes at every valley.</p>
+      <a class="back-to-top" href="#top">&uarr; Back to Top</a>
+    </section>
+
+    <!-- ==================== CHAPTER 7 ==================== -->
+    <section class="chapter" id="ch7">
+      <h1 class="chapter-title">Chapter 7: Inverse Trigonometric Functions</h1>
+
+      <h2>7.1 Graphs &amp; Definitions of the Six Inverse Trig Functions</h2>
+      <p>A function only has an inverse <em>function</em> if it is <strong>one-to-one</strong> (passes the Horizontal Line Test). Because trig functions are periodic, we <strong>restrict the domain</strong> of each function to a specific interval where it takes on every output once, then reflect that piece across $y = x$.</p>
+      <div class="note-box">
+        <span class="box-title">Notation Warning:</span> $\sin^{-1} x$ (or $\arcsin x$) means the <strong>angle whose sine is $x$</strong>. It does <strong>NOT</strong> mean $\frac{1}{\sin x}$!
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Inverse Function</th>
+              <th>Domain (Input $x$)</th>
+              <th>Range / Angles (Output $y$)</th>
+              <th>Quadrants</th>
+              <th>Key Graph Features</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>$y = \sin^{-1} x$ ($\arcsin x$)</strong></td>
+              <td>$[-1, 1]$</td>
+              <td>$\left[-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right]$</td>
+              <td>QI ($+$), QIV ($-$)</td>
+              <td>Odd; increasing from $(-1, -\frac{\pi}{2})$ to $(1, \frac{\pi}{2})$.</td>
+            </tr>
+            <tr>
+              <td><strong>$y = \cos^{-1} x$ ($\arccos x$)</strong></td>
+              <td>$[-1, 1]$</td>
+              <td>$[0, \pi]$</td>
+              <td>QI ($+$), QII ($-$)</td>
+              <td>Decreasing from $(-1, \pi)$ to $(1, 0)$.</td>
+            </tr>
+            <tr>
+              <td><strong>$y = \tan^{-1} x$ ($\arctan x$)</strong></td>
+              <td>$(-\infty, \infty)$</td>
+              <td>$\left(-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right)$</td>
+              <td>QI ($+$), QIV ($-$)</td>
+              <td>Odd; increasing; <strong>HAs</strong> at $y = \pm\frac{\pi}{2}$.</td>
+            </tr>
+            <tr>
+              <td><strong>$y = \cot^{-1} x$ ($\text{arccot } x$)</strong></td>
+              <td>$(-\infty, \infty)$</td>
+              <td>$(0, \pi)$</td>
+              <td>QI ($+$), QII ($-$)</td>
+              <td>Decreasing; <strong>HAs</strong> at $y = 0$ and $y = \pi$.</td>
+            </tr>
+            <tr>
+              <td><strong>$y = \sec^{-1} x$ ($\text{arcsec } x$)</strong></td>
+              <td>$(-\infty, -1] \cup [1, \infty)$</td>
+              <td>$[0, \frac{\pi}{2}) \cup (\frac{\pi}{2}, \pi]$</td>
+              <td>QI ($+$), QII ($-$)</td>
+              <td>HA at $y = \frac{\pi}{2}$; endpoints $(-1,\pi), (1,0)$.</td>
+            </tr>
+            <tr>
+              <td><strong>$y = \csc^{-1} x$ ($\text{arccsc } x$)</strong></td>
+              <td>$(-\infty, -1] \cup [1, \infty)$</td>
+              <td>$[-\frac{\pi}{2}, 0) \cup (0, \frac{\pi}{2}]$</td>
+              <td>QI ($+$), QIV ($-$)</td>
+              <td>HA at $y = 0$; endpoints $(-1,-\frac{\pi}{2}), (1,\frac{\pi}{2})$.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>Inverse Circular Relations vs. Functions:</strong> An <em>inverse circular relation</em> (e.g., $\text{Arcsin } x$ with a capital A, or solving $\sin y = x$) has <strong>infinitely many</strong> outputs. An <em>inverse trig function</em> ($\arcsin x$ or $\sin^{-1} x$) outputs <strong>only the single principal value</strong> in the restricted range above.</p>
+
+      <h2>7.2 Evaluating Inverse Expressions &amp; Compositions</h2>
+      <ol>
+        <li><strong>Direct Evaluation:</strong> $\sin^{-1}\left(-\frac{1}{2}\right) = -\frac{\pi}{6}$ (NOT $\frac{11\pi}{6}$); &nbsp; $\cos^{-1}\left(-\frac{\sqrt{2}}{2}\right) = \frac{3\pi}{4}$.</li>
+        <li><strong>Cancellation Properties:</strong> $\sin(\sin^{-1} x) = x$ for $x \in [-1, 1]$. However, $\sin^{-1}(\sin\theta) = \theta$ is <strong>ONLY</strong> true if $\theta \in [-\frac{\pi}{2}, \frac{\pi}{2}]$! Otherwise, evaluate inside-out:
+          $$\cos^{-1}\left(\cos\frac{5\pi}{4}\right) = \cos^{-1}\left(-\frac{\sqrt{2}}{2}\right) = \frac{3\pi}{4}$$
+        </li>
+      </ol>
+      <div class="example-box">
+        <span class="box-title">Worked Example (Mixed Composition — Draw a Triangle!)</span>
+        <p>Find the exact value of $\sin\left(\arccos\left(-\frac{3}{5}\right)\right)$.</p>
+        <ol>
+          <li>Let $\theta = \arccos\left(-\frac{3}{5}\right)$, so $\cos\theta = -\frac{3}{5}$ and $\theta \in [0, \pi]$ (<strong>QII</strong>).</li>
+          <li>In QII, $x = -3$, $r = 5$, so $y = +\sqrt{5^2 - (-3)^2} = +4$.</li>
+          <li>Therefore, $\sin\theta = \frac{y}{r} = \frac{4}{5}$.</li>
+        </ol>
+      </div>
+
+      <h2>7.3 Trigonometric Equations</h2>
+      <p>Check whether a problem asks for <strong>interval solutions</strong> (e.g., $[0, 2\pi)$) or <strong>all real solutions</strong> (add $+2\pi k$ for $\sin, \cos, \csc, \sec$; add $+\pi k$ for $\tan, \cot$).</p>
+
+      <div class="example-box">
+        <span class="box-title">Worked Examples (Solving Equations)</span>
+        <ol>
+          <li><strong>Factoring:</strong> Solve $2\cos^2 x - \cos x - 1 = 0$ on $[0, 2\pi)$.
+            <br>$(2\cos x + 1)(\cos x - 1) = 0 \implies \cos x = -\frac{1}{2}$ or $\cos x = 1 \implies x \in \left\{0,\ \frac{2\pi}{3},\ \frac{4\pi}{3}\right\}$.
+          </li>
+          <li><strong>Using Identities:</strong> Solve $\sin^2 x = 1 - \cos x$ on $[0, 2\pi)$.
+            <br>$1 - \cos^2 x = 1 - \cos x \implies \cos^2 x - \cos x = 0 \implies \cos x(\cos x - 1) = 0 \implies x \in \left\{0,\ \frac{\pi}{2},\ \frac{3\pi}{2}\right\}$.
+            <br><em>(Never divide both sides by $\cos x$, or you lose $\cos x = 0$!)</em>
+          </li>
+          <li><strong>Multiple-Angle:</strong> Solve $\sin(2x) = \frac{\sqrt{3}}{2}$ on $[0, 2\pi)$.
+            <br>Write general solution for $2x$ <em>first</em>: $2x = \frac{\pi}{3} + 2\pi k$ or $2x = \frac{2\pi}{3} + 2\pi k$.
+            <br>Divide by $2$: $x = \frac{\pi}{6} + \pi k$ or $x = \frac{\pi}{3} + \pi k$. Plug in $k=0,1$: $x \in \left\{\frac{\pi}{6},\ \frac{\pi}{3},\ \frac{7\pi}{6},\ \frac{4\pi}{3}\right\}$.
+          </li>
+          <li><strong>Squaring Both Sides:</strong> If you square both sides of an equation, you <strong>MUST check all answers</strong> in the original equation to discard extraneous solutions.</li>
+        </ol>
+      </div>
+      <a class="back-to-top" href="#top">&uarr; Back to Top</a>
+    </section>
+
+    <!-- ==================== CHAPTER 8 ==================== -->
+    <section class="chapter" id="ch8">
+      <h1 class="chapter-title">Chapter 8: Exponential and Logarithmic Functions</h1>
+
+      <h2>8.1 The Exponential Function</h2>
+      <p>An <strong>exponential function</strong> has the variable in the exponent: $f(x) = b^x$, where $b &gt; 0$ and $b \neq 1$.</p>
+      <ul>
+        <li><strong>Domain:</strong> $(-\infty, \infty)$; <strong>Range:</strong> $(0, \infty)$ (strictly positive!).</li>
+        <li><strong>$y$-intercept:</strong> $(0, 1)$; <strong>No $x$-intercept</strong>; <strong>Horizontal Asymptote:</strong> $y = 0$.</li>
+        <li><strong>Behavior:</strong> If $b &gt; 1$, <strong>Exponential Growth</strong> (increasing). If $0 &lt; b &lt; 1$, <strong>Exponential Decay</strong> (decreasing).</li>
+        <li><strong>One-to-One Property:</strong> $b^u = b^v \iff u = v$. &nbsp;<em>Example:</em> $2^{3x-1} = 32 = 2^5 \implies 3x - 1 = 5 \implies x = 2$.</li>
+      </ul>
+      <div class="formula-box">
+        <p><strong>Natural Base $e$:</strong> As $n \to \infty$, $\left(1 + \frac{1}{n}\right)^n \to e \approx 2.71828$.</p>
+        <ul>
+          <li><strong>Compound Interest ($n$ times/year):</strong> $A = P\left(1 + \dfrac{r}{n}\right)^{nt}$</li>
+          <li><strong>Continuous Compounding:</strong> $A = Pe^{rt}$</li>
+        </ul>
+      </div>
+
+      <h2>8.2 The Logarithmic Function</h2>
+      <p>The inverse of $f(x) = b^x$ is the <strong>logarithmic function</strong>:</p>
+      <div class="formula-box">
+        $$\mathbf{y = \log_b x \iff b^y = x} \qquad (x &gt; 0,\ b &gt; 0,\ b \neq 1)$$
+        <p style="margin:0.4rem 0 0 0;"><strong>Golden Mantra:</strong> <em>"A logarithm is an exponent!"</em> ($\log_2 8 = 3$ because $2^3 = 8$.)</p>
+      </div>
+      <ul>
+        <li><strong>Special Logs:</strong> Common Log ($\log x = \log_{10} x$); Natural Log ($\ln x = \log_e x$).</li>
+        <li><strong>Graph Properties ($y = \log_b x$):</strong> Domain $(0, \infty)$ (<strong>arguments must be positive!</strong>); Range $(-\infty, \infty)$; $x$-intercept $(1, 0)$; No $y$-intercept; <strong>Vertical Asymptote:</strong> $x = 0$.</li>
+      </ul>
+
+      <h3>Laws of Logarithms ($b&gt;0, b\neq 1, M&gt;0, N&gt;0$)</h3>
+      <div class="formula-box">
+        <ol style="margin:0;">
+          <li><strong>Basic:</strong> $\log_b 1 = 0$, $\quad \log_b b = 1$</li>
+          <li><strong>Inverse:</strong> $\log_b(b^x) = x$, $\quad b^{\log_b x} = x \ (x&gt;0)$</li>
+          <li><strong>Product Rule:</strong> $\log_b(MN) = \log_b M + \log_b N$</li>
+          <li><strong>Quotient Rule:</strong> $\log_b\left(\dfrac{M}{N}\right) = \log_b M - \log_b N$</li>
+          <li><strong>Power Rule:</strong> $\log_b(M^p) = p\log_b M$</li>
+          <li><strong>Change of Base Formula:</strong> $\log_b M = \dfrac{\ln M}{\ln b} = \dfrac{\log M}{\log b}$</li>
+        </ol>
+      </div>
+      <div class="note-box">
+        <span class="box-title">Common Traps to Avoid:</span> $\log_b(M + N) \neq \log_b M + \log_b N$, and $\dfrac{\log_b M}{\log_b N} \neq \log_b(M - N)$.
+      </div>
+
+      <h3>Solving Exponential and Logarithmic Equations</h3>
+      <div class="example-box">
+        <span class="box-title">Worked Examples</span>
+        <ol>
+          <li><strong>Exponential Equation (Unlike Bases):</strong> Solve $5^{x+1} = 12$.
+            $$\ln(5^{x+1}) = \ln 12 \implies (x+1)\ln 5 = \ln 12 \implies x = \frac{\ln 12}{\ln 5} - 1 \approx 0.544$$
+          </li>
+          <li><strong>Logarithmic Equation (Always Check Domain!):</strong> Solve $\log_2 x + \log_2(x - 2) = 3$.
+            <ul>
+              <li>Condense: $\log_2\big(x(x - 2)\big) = 3 \implies x(x - 2) = 2^3 \implies x^2 - 2x - 8 = 0$.</li>
+              <li>Factor: $(x - 4)(x + 2) = 0 \implies x = 4$ or $x = -2$.</li>
+              <li>Check in original equation: $x = 4$ gives $\log_2(4) + \log_2(2) = 3$ (Valid). $x = -2$ makes $\log_2(-2)$ undefined (Extraneous—reject!).</li>
+              <li>Final Answer: $x = 4$.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+      <a class="back-to-top" href="#top">&uarr; Back to Top</a>
+    </section>
+
+  </div>
+
+<script>
+(function () {
+  var field = document.getElementById('review-search');
+  var clear = document.getElementById('clear-search');
+  var status = document.getElementById('search-status');
+  var targets = Array.from(document.querySelectorAll('.module, .chapter, .quiz-card'));
+  var progress = document.querySelector('.reading-progress span');
+  var track = document.querySelector('.reading-progress');
+  function applySearch() {
+    var query = field.value.trim().toLocaleLowerCase();
+    var shown = 0;
+    targets.forEach(function (item) {
+      var match = !query || item.textContent.toLocaleLowerCase().includes(query);
+      item.hidden = !match;
+      if (match) shown++;
+    });
+    clear.disabled = !field.value;
+    status.textContent = query ? (shown ? shown + ' matching section' + (shown === 1 ? '' : 's') : 'No matching topics — try another search.') : 'All topics visible';
+  }
+  field.addEventListener('input', applySearch);
+  clear.addEventListener('click', function () { field.value = ''; applySearch(); field.focus(); });
+  field.addEventListener('keydown', function (event) { if (event.key === 'Escape' && field.value) { field.value = ''; applySearch(); } });
+  function updateProgress() {
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    var value = max > 0 ? Math.min(100, Math.max(0, window.scrollY / max * 100)) : 0;
+    progress.style.width = value + '%';
+    track.setAttribute('aria-valuenow', String(Math.round(value)));
+  }
+  window.addEventListener('scroll', updateProgress, { passive: true });
+  window.addEventListener('resize', updateProgress);
+  updateProgress();
+})();
+</script>
+</body>
+</html>

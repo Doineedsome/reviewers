@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Geometry, proofs, quadratics, similarity, trigonometry, data and probability." />
+  <meta name="theme-color" content="#172033" />
+  <title>Grade 9 Mathematics | Reviewer Hub</title>
+  <style>
+:root{color-scheme:light;--accent:#6257e8;--wash:#efedff;--ink:#172033;--muted:#6b778c;--line:#e5e9f0;--paper:#fff;--canvas:#f5f7fb;--shadow:0 14px 40px rgba(24,38,65,.07);--radius:17px}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}body{margin:0;background:var(--canvas);color:var(--ink);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}a{color:var(--accent);text-underline-offset:3px}button,input{font:inherit}header{position:relative;isolation:isolate;overflow:hidden;padding:clamp(3.3rem,8vw,6rem) 1.25rem clamp(2.8rem,6vw,4.3rem);text-align:center;color:#fff;background:radial-gradient(ellipse at 15% 0%,#ffffff1a,transparent 40%),linear-gradient(135deg,#111a2f 0%,#202c49 65%,var(--accent) 160%)}header:after{content:"";position:absolute;z-index:-1;width:420px;height:420px;border:1px solid #ffffff17;border-radius:50%;right:-150px;top:-230px;box-shadow:0 0 0 38px #ffffff08,0 0 0 78px #ffffff06}header h1{margin:.7rem auto .75rem;max-width:950px;font-size:clamp(2rem,5vw,3.65rem);line-height:1.08;letter-spacing:-.045em;color:#fff}header p{max-width:740px;margin:.7rem auto 0;color:#d9e1f1;font-size:clamp(.95rem,1.5vw,1.1rem)}.eyebrow{font-size:.7rem;letter-spacing:.16em;font-weight:800;color:#d6def0;text-transform:uppercase}.hero-mark{display:inline-flex;align-items:center;gap:.55rem;padding:.38rem .75rem;border:1px solid #ffffff30;border-radius:999px;background:#ffffff12}.hero-mark i{width:7px;height:7px;border-radius:50%;background:#9ee8d9}.reading-progress{position:fixed;inset:0 0 auto;z-index:120;height:3px}.reading-progress span{display:block;width:0;height:100%;background:var(--accent);transition:width .08s linear}.sitebar{position:sticky;top:3px;z-index:80;display:flex;align-items:center;gap:.7rem;padding:.62rem max(1rem,calc((100vw - 1100px)/2));border-bottom:1px solid #e1e6ef;background:#fffffff0;backdrop-filter:blur(15px)}.back-home,.print-action,.clear-search{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);text-decoration:none;font-size:.83rem;font-weight:700;white-space:nowrap;padding:.53rem .75rem;transition:transform .18s,border-color .18s,background .18s}.back-home:hover,.print-action:hover,.clear-search:hover{transform:translateY(-1px);border-color:var(--accent);background:var(--wash)}.search-wrap{position:relative;display:flex;align-items:center;gap:.45rem;max-width:460px;flex:1;margin:auto}.search-wrap input{width:100%;min-width:90px;padding:.59rem .75rem .59rem 2.15rem;border:1px solid var(--line);border-radius:10px;background:#f8f9fc;outline:none}.search-wrap input:focus{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 15%,transparent)}.search-icon{position:absolute;left:.77rem;color:#8792a6;pointer-events:none}.clear-search{padding:.55rem .65rem;font-size:.78rem}.clear-search:disabled{opacity:.45;cursor:default;transform:none}.search-status{max-width:1100px;min-height:1.2rem;margin:.25rem auto 0;padding:0 1.25rem;color:var(--muted);font-size:.8rem}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}main,.container{max-width:1100px;margin:1.35rem auto 4rem;padding:0 1.25rem}.container{padding-top:.5rem}.toc-box,nav.toc{margin:1.4rem 0 2rem;padding:1.2rem 1.35rem;border:1px solid var(--line);border-radius:var(--radius);background:var(--paper);box-shadow:var(--shadow)}.toc-box>strong,nav.toc h2{display:block;margin:0 0 .7rem;color:var(--ink);font-size:1rem}nav.toc h2{border:0;padding:0}.toc-grid,nav.toc ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.35rem 1.2rem;margin:.5rem 0 0;padding-left:1.2rem;font-size:.88rem}.toc-grid a,nav.toc a{color:var(--accent);font-weight:600;text-decoration:none}.toc-grid a:hover,nav.toc a:hover{text-decoration:underline}.term-banner{display:flex;align-items:center;justify-content:space-between;gap:.55rem 1rem;flex-wrap:wrap;margin:2.15rem 0 1rem;padding:1.1rem 1.35rem;border-radius:var(--radius);background:linear-gradient(115deg,var(--accent),color-mix(in srgb,var(--accent) 70%,#111a2f));color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--accent) 13%,transparent)}.term-banner h2{margin:0;color:inherit;font-size:clamp(1rem,2vw,1.25rem);line-height:1.35}.term-banner span{font-size:.78rem;color:#ffffffd9;font-weight:650}.term-banner.t2,.term-banner.dg{background:linear-gradient(115deg,#117a74,#155c73)}.term-banner.t3,.term-banner.sm{background:linear-gradient(115deg,#6551ce,#443a91)}.term-banner.ms,.term-banner.au{background:linear-gradient(115deg,#ad6817,#76511d)}.term-banner.qz{background:linear-gradient(115deg,#202c43,#384762)}.term-banner.ex{background:linear-gradient(115deg,#2858aa,#3c79bf)}.module,.quiz-card,.chapter{margin:0 0 1rem;padding:clamp(1rem,3vw,1.55rem);border:1px solid var(--line);border-radius:var(--radius);background:var(--paper);box-shadow:0 7px 25px #18264109}.module:hover{box-shadow:var(--shadow)}.module-header{display:flex;align-items:flex-start;justify-content:space-between;gap:.5rem 1rem;flex-wrap:wrap;margin-bottom:.95rem;padding-bottom:.75rem;border-bottom:1px solid var(--line)}.module-header h3{margin:0;color:var(--ink);font-size:clamp(1.05rem,2vw,1.23rem);line-height:1.4;letter-spacing:-.02em}.week-tag,.tag{display:inline-flex;align-items:center;border-radius:999px;padding:.24rem .62rem;background:var(--wash);color:var(--accent);font-size:.72rem;font-weight:800}.week-tag.t2,.tag.dg{background:#e9f6f4;color:#117a74}.week-tag.t3,.tag.sm{background:#f0edff;color:#6551ce}.week-tag.ms,.tag.au{background:#fff4df;color:#9a6418}h2{color:var(--ink)}h4{margin:1.35rem 0 .5rem;padding-left:.7rem;border-left:3px solid var(--accent);font-size:1rem;line-height:1.42;color:#23304a}.module h4:first-child{margin-top:.45rem}p{margin:.55rem 0 .85rem}ul,ol{margin:.4rem 0 .9rem;padding-left:1.3rem}li{margin:.23rem 0}.callout,.formula-box,.math-block,.example,.example-box,.diagram-box{margin:.9rem 0;padding:.95rem 1.05rem;border:1px solid var(--line);border-radius:12px;background:#f9faff}.callout{font-size:.93rem}.callout-title,.example-head,.example-box .box-title{display:block;margin-bottom:.3rem;font-weight:800}.callout.formula,.callout.key,.formula-box{background:var(--wash);border-color:color-mix(in srgb,var(--accent) 18%,white)}.callout.tip{background:#eef9f5;border-color:#cceadd}.callout.warn,.note-box{background:#fff6ed;border-color:#f3d7b8}.callout.marisci,.callout.note{background:#fff8e9;border-color:#efdfb2}.example,.example-box{border-left:3px solid var(--accent)}.diagram-box{text-align:center}.diagram-box svg{max-width:100%;height:auto}.diagram-caption{margin-top:.35rem;color:var(--muted);font-size:.79rem;font-weight:650}.math,.chem{font-family:"Cambria Math","STIX Two Math",Georgia,serif}.math-block,.formula-box{text-align:center;overflow-x:auto;font-size:1rem}.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .15em;font-size:.92em;line-height:1.15}.frac .num{border-bottom:1.5px solid currentColor;padding:0 .25em 1px}.frac .den{padding:1px .25em 0}.sqrt{display:inline-block;border-top:1.5px solid currentColor;padding:0 2px;margin-left:1px}.seg{text-decoration:overline;text-decoration-thickness:1.5px}code{padding:.1rem .34rem;border-radius:5px;background:#eef1f6;color:#202b40;font:.88em ui-monospace,SFMono-Regular,Consolas,monospace}table{width:100%;border-collapse:collapse;margin:.9rem 0;font-size:.88rem}th,td{border:1px solid var(--line);padding:.58rem .68rem;text-align:left;vertical-align:top}th{background:#f2f4f9;color:#25324b;font-weight:750}tr:nth-child(even) td{background:#fafbfe}.center-table th,.center-table td{text-align:center}.table-wrap{max-width:100%;overflow-x:auto;margin:.9rem 0}.two-col{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));align-items:start;gap:.9rem;margin:.8rem 0}.two-col>*{min-width:0}.quiz-card{padding:1.05rem 1.15rem}.quiz-q{margin-bottom:.6rem;font-weight:750}.options{display:grid;gap:.4rem;margin-bottom:.65rem}.options label{display:flex;align-items:flex-start;gap:.5rem;padding:.5rem .65rem;border:1px solid var(--line);border-radius:9px;background:white;cursor:pointer}.options label:hover{background:var(--wash);border-color:color-mix(in srgb,var(--accent) 30%,white)}.options input{margin-top:.35rem;accent-color:var(--accent)}.sol-btn,.check-all-btn,.decoder-row button{border:0;border-radius:9px;padding:.52rem .82rem;background:#202c43;color:#fff;font-size:.83rem;font-weight:750;transition:transform .15s,opacity .15s}.sol-btn:hover,.check-all-btn:hover,.decoder-row button:hover{transform:translateY(-1px);opacity:.9}.check-all-btn{background:var(--accent);padding:.63rem .95rem}.sol-box{display:none;margin-top:.7rem;padding:.78rem .95rem;border:1px solid #cde8d9;border-radius:9px;background:#f0faf4;font-size:.91rem}.sol-box.open{display:block}.quiz-controls{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin:1rem 0}.score-pill{padding:.48rem .7rem;border-radius:9px;background:#edf0f5;font-size:.86rem;font-weight:750}.decoder-box{padding:1rem;border:1px solid #e2dafa;border-radius:12px;background:#f8f5ff}.decoder-row{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin:.6rem 0}.decoder-row input{max-width:240px;padding:.58rem .68rem;border:1px solid #c9b9f3;border-radius:9px}.decoder-row button{background:var(--accent)}.decoder-out{min-height:1.3em;font-weight:700}.c-chip{display:inline-block;width:12px;height:12px;margin-right:5px;border:1px solid #0003;border-radius:3px;vertical-align:middle}.chapter{margin:2rem 0;padding:1.15rem 1.3rem}h1.chapter-title{margin:.1rem 0 1.15rem;padding:.85rem 1.05rem;border-radius:12px;background:linear-gradient(115deg,var(--accent),color-mix(in srgb,var(--accent) 70%,#121a2c));color:#fff;font-size:clamp(1.25rem,3vw,1.7rem);line-height:1.3}h2{margin-top:1.65rem;padding-bottom:.38rem;border-bottom:1px solid var(--line);font-size:1.2rem}h3{font-size:1.1rem}.back-to-top{display:inline-block;margin:.6rem 0;color:var(--accent);font-size:.84rem;font-weight:650;text-decoration:none}.hidden-section,[hidden]{display:none!important}@media(max-width:720px){body{font-size:15px}.sitebar{gap:.4rem;padding:.52rem .65rem}.back-home,.print-action{padding:.52rem .58rem;font-size:.78rem}.search-wrap{max-width:none}.clear-search{font-size:0;padding:.55rem}.toc-grid,nav.toc ol{grid-template-columns:1fr}.term-banner{align-items:flex-start;flex-direction:column}.table-wrap,table{font-size:.82rem}th,td{padding:.48rem .52rem}}@media(max-width:420px){.sitebar{flex-wrap:wrap}.back-home{order:0}.print-action{order:1;margin-left:auto}.search-wrap{order:2;flex-basis:100%;max-width:none}.search-status{margin-top:.35rem}.hero-mark{font-size:.65rem}header p{font-size:.94rem}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}@media print{body{background:white;color:#111;font-size:10.5pt}.reading-progress,.sitebar,.search-status,.back-to-top,.sol-btn,.quiz-controls,.decoder-box{display:none!important}header{padding:1rem;background:white!important;color:#111!important}header h1,header p{color:#111!important}main,.container{max-width:none;margin:0;padding:0}.module,.quiz-card,.chapter,.toc-box,nav.toc{box-shadow:none;border-color:#bbb;break-inside:avoid}.hidden-section,[hidden]{display:block!important}.sol-box{display:block!important}a{color:#111;text-decoration:none}.term-banner,h1.chapter-title{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+</style>
+</head>
+<body>
+<div class="reading-progress" role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
+
+<header>
+  <div class="hero-mark"><i aria-hidden="true"></i><span class="eyebrow">MATHEMATICS · REVIEWER</span></div>
+  <h1>Grade 9 Mathematics</h1>
+  <p>Geometry, proofs, quadratics, similarity, trigonometry, data and probability.</p>
+</header>
+<div class="sitebar" aria-label="Reviewer tools">
+      <a class="back-home" href="index.html" aria-label="Return to the Reviewer Hub">← <span>Reviewer hub</span></a>
+      <form class="search-wrap" role="search" onsubmit="return false">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <label class="sr-only" for="review-search">Search this reviewer</label>
+        <input id="review-search" type="search" placeholder="Search topics, formulas, examples…" autocomplete="off" />
+        <button class="clear-search" id="clear-search" type="button" aria-label="Clear search" disabled>Clear</button>
+      </form>
+      <button class="print-action" type="button" onclick="window.print()">Print / PDF</button>
+    </div>
+    <p class="search-status" id="search-status" aria-live="polite">All topics visible</p>
+
+<main>
+
+  <section class="toc-box" id="topics">
+    <strong>Quick Jump — Complete Competency Checklist</strong>
+    <div class="toc-grid">
+      <div>
+        <strong>TERM 2</strong><br/>
+        <a href="#t2-m1">1. Trapezoids, Kites, &amp; Reasoning (Wks 1–2)</a><br/>
+        <a href="#t2-m2">2. Postulates, Theorems, &amp; Triangle Congruence (Wk 3)</a><br/>
+        <a href="#t2-m3">3. Congruence Applications (Wk 4)</a><br/>
+        <a href="#t2-m4">4. Constructions, 4 Centers, &amp; 2-Column Proofs (Wk 5)</a><br/>
+        <a href="#t2-m5">5. Quadratic Functions, Parameters, &amp; Graphing (Wks 6–8)</a><br/>
+        <a href="#t2-m6">6. Zeros, Solving Equations, &amp; Applications (Wks 9–10)</a>
+      </div>
+      <div>
+        <strong>TERM 3</strong><br/>
+        <a href="#t3-m1">7. Polygon &amp; Triangle Similarity + Geometric Mean (Wks 1–2)</a><br/>
+        <a href="#t3-m2">8. Special Right Triangles: 30-60-90 &amp; 45-45-90 (Wks 2–3)</a><br/>
+        <a href="#t3-m3">9. Direct &amp; Inverse Variation: Tables &amp; Graphs (Wks 3–4)</a><br/>
+        <a href="#t3-m4">10. Triangle Theorems &amp; Inequalities + Hinge (Wks 5–7)</a><br/>
+        <a href="#t3-m5">11. Right Triangle Trigonometry &amp; Elevation/Depression (Wks 5–8)</a><br/>
+        <a href="#t3-m6">12. Misleading Data &amp; Simple/Compound Probability (Wks 9–10)</a>
+      </div>
+      <div>
+        <strong>MARISCI &amp; ASSESSMENT</strong><br/>
+        <a href="#ms-trig">13. MariSci Trig 9: Standard Position &amp; 6 Ratios</a><br/>
+        <a href="#ms-spstem">14. MariSci SPSTEM: MIM &amp; Research Integration</a><br/>
+        <a href="#quiz-sec">15. Interactive Mastery Quiz (12 Items)</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TERM 2 ==================== -->
+  <div class="view-group" data-group="term2">
+    <div class="term-banner t2">
+      <h2>TERM 2: QUADRILATERALS, FORMAL PROOFS, &amp; QUADRATICS</h2>
+      <span>Weeks 1–10 • Measurement &amp; Geometry + Number &amp; Algebra</span>
+    </div>
+
+    <article class="module t2-border" id="t2-m1">
+      <div class="module-header">
+        <h3>1. Trapezoids, Kites, &amp; Inductive vs. Deductive Reasoning</h3>
+        <span class="week-tag t2">Term 2 • Weeks 1–2</span>
+      </div>
+
+      <h4>A. Parts, Secondary Parts, &amp; Properties of a Trapezoid</h4>
+      <p>A <strong>trapezoid</strong> is a quadrilateral with at least one pair (or in strict convention, exactly one pair) of parallel sides called <strong>bases</strong> (<span class="math">b<sub>1</sub>, b<sub>2</sub></span>). The non-parallel sides are <strong>legs</strong>. Secondary parts include the <strong>altitude</strong> (perpendicular height <span class="math">h</span> between bases), <strong>diagonals</strong>, and the <strong>median (midsegment)</strong>.</p>
+      <ul>
+        <li><strong>Same-Side Interior Angles:</strong> Angles along the same leg are supplementary (<span class="math">m&ang;A + m&ang;D = 180&deg;</span> and <span class="math">m&ang;B + m&ang;C = 180&deg;</span>).</li>
+        <li><strong>Median (Midsegment) Theorem:</strong> Connects the midpoints of the two legs, is parallel to both bases, and equals the average of the bases.</li>
+        <li><strong>Isosceles Trapezoid:</strong> A trapezoid with congruent legs. Properties:
+          <ol>
+            <li>Both pairs of <strong>base angles</strong> are congruent (<span class="math">&ang;A &cong; &ang;B</span>, <span class="math">&ang;D &cong; &ang;C</span>).</li>
+            <li><strong>Opposite angles</strong> are supplementary (<span class="math">m&ang;A + m&ang;C = 180&deg;</span>).</li>
+            <li><strong>Diagonals are congruent</strong> (<span class="math">AC = BD</span>), though they do <em>not</em> bisect each other.</li>
+          </ol>
+        </li>
+      </ul>
+
+      <h4>B. Parts, Secondary Parts, &amp; Properties of a Kite</h4>
+      <p>A <strong>kite</strong> is a quadrilateral with two distinct pairs of adjacent congruent sides.</p>
+      <ul>
+        <li><strong>Perpendicular Diagonals:</strong> Diagonals intersect at <span class="math">90&deg;</span> (<span class="math"><span class="seg">AC</span> &perp; <span class="seg">BD</span></span>).</li>
+        <li><strong>Symmetry (Main) Diagonal:</strong> Connects the vertices between congruent pairs. It bisects the two <strong>vertex angles</strong>, bisects the <strong>cross diagonal</strong> perpendicularly, and divides the kite into two congruent triangles.</li>
+        <li><strong>Non-Vertex Angles:</strong> Exactly one pair of opposite angles (between unequal sides) are congruent.</li>
+      </ul>
+
+      <div class="two-col">
+        <div class="diagram-box">
+          <svg viewBox="0 0 300 175" width="280">
+            <polygon points="75,35 225,35 265,135 35,135" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.5"/>
+            <line x1="55" y1="85" x2="245" y2="85" stroke="#1d4ed8" stroke-width="2.2" stroke-dasharray="6,4"/>
+            <line x1="95" y1="35" x2="95" y2="135" stroke="#64748b" stroke-width="1.5" stroke-dasharray="3,3"/>
+            <rect x="95" y="125" width="10" height="10" fill="none" stroke="#64748b" stroke-width="1.3"/>
+            <polyline points="145,30 153,35 145,40" fill="none" stroke="#0f766e" stroke-width="2"/>
+            <polyline points="145,130 153,135 145,140" fill="none" stroke="#0f766e" stroke-width="2"/>
+            <text x="150" y="25" text-anchor="middle" font-size="13" font-weight="bold" fill="#0f766e">b1</text>
+            <text x="150" y="154" text-anchor="middle" font-size="13" font-weight="bold" fill="#0f766e">b2</text>
+            <text x="155" y="79" text-anchor="middle" font-size="12" font-weight="bold" fill="#1d4ed8">median m = (b1+b2)/2</text>
+            <text x="108" y="112" font-size="12" fill="#475569">h</text>
+          </svg>
+          <div class="diagram-caption">Trapezoid: Median is parallel to bases &amp; equals (b1 + b2)/2</div>
+        </div>
+        <div class="diagram-box">
+          <svg viewBox="0 0 300 175" width="280">
+            <polygon points="150,20 225,70 150,155 75,70" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+            <line x1="150" y1="20" x2="150" y2="155" stroke="#0f766e" stroke-width="2"/>
+            <line x1="75" y1="70" x2="225" y2="70" stroke="#7c3aed" stroke-width="2"/>
+            <rect x="150" y="58" width="12" height="12" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+            <line x1="108" y1="42" x2="116" y2="50" stroke="#1d4ed8" stroke-width="2"/>
+            <line x1="192" y1="42" x2="184" y2="50" stroke="#1d4ed8" stroke-width="2"/>
+            <line x1="105" y1="110" x2="115" y2="103" stroke="#1d4ed8" stroke-width="2"/>
+            <line x1="109" y1="115" x2="119" y2="108" stroke="#1d4ed8" stroke-width="2"/>
+            <line x1="195" y1="110" x2="185" y2="103" stroke="#1d4ed8" stroke-width="2"/>
+            <line x1="191" y1="115" x2="181" y2="108" stroke="#1d4ed8" stroke-width="2"/>
+            <text x="64" y="74" font-size="11" font-weight="bold" fill="#7c3aed">d1</text>
+            <text x="156" y="148" font-size="11" font-weight="bold" fill="#0f766e">d2</text>
+          </svg>
+          <div class="diagram-caption">Kite: Diagonals are perpendicular; main diagonal bisects d1</div>
+        </div>
+      </div>
+
+      <div class="callout formula">
+        <span class="callout-title">Key Formulas (Trapezoid &amp; Kite)</span>
+        <ul>
+          <li><strong>Trapezoid Median:</strong> <span class="math">m = <span class="frac"><span class="num">b<sub>1</sub> + b<sub>2</sub></span><span class="den">2</span></span></span></li>
+          <li><strong>Trapezoid Area:</strong> <span class="math">A = <span class="frac"><span class="num">b<sub>1</sub> + b<sub>2</sub></span><span class="den">2</span></span> &middot; h = m &middot; h</span></li>
+          <li><strong>Kite Area:</strong> <span class="math">A = <span class="frac"><span class="num">1</span><span class="den">2</span></span> d<sub>1</sub>d<sub>2</sub></span></li>
+        </ul>
+      </div>
+
+      <h4>C. Inductive vs. Deductive Reasoning</h4>
+      <table>
+        <thead>
+          <tr><th>Feature</th><th>Inductive Reasoning</th><th>Deductive Reasoning</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>How it works</strong></td><td>Observes specific examples/patterns to form a general conjecture.</td><td>Starts from accepted facts (definitions, postulates, theorems) to prove a logical conclusion.</td></tr>
+          <tr><td><strong>Certainty</strong></td><td><strong>Probable, not guaranteed</strong> (one counterexample disproves it).</td><td><strong>100% logically certain</strong> if premises are true and logic is valid.</td></tr>
+          <tr><td><strong>Example</strong></td><td>"In 5 trapezoids I measured, the median equaled the average of the bases, so it is probably always true."</td><td>"Using the Midline Theorem on two triangles formed by a diagonal, we prove <span class="math">m = (b<sub>1</sub>+b<sub>2</sub>)/2</span> for ALL trapezoids."</td></tr>
+        </tbody>
+      </table>
+
+      <div class="example">
+        <div class="example-head">Worked Example: Isosceles Trapezoid &amp; Kite</div>
+        <p><strong>1.</strong> Isosceles trapezoid <span class="math">ABCD</span> has bases <span class="math">AB = 2x + 4</span>, <span class="math">CD = 4x &minus; 2</span>, median <span class="math">25</span>, and diagonal <span class="math">AC = 3y + 7</span>, <span class="math">BD = 5y &minus; 3</span>. Find <span class="math">x</span> and <span class="math">y</span>.<br/>
+        &bull; Median: <span class="math"><span class="frac"><span class="num">(2x+4)+(4x&minus;2)</span><span class="den">2</span></span> = 25 &rArr; 6x + 2 = 50 &rArr; 6x = 48 &rArr; <strong>x = 8</strong></span> (bases are <span class="math">20</span> and <span class="math">30</span>).<br/>
+        &bull; Diagonals of an isosceles trapezoid are congruent: <span class="math">3y + 7 = 5y &minus; 3 &rArr; 10 = 2y &rArr; <strong>y = 5</strong></span> (<span class="math">AC = BD = 22</span>).</p>
+        <p><strong>2.</strong> A kite has perimeter <span class="math">54 cm</span>. One side is <span class="math">3 cm</span> longer than twice the shorter side. Find the side lengths.<br/>
+        &bull; Let shorter side = <span class="math">s</span>, longer side = <span class="math">2s + 3</span>. Perimeter: <span class="math">2(s) + 2(2s + 3) = 54 &rArr; 6s + 6 = 54 &rArr; s = 8 cm</span>. Sides: <strong>8 cm, 8 cm, 19 cm, 19 cm</strong>.</p>
+      </div>
+    </article>
+
+    <article class="module t2-border" id="t2-m2">
+      <div class="module-header">
+        <h3>2. Postulates/Theorems on Defined &amp; Undefined Terms + Triangle Congruence</h3>
+        <span class="week-tag t2">Term 2 • Week 3</span>
+      </div>
+
+      <h4>A. Undefined Terms, Defined Terms, Postulates, &amp; Foundational Theorems</h4>
+      <ul>
+        <li><strong>Undefined Terms:</strong> <em>Point</em> (location, no size), <em>Line</em> (infinite straight path, 1D), <em>Plane</em> (flat surface extending infinitely, 2D).</li>
+        <li><strong>Key Postulates (accepted without proof):</strong>
+          <ul>
+            <li><strong>Line / Plane Postulates:</strong> Exactly one line passes through any two points; exactly one plane passes through any three non-collinear points.</li>
+            <li><strong>Segment Addition Postulate:</strong> If <span class="math">B</span> is between <span class="math">A</span> and <span class="math">C</span>, then <span class="math">AB + BC = AC</span>.</li>
+            <li><strong>Angle Addition Postulate:</strong> If ray <span class="math">BD</span> lies in the interior of <span class="math">&ang;ABC</span>, then <span class="math">m&ang;ABD + m&ang;DBC = m&ang;ABC</span>.</li>
+            <li><strong>Linear Pair Postulate:</strong> If two angles form a linear pair, they are supplementary (<span class="math">sum = 180&deg;</span>).</li>
+          </ul>
+        </li>
+        <li><strong>Foundational Theorems (proven from postulates):</strong>
+          <ul>
+            <li><strong>Vertical Angles Theorem:</strong> Vertical angles are congruent.</li>
+            <li><strong>Congruent Supplements / Complements Theorems:</strong> Angles supplementary (or complementary) to the same angle or to congruent angles are congruent.</li>
+            <li><strong>Triangle Angle-Sum Theorem:</strong> Sum of interior angles of a triangle is <span class="math">180&deg;</span>.</li>
+            <li><strong>Exterior Angle Theorem:</strong> Measure of an exterior angle equals the sum of the two remote interior angles.</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h4>B. Triangle Congruence Postulates &amp; CPCTC</h4>
+      <p>Two triangles are congruent (<span class="math">&triangle;ABC &cong; &triangle;DEF</span>) when all 3 pairs of corresponding sides and 3 pairs of corresponding angles are congruent. <strong>Order of vertices matters!</strong></p>
+      <table>
+        <thead>
+          <tr><th>Shortcut</th><th>Meaning</th><th>Valid?</th><th>Notes</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>SSS</strong></td><td>Side–Side–Side</td><td>Yes</td><td>All three pairs of corresponding sides are congruent.</td></tr>
+          <tr><td><strong>SAS</strong></td><td>Side–Angle–Side</td><td>Yes</td><td>Angle MUST be <strong>included</strong> (between) the two sides.</td></tr>
+          <tr><td><strong>ASA</strong></td><td>Angle–Side–Angle</td><td>Yes</td><td>Side MUST be <strong>included</strong> (between) the two angles.</td></tr>
+          <tr><td><strong>AAS</strong></td><td>Angle–Angle–Side</td><td>Yes</td><td>Two angles and a <strong>non-included</strong> side.</td></tr>
+          <tr><td><strong>SSA / ASS</strong></td><td>Side–Side–Angle</td><td><strong>NO!</strong></td><td>Ambiguous case—can produce two different triangles.</td></tr>
+          <tr><td><strong>AAA</strong></td><td>Angle–Angle–Angle</td><td><strong>NO!</strong></td><td>Proves <em>similarity</em>, not congruence (sizes can differ).</td></tr>
+        </tbody>
+      </table>
+      <div class="callout tip">
+        <span class="callout-title">CPCTC (Corresponding Parts of Congruent Triangles are Congruent)</span>
+        Always follow this order in proofs: <strong>First</strong> prove <span class="math">&triangle;1 &cong; &triangle;2</span> (via SSS, SAS, ASA, AAS, or Right Triangle theorems), <strong>then</strong> conclude any other matching side or angle is congruent by <strong>CPCTC</strong>.
+      </div>
+    </article>
+
+    <article class="module t2-border" id="t2-m3">
+      <div class="module-header">
+        <h3>3. Congruence Applications &amp; Classic Triangle Theorems</h3>
+        <span class="week-tag t2">Term 2 • Week 4</span>
+      </div>
+
+      <h4>A. Right Triangle Congruence Theorems</h4>
+      <p>Since every right triangle already has one congruent <span class="math">90&deg;</span> angle, you only need <strong>two</strong> additional parts (at least one must be a side):</p>
+      <ul>
+        <li><strong>LL (Leg–Leg):</strong> Two legs of one right triangle are congruent to two legs of another (special case of SAS).</li>
+        <li><strong>LA (Leg–Acute Angle):</strong> One leg and either acute angle are congruent (special case of ASA or AAS).</li>
+        <li><strong>HyL / HL (Hypotenuse–Leg):</strong> Hypotenuse and one leg are congruent. <em>(The ONLY case where SSA works—because the angle is 90 degrees!)</em></li>
+        <li><strong>HyA / HA (Hypotenuse–Acute Angle):</strong> Hypotenuse and one acute angle are congruent (special case of AAS).</li>
+      </ul>
+
+      <h4>B. Four Essential Triangle Theorems</h4>
+      <ol>
+        <li><strong>Isosceles Triangle Theorem (ITT):</strong> If two sides of a triangle are congruent, the angles opposite them (base angles) are congruent. <em>Converse:</em> If two angles are congruent, the opposite sides are congruent.</li>
+        <li><strong>Perpendicular Bisector Theorem:</strong> A point lies on the perpendicular bisector of <span class="math"><span class="seg">AB</span></span> if and only if it is equidistant from <span class="math">A</span> and <span class="math">B</span> (<span class="math">PA = PB</span>).</li>
+        <li><strong>Midline (Midsegment) Theorem:</strong> The segment connecting the midpoints of two sides of a triangle is parallel to the third side and equal to <strong>half</strong> its length (<span class="math"><span class="seg">DE</span> &parallel; <span class="seg">BC</span></span> and <span class="math">DE = <span class="frac"><span class="num">1</span><span class="den">2</span></span>BC</span>).</li>
+        <li><strong>Angle Bisector Theorem (Distance Form):</strong> A point lies on the bisector of an angle if and only if it is equidistant (perpendicular distance) from the two sides of the angle.</li>
+      </ol>
+
+      <div class="example">
+        <div class="example-head">Worked Example: Combining ITT &amp; Midline Theorem</div>
+        <p>In isosceles <span class="math">&triangle;ABC</span> (<span class="math">AB = AC</span>), the vertex angle <span class="math">&ang;A = 40&deg;</span>. Points <span class="math">M</span> and <span class="math">N</span> are the midpoints of <span class="math"><span class="seg">AB</span></span> and <span class="math"><span class="seg">AC</span></span>. If <span class="math">MN = 3x + 2</span> and <span class="math">BC = 8x &minus; 4</span>, find <span class="math">m&ang;AMN</span> and <span class="math">BC</span>.<br/>
+        &bull; By ITT, base angles <span class="math">m&ang;B = m&ang;C = <span class="frac"><span class="num">180&deg; &minus; 40&deg;</span><span class="den">2</span></span> = 70&deg;</span>.<br/>
+        &bull; By the Midline Theorem, <span class="math"><span class="seg">MN</span> &parallel; <span class="seg">BC</span></span>, so corresponding angles are congruent: <span class="math">m&ang;AMN = m&ang;B = <strong>70&deg;</strong></span>.<br/>
+        &bull; Also <span class="math">MN = <span class="frac"><span class="num">1</span><span class="den">2</span></span>BC &rArr; 2(3x + 2) = 8x &minus; 4 &rArr; 6x + 4 = 8x &minus; 4 &rArr; x = 4</span>. Thus <span class="math">BC = 8(4) &minus; 4 = <strong>28</strong></span>.</p>
+      </div>
+    </article>
+
+    <article class="module t2-border" id="t2-m4">
+      <div class="module-header">
+        <h3>4. Geometric Constructions, the 4 Triangle Centers, &amp; Two-Column Proofs</h3>
+        <span class="week-tag t2">Term 2 • Week 5</span>
+      </div>
+
+      <h4>A. Compass-and-Straightedge Constructions &amp; Justifications</h4>
+      <p>Every compass construction works because radii of the same circle (or congruent circles) are congruent, creating congruent triangles (usually by <strong>SSS</strong>):</p>
+      <ul>
+        <li><strong>Copy a Segment / Angle:</strong> Use compass width to transfer radius; angle copy builds two congruent triangles by <strong>SSS</strong>, so corresponding angles match by <strong>CPCTC</strong>.</li>
+        <li><strong>Perpendicular Bisector of <span class="math"><span class="seg">AB</span></span>:</strong> Swing arcs of radius <span class="math">&gt; <span class="frac"><span class="num">1</span><span class="den">2</span></span>AB</span> from <span class="math">A</span> and <span class="math">B</span> to intersect above/below at <span class="math">P</span> and <span class="math">Q</span>. Line <span class="math">PQ</span> is the perpendicular bisector (justified by forming rhombus <span class="math">APBQ</span> / SSS + SAS + linear pair).</li>
+        <li><strong>Angle Bisector of <span class="math">&ang;ABC</span>:</strong> Swing an arc from <span class="math">B</span> cutting rays at <span class="math">X</span> and <span class="math">Y</span>; from <span class="math">X</span> and <span class="math">Y</span> swing equal arcs meeting at <span class="math">Z</span>. Ray <span class="math">BZ</span> bisects the angle because <span class="math">&triangle;BXZ &cong; &triangle;BYZ</span> by <strong>SSS</strong>, so <span class="math">&ang;XBZ &cong; &ang;YBZ</span> by <strong>CPCTC</strong>.</li>
+      </ul>
+
+      <h4>B. Secondary Parts &amp; the Four Triangle Centers (Points of Concurrency)</h4>
+      <table>
+        <thead>
+          <tr><th>Secondary Part</th><th>Definition</th><th>Point of Concurrency</th><th>Key Property / Location</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Perpendicular Bisector</strong></td>
+            <td>Line perpendicular to a side at its midpoint.</td>
+            <td><strong>Circumcenter</strong></td>
+            <td>Equidistant from all 3 <strong>vertices</strong> (center of circumscribed circle). Inside acute &triangle;, on hypotenuse of right &triangle;, outside obtuse &triangle;.</td>
+          </tr>
+          <tr>
+            <td><strong>Angle Bisector</strong></td>
+            <td>Ray dividing an interior angle into two congruent angles.</td>
+            <td><strong>Incenter</strong></td>
+            <td>Equidistant from all 3 <strong>sides</strong> (center of inscribed circle). Always <strong>inside</strong> the triangle.</td>
+          </tr>
+          <tr>
+            <td><strong>Median</strong></td>
+            <td>Segment from a vertex to the midpoint of the opposite side.</td>
+            <td><strong>Centroid</strong></td>
+            <td>Center of gravity (balancing point). Always inside; divides each median in a <strong>2:1 ratio</strong> (vertex-to-centroid = <span class="frac"><span class="num">2</span><span class="den">3</span></span> of median).</td>
+          </tr>
+          <tr>
+            <td><strong>Altitude</strong></td>
+            <td>Perpendicular segment from a vertex to the line containing the opposite side.</td>
+            <td><strong>Orthocenter</strong></td>
+            <td>Inside acute &triangle;, at the right-angle vertex of right &triangle;, outside obtuse &triangle;.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h4>C. Writing Two-Column Congruence Proofs</h4>
+      <div class="example">
+        <div class="example-head">Worked Two-Column Proof (Proving Parallelism via CPCTC)</div>
+        <p><strong>Given:</strong> <span class="math">M</span> is the midpoint of <span class="math"><span class="seg">AC</span></span> and <span class="math"><span class="seg">BD</span></span>. &nbsp; <strong>Prove:</strong> <span class="math"><span class="seg">AB</span> &parallel; <span class="seg">CD</span></span>.</p>
+        <table>
+          <thead><tr><th>Statements</th><th>Reasons</th></tr></thead>
+          <tbody>
+            <tr><td>1. <span class="math">M</span> is the midpoint of <span class="math"><span class="seg">AC</span></span> and <span class="math"><span class="seg">BD</span></span>.</td><td>1. Given</td></tr>
+            <tr><td>2. <span class="math"><span class="seg">AM</span> &cong; <span class="seg">CM</span></span>; <span class="math"><span class="seg">BM</span> &cong; <span class="seg">DM</span></span></td><td>2. Definition of midpoint</td></tr>
+            <tr><td>3. <span class="math">&ang;AMB &cong; &ang;CMD</span></td><td>3. Vertical Angles Theorem</td></tr>
+            <tr><td>4. <span class="math">&triangle;AMB &cong; &triangle;CMD</span></td><td>4. SAS Congruence Postulate</td></tr>
+            <tr><td>5. <span class="math">&ang;A &cong; &ang;C</span></td><td>5. CPCTC</td></tr>
+            <tr><td>6. <span class="math"><span class="seg">AB</span> &parallel; <span class="seg">CD</span></span></td><td>6. Converse of Alternate Interior Angles Theorem</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <article class="module t2-border" id="t2-m5">
+      <div class="module-header">
+        <h3>5. Quadratic Functions, Transformations, &amp; Parabola Features</h3>
+        <span class="week-tag t2">Term 2 • Weeks 6–8</span>
+      </div>
+
+      <h4>A. Building Quadratic Graphs &amp; Parameter Effects (<span class="math">a, h, k</span>)</h4>
+      <p>Start from the parent parabola <span class="math">y = x<sup>2</sup></span> (vertex at <span class="math">(0,0)</span>, points <span class="math">(&plusmn;1,1), (&plusmn;2,4)</span>) and compare how parameters transform <span class="math">y = a(x &minus; h)<sup>2</sup> + k</span>:</p>
+      <ul>
+        <li><strong>Parameter <span class="math">a</span> (in <span class="math">y = ax<sup>2</sup></span>):</strong>
+          <ul>
+            <li><span class="math">a &gt; 0</span> opens <strong>upward</strong> (minimum at vertex); <span class="math">a &lt; 0</span> reflects across <span class="math">x</span>-axis and opens <strong>downward</strong> (maximum at vertex).</li>
+            <li><span class="math">|a| &gt; 1</span> makes the parabola <strong>narrower</strong> (vertical stretch); <span class="math">0 &lt; |a| &lt; 1</span> makes it <strong>wider</strong> (vertical compression).</li>
+          </ul>
+        </li>
+        <li><strong>Parameter <span class="math">k</span> (or <span class="math">b</span> in <span class="math">y = ax<sup>2</sup> + b</span>):</strong> Vertical shift. <span class="math">+k</span> shifts <strong>up</strong> <span class="math">k</span> units; <span class="math">&minus;k</span> shifts <strong>down</strong> <span class="math">k</span> units.</li>
+        <li><strong>Parameter <span class="math">h</span> (or <span class="math">b</span> in <span class="math">y = a(x &minus; b)<sup>2</sup></span>):</strong> Horizontal shift (opposite sign). <span class="math">(x &minus; 3)<sup>2</sup></span> shifts <strong>right 3</strong>; <span class="math">(x + 3)<sup>2</sup> = (x &minus; (&minus;3))<sup>2</sup></span> shifts <strong>left 3</strong>.</li>
+      </ul>
+
+      <div class="two-col">
+        <div>
+          <h4>B. Complete Features of a Parabola</h4>
+          <ul>
+            <li><strong>Vertex:</strong> <span class="math">(h, k)</span> where <span class="math">h = &minus;<span class="frac"><span class="num">b</span><span class="den">2a</span></span></span> and <span class="math">k = f(h)</span>.</li>
+            <li><strong>Axis of Symmetry:</strong> Vertical line <span class="math">x = h</span>.</li>
+            <li><strong>Domain:</strong> All real numbers <span class="math">(&minus;&infin;, +&infin;)</span>.</li>
+            <li><strong>Range:</strong> <span class="math">[k, +&infin;)</span> if <span class="math">a &gt; 0</span>; <span class="math">(&minus;&infin;, k]</span> if <span class="math">a &lt; 0</span>.</li>
+            <li><strong><span class="math">y</span>-intercept:</strong> Set <span class="math">x = 0 &rArr; (0, c)</span>.</li>
+            <li><strong><span class="math">x</span>-intercepts / Zeros:</strong> Set <span class="math">y = 0</span> and solve.</li>
+            <li><strong>Increasing / Decreasing Intervals:</strong>
+              <ul>
+                <li>If <span class="math">a &gt; 0</span>: <em>decreasing</em> on <span class="math">(&minus;&infin;, h)</span>, <em>increasing</em> on <span class="math">(h, &infin;)</span>.</li>
+                <li>If <span class="math">a &lt; 0</span>: <em>increasing</em> on <span class="math">(&minus;&infin;, h)</span>, <em>decreasing</em> on <span class="math">(h, &infin;)</span>.</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+        <div class="diagram-box">
+          <svg viewBox="0 0 280 210" width="270">
+            <line x1="20" y1="130" x2="265" y2="130" stroke="#94a3b8" stroke-width="1.5"/>
+            <line x1="75" y1="15" x2="75" y2="195" stroke="#94a3b8" stroke-width="1.5"/>
+            <line x1="160" y1="15" x2="160" y2="195" stroke="#0f766e" stroke-width="1.5" stroke-dasharray="5,4"/>
+            <path d="M 85 45 Q 160 305 235 45" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+            <circle cx="160" cy="175" r="4.5" fill="#b91c1c"/>
+            <text x="166" y="189" font-size="11" font-weight="bold" fill="#b91c1c">Vertex (h, k)</text>
+            <circle cx="115" cy="130" r="4" fill="#7c3aed"/>
+            <circle cx="205" cy="130" r="4" fill="#7c3aed"/>
+            <text x="112" y="120" text-anchor="end" font-size="10" font-weight="bold" fill="#7c3aed">zero</text>
+            <text x="210" y="120" font-size="10" font-weight="bold" fill="#7c3aed">zero</text>
+            <text x="164" y="28" font-size="10" font-weight="bold" fill="#0f766e">Axis: x = h</text>
+            <text x="88" y="65" font-size="10" fill="#475569">dec.</text>
+            <text x="212" y="65" font-size="10" fill="#475569">inc.</text>
+          </svg>
+          <div class="diagram-caption">Upward Parabola (a &gt; 0): Minimum at vertex, symmetric about x = h</div>
+        </div>
+      </div>
+
+      <h4>C. Converting Between Standard Form and Vertex Form</h4>
+      <div class="example">
+        <div class="example-head">Worked Examples: Both Directions</div>
+        <p><strong>1. Standard &rarr; Vertex (Completing the Square):</strong> Convert <span class="math">y = 2x<sup>2</sup> &minus; 12x + 13</span>.<br/>
+        &bull; Factor <span class="math">a = 2</span> from <span class="math">x</span>-terms: <span class="math">y = 2(x<sup>2</sup> &minus; 6x) + 13</span>.<br/>
+        &bull; Half of <span class="math">&minus;6</span> squared is <span class="math">(&minus;3)<sup>2</sup> = 9</span>. Add <span class="math">9</span> inside, subtract <span class="math">2(9) = 18</span> outside:<br/>
+        &bull; <span class="math">y = 2(x<sup>2</sup> &minus; 6x + 9) + 13 &minus; 18 &rArr; <strong>y = 2(x &minus; 3)<sup>2</sup> &minus; 5</strong></span>.<br/>
+        &bull; Features: Vertex <span class="math">(3, &minus;5)</span>, Axis <span class="math">x = 3</span>, Min <span class="math">&minus;5</span>, Range <span class="math">[&minus;5, &infin;)</span>, Decreasing <span class="math">(&minus;&infin;, 3)</span>, Increasing <span class="math">(3, &infin;)</span>, <span class="math">y</span>-int <span class="math">(0, 13)</span>.</p>
+        <p><strong>2. Vertex &rarr; Standard (Expand &amp; Simplify):</strong> Convert <span class="math">y = &minus;3(x + 2)<sup>2</sup> + 7</span>.<br/>
+        &bull; <span class="math">y = &minus;3(x<sup>2</sup> + 4x + 4) + 7 = &minus;3x<sup>2</sup> &minus; 12x &minus; 12 + 7 = <strong>&minus;3x<sup>2</sup> &minus; 12x &minus; 5</strong></span>.</p>
+      </div>
+    </article>
+
+    <article class="module t2-border" id="t2-m6">
+      <div class="module-header">
+        <h3>6. Zeros, Solving Quadratic Equations, &amp; Real-Life Applications</h3>
+        <span class="week-tag t2">Term 2 • Weeks 9–10</span>
+      </div>
+
+      <h4>A. Zeros (Graphically &amp; Algebraically)</h4>
+      <p>The <strong>zeros</strong> of <span class="math">f(x) = ax<sup>2</sup> + bx + c</span> are the <span class="math">x</span>-values where <span class="math">f(x) = 0</span>. Graphically, real zeros are the <strong><span class="math">x</span>-intercepts</strong> of the parabola. In factored form <span class="math">f(x) = a(x &minus; r<sub>1</sub>)(x &minus; r<sub>2</sub>)</span>, the zeros are simply <span class="math">r<sub>1</sub></span> and <span class="math">r<sub>2</sub></span>.</p>
+
+      <h4>B. Three Required Methods for Solving <span class="math">ax<sup>2</sup> + bx + c = 0</span></h4>
+      <ol>
+        <li><strong>Extracting Square Roots</strong> (best when <span class="math">b = 0</span> or in <span class="math">(x &minus; h)<sup>2</sup> = d</span> form):<br/>
+          <em>Ex:</em> <span class="math">3(x &minus; 2)<sup>2</sup> &minus; 27 = 0 &rArr; (x &minus; 2)<sup>2</sup> = 9 &rArr; x &minus; 2 = &plusmn;3 &rArr; <strong>x = 5 or x = &minus;1</strong></span>.</li>
+        <li><strong>Factoring</strong> (zero-product property: if <span class="math">AB = 0</span>, then <span class="math">A = 0</span> or <span class="math">B = 0</span>):<br/>
+          <em>Ex:</em> <span class="math">6x<sup>2</sup> + 7x &minus; 3 = 0 &rArr; (3x &minus; 1)(2x + 3) = 0 &rArr; <strong>x = 1/3 or x = &minus;3/2</strong></span>.</li>
+        <li><strong>Quadratic Formula</strong> (works for ALL quadratic equations):
+          <div class="math-block">x = <span class="frac"><span class="num">&minus;b &plusmn; &radic;<span class="sqrt">b<sup>2</sup> &minus; 4ac</span></span><span class="den">2a</span></span></div>
+          <em>Ex:</em> <span class="math">x<sup>2</sup> &minus; 4x + 1 = 0 &rArr; x = <span class="frac"><span class="num">4 &plusmn; &radic;<span class="sqrt">16 &minus; 4</span></span><span class="den">2</span></span> = <span class="frac"><span class="num">4 &plusmn; 2&radic;<span class="sqrt">3</span></span><span class="den">2</span></span> = <strong>2 &plusmn; &radic;<span class="sqrt">3</span></strong></span>.
+        </li>
+      </ol>
+
+      <div class="callout warn">
+        <span class="callout-title">Graphical Connection via <span class="math">b<sup>2</sup> &minus; 4ac</span></span>
+        If <span class="math">b<sup>2</sup> &minus; 4ac &gt; 0</span>: <strong>2 <span class="math">x</span>-intercepts</strong>. If <span class="math">= 0</span>: <strong>1 <span class="math">x</span>-intercept</strong> (vertex touches <span class="math">x</span>-axis). If <span class="math">&lt; 0</span>: <strong>0 real <span class="math">x</span>-intercepts</strong> (parabola stays strictly above or below the <span class="math">x</span>-axis).
+      </div>
+
+      <div class="example">
+        <div class="example-head">Worked Applications: Optimization &amp; Projectile Motion</div>
+        <p><strong>1. Maximum Area (Quadratic Function):</strong> A farmer has <span class="math">120 m</span> of fencing to enclose a rectangular garden bordered on one side by a river (no fence needed on the river side). Find the dimensions that give the maximum area.<br/>
+        &bull; Let width <span class="math">= w</span>, length <span class="math">= l</span>. Then <span class="math">2w + l = 120 &rArr; l = 120 &minus; 2w</span>.<br/>
+        &bull; Area: <span class="math">A(w) = w(120 &minus; 2w) = &minus;2w<sup>2</sup> + 120w</span>.<br/>
+        &bull; Vertex occurs at <span class="math">w = &minus;<span class="frac"><span class="num">120</span><span class="den">2(&minus;2)</span></span> = <strong>30 m</strong></span>, so <span class="math">l = 120 &minus; 2(30) = <strong>60 m</strong></span>. Max Area <span class="math">= 30 &times; 60 = <strong>1,800 m<sup>2</sup></strong></span>.</p>
+        <p><strong>2. Projectile (Quadratic Equation):</strong> A ball's height is <span class="math">h(t) = &minus;5t<sup>2</sup> + 20t + 25</span> meters after <span class="math">t</span> seconds. Find max height and when it hits the ground.<br/>
+        &bull; Max height time: <span class="math">t = &minus;<span class="frac"><span class="num">20</span><span class="den">2(&minus;5)</span></span> = <strong>2 s</strong></span>. Max height: <span class="math">h(2) = &minus;5(4) + 20(2) + 25 = <strong>45 m</strong></span>.<br/>
+        &bull; Hits ground (<span class="math">h = 0</span>): <span class="math">&minus;5t<sup>2</sup> + 20t + 25 = 0 &rArr; t<sup>2</sup> &minus; 4t &minus; 5 = 0 &rArr; (t &minus; 5)(t + 1) = 0</span>. Since <span class="math">t &ge; 0</span>, <strong>t = 5 seconds</strong>.</p>
+      </div>
+    </article>
+  </div>
+
+  <!-- ==================== TERM 3 ==================== -->
+  <div class="view-group" data-group="term3">
+    <div class="term-banner t3">
+      <h2>TERM 3: SIMILARITY, VARIATION, TRIGONOMETRY, &amp; PROBABILITY</h2>
+      <span>Weeks 1–10 • Geometry, Algebra, &amp; Data/Probability</span>
+    </div>
+
+    <article class="module t3-border" id="t3-m1">
+      <div class="module-header">
+        <h3>7. Similarity of Polygons, Triangle Similarity, &amp; Geometric Mean</h3>
+        <span class="week-tag t3">Term 3 • Weeks 1–2</span>
+      </div>
+
+      <h4>A. Polygon Similarity &amp; Scale Factor</h4>
+      <p>Two polygons are <strong>similar</strong> (<span class="math">&sim;</span>) if and only if:</p>
+      <ol>
+        <li>All corresponding angles are <strong>congruent</strong>.</li>
+        <li>All corresponding sides are <strong>proportional</strong> with a constant scale factor <span class="math">k</span>.</li>
+      </ol>
+      <div class="callout formula">
+        <span class="callout-title">Perimeter vs. Area Ratio of Similar Figures</span>
+        If the scale factor of two similar polygons is <span class="math"><span class="frac"><span class="num">a</span><span class="den">b</span></span></span>, then:
+        <strong>Ratio of Perimeters</strong> <span class="math">= <span class="frac"><span class="num">a</span><span class="den">b</span></span></span> &nbsp; | &nbsp; <strong>Ratio of Areas</strong> <span class="math">= <span class="frac"><span class="num">a<sup>2</sup></span><span class="den">b<sup>2</sup></span></span></span>
+      </div>
+
+      <h4>B. Triangle Similarity Theorems &amp; Proportionality</h4>
+      <ul>
+        <li><strong>AA Similarity:</strong> Two pairs of corresponding angles are congruent.</li>
+        <li><strong>SAS Similarity:</strong> Two pairs of corresponding sides are proportional AND the included angles are congruent.</li>
+        <li><strong>SSS Similarity:</strong> All three pairs of corresponding sides are proportional.</li>
+        <li><strong>Basic Proportionality Theorem (Thales):</strong> A line parallel to one side of a triangle intersecting the other two sides divides those sides proportionally.</li>
+        <li><strong>Right Triangle Similarity Theorem (Geometric Mean Rules):</strong> When an altitude <span class="math">h</span> is drawn to the hypotenuse <span class="math">c</span>, splitting <span class="math">c</span> into segments <span class="math">p</span> (adjacent to leg <span class="math">a</span>) and <span class="math">q</span> (adjacent to leg <span class="math">b</span>), all three triangles are similar and:
+          <div class="math-block">h<sup>2</sup> = p &middot; q &nbsp;&nbsp; (h = &radic;<span class="sqrt">pq</span>) &nbsp;&nbsp; | &nbsp;&nbsp; a<sup>2</sup> = p &middot; c &nbsp;&nbsp; | &nbsp;&nbsp; b<sup>2</sup> = q &middot; c</div>
+        </li>
+      </ul>
+
+      <div class="example">
+        <div class="example-head">Worked Example: Geometric Mean &amp; Shadow Problem</div>
+        <p><strong>1.</strong> In a right triangle, the altitude to the hypotenuse divides the hypotenuse into segments of lengths <span class="math">4</span> and <span class="math">9</span>. Find the altitude <span class="math">h</span> and the shorter leg <span class="math">a</span>.<br/>
+        &bull; <span class="math">h = &radic;<span class="sqrt">4 &middot; 9</span> = &radic;<span class="sqrt">36</span> = <strong>6</strong></span>. &nbsp; Total hypotenuse <span class="math">c = 4 + 9 = 13</span>.<br/>
+        &bull; Shorter leg <span class="math">a = &radic;<span class="sqrt">4 &middot; 13</span> = <strong>2&radic;<span class="sqrt">13</span></strong></span>.</p>
+        <p><strong>2.</strong> A <span class="math">1.6 m</span> student casts a <span class="math">2 m</span> shadow at the same time a flagpole casts a <span class="math">15 m</span> shadow. By AA Similarity:<br/>
+        &bull; <span class="math"><span class="frac"><span class="num">1.6</span><span class="den">2</span></span> = <span class="frac"><span class="num">H</span><span class="den">15</span></span> &rArr; 2H = 24 &rArr; <strong>H = 12 m</strong></span>.</p>
+      </div>
+    </article>
+
+    <article class="module t3-border" id="t3-m2">
+      <div class="module-header">
+        <h3>8. Special Right Triangles (<span class="math">30&deg;-60&deg;-90&deg;</span> &amp; <span class="math">45&deg;-45&deg;-90&deg;</span>)</h3>
+        <span class="week-tag t3">Term 3 • Weeks 2–3</span>
+      </div>
+
+      <div class="two-col">
+        <div class="diagram-box">
+          <svg viewBox="0 0 260 175" width="245">
+            <polygon points="40,145 200,145 200,45" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2.5"/>
+            <rect x="188" y="133" width="12" height="12" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+            <text x="58" y="138" font-size="11" font-weight="bold" fill="#7c3aed">30°</text>
+            <text x="176" y="75" font-size="11" font-weight="bold" fill="#7c3aed">60°</text>
+            <text x="208" y="100" font-size="13" font-weight="bold" fill="#0f172a">s</text>
+            <text x="120" y="162" text-anchor="middle" font-size="13" font-weight="bold" fill="#0f172a">s&#8730;3</text>
+            <text x="108" y="88" font-size="13" font-weight="bold" fill="#1d4ed8">2s</text>
+          </svg>
+          <div class="diagram-caption">30-60-90: Ratio 1 : &#8730;3 : 2</div>
+        </div>
+        <div class="diagram-box">
+          <svg viewBox="0 0 260 175" width="245">
+            <polygon points="55,145 175,145 175,25" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+            <rect x="163" y="133" width="12" height="12" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+            <text x="72" y="138" font-size="11" font-weight="bold" fill="#1d4ed8">45°</text>
+            <text x="150" y="54" font-size="11" font-weight="bold" fill="#1d4ed8">45°</text>
+            <text x="184" y="90" font-size="13" font-weight="bold" fill="#0f172a">s</text>
+            <text x="115" y="162" text-anchor="middle" font-size="13" font-weight="bold" fill="#0f172a">s</text>
+            <text x="95" y="80" font-size="13" font-weight="bold" fill="#0f766e">s&#8730;2</text>
+          </svg>
+          <div class="diagram-caption">45-45-90: Ratio 1 : 1 : &#8730;2</div>
+        </div>
+      </div>
+
+      <div class="example">
+        <div class="example-head">Worked Examples (Always Rationalize Denominators!)</div>
+        <p><strong>1.</strong> A square has diagonal <span class="math">10 cm</span>. Find its side and area.<br/>
+        &bull; Diagonal splits square into <span class="math">45&deg;-45&deg;-90&deg;</span> triangles: <span class="math">s&radic;<span class="sqrt">2</span> = 10 &rArr; s = <span class="frac"><span class="num">10</span><span class="den">&radic;<span class="sqrt">2</span></span></span> &middot; <span class="frac"><span class="num">&radic;<span class="sqrt">2</span></span><span class="den">&radic;<span class="sqrt">2</span></span></span> = <strong>5&radic;<span class="sqrt">2</span> cm</strong></span>. Area <span class="math">= s<sup>2</sup> = (5&radic;<span class="sqrt">2</span>)<sup>2</sup> = <strong>50 cm<sup>2</sup></strong></span>.</p>
+        <p><strong>2.</strong> In a <span class="math">30&deg;-60&deg;-90&deg;</span> triangle, the long leg (opp <span class="math">60&deg;</span>) is <span class="math">9</span>. Find short leg <span class="math">s</span> and hypotenuse:<br/>
+        &bull; <span class="math">s&radic;<span class="sqrt">3</span> = 9 &rArr; s = <span class="frac"><span class="num">9</span><span class="den">&radic;<span class="sqrt">3</span></span></span> = <strong>3&radic;<span class="sqrt">3</span></strong></span>. Hypotenuse <span class="math">= 2s = <strong>6&radic;<span class="sqrt">3</span></strong></span>.</p>
+      </div>
+    </article>
+
+    <article class="module t3-border" id="t3-m3">
+      <div class="module-header">
+        <h3>9. Direct &amp; Inverse Variation (Statements, Tables, Graphs, Problems)</h3>
+        <span class="week-tag t3">Term 3 • Weeks 3–4</span>
+      </div>
+
+      <table>
+        <thead>
+          <tr><th>Feature</th><th>Direct Variation</th><th>Inverse Variation</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Verbal Statement</strong></td><td>"<span class="math">y</span> varies directly as <span class="math">x</span>" or "<span class="math">y</span> is directly proportional to <span class="math">x</span>"</td><td>"<span class="math">y</span> varies inversely as <span class="math">x</span>" or "<span class="math">y</span> is inversely proportional to <span class="math">x</span>"</td></tr>
+          <tr><td><strong>Equation</strong></td><td><span class="math">y = kx</span></td><td><span class="math">y = <span class="frac"><span class="num">k</span><span class="den">x</span></span></span> (or <span class="math">xy = k</span>)</td></tr>
+          <tr><td><strong>Test in a Table</strong></td><td>The <strong>quotient <span class="math">y/x</span></strong> is constant (<span class="math">= k</span>).</td><td>The <strong>product <span class="math">x &middot; y</span></strong> is constant (<span class="math">= k</span>).</td></tr>
+          <tr><td><strong>Graph Shape</strong></td><td>Straight line passing through the <strong>origin <span class="math">(0, 0)</span></strong> with slope <span class="math">k</span>.</td><td>Smooth curve (<strong>hyperbola</strong>) approaching the axes without touching them.</td></tr>
+          <tr><td><strong>Real-Life Examples</strong></td><td>Distance &amp; time at constant speed; wages &amp; hours worked; circumference &amp; diameter.</td><td>Workers &amp; time to finish a job; speed &amp; travel time for fixed distance; pressure &amp; volume (Boyle's Law).</td></tr>
+        </tbody>
+      </table>
+
+      <div class="example">
+        <div class="example-head">Worked Example: Translating From a Table &amp; Word Problem</div>
+        <p><strong>Table A:</strong> <span class="math">(2, 10), (4, 20), (6, 30)</span> &rarr; Check ratio <span class="math">y/x</span>: <span class="math">10/2 = 5</span>, <span class="math">20/4 = 5</span>, <span class="math">30/6 = 5</span>. Constant ratio! <strong>Direct variation: <span class="math">y = 5x</span></strong>.</p>
+        <p><strong>Table B:</strong> <span class="math">(2, 24), (4, 12), (6, 8)</span> &rarr; Check product <span class="math">xy</span>: <span class="math">2(24) = 48</span>, <span class="math">4(12) = 48</span>, <span class="math">6(8) = 48</span>. Constant product! <strong>Inverse variation: <span class="math">y = <span class="frac"><span class="num">48</span><span class="den">x</span></span></span></strong>.</p>
+        <p><strong>Word Problem:</strong> <span class="math">6</span> workers finish a wall in <span class="math">10</span> hours. How many hours for <span class="math">15</span> workers?<br/>
+        &bull; Inverse: <span class="math">k = (6)(10) = 60</span> man-hours. <span class="math">t = <span class="frac"><span class="num">60</span><span class="den">15</span></span> = <strong>4 hours</strong></span>.</p>
+      </div>
+    </article>
+
+    <article class="module t3-border" id="t3-m4">
+      <div class="module-header">
+        <h3>10. Triangle Theorems &amp; Triangle Inequality Theorems</h3>
+        <span class="week-tag t3">Term 3 • Weeks 5–7</span>
+      </div>
+
+      <h4>A. Equilateral Triangle Theorems</h4>
+      <ul>
+        <li>A triangle is <strong>equilateral</strong> if and only if it is <strong>equiangular</strong> (every angle <span class="math">= 60&deg;</span>).</li>
+        <li>Any altitude of an equilateral triangle of side <span class="math">s</span> is also its median, angle bisector, and perpendicular bisector—splitting it into two <span class="math">30&deg;-60&deg;-90&deg;</span> triangles:
+          <div class="math-block">Height of Equilateral &triangle;: h = <span class="frac"><span class="num">s&radic;<span class="sqrt">3</span></span><span class="den">2</span></span> &nbsp;&nbsp;|&nbsp;&nbsp; Area = <span class="frac"><span class="num">s<sup>2</sup>&radic;<span class="sqrt">3</span></span><span class="den">4</span></span></div>
+        </li>
+      </ul>
+
+      <h4>B. The Four Triangle Inequality Theorems</h4>
+      <ol>
+        <li><strong>Triangle Inequality Theorem:</strong> The sum of any two sides is greater than the third side. If two sides are <span class="math">a</span> and <span class="math">b</span>, the third side <span class="math">c</span> satisfies:
+          <div class="math-block">|a &minus; b| &lt; c &lt; a + b</div>
+          <em>Shortcut check for 3 given lengths:</em> Check if <strong>short + medium &gt; longest</strong>.
+        </li>
+        <li><strong>Unequal Sides / Unequal Angles Theorem:</strong> In one triangle, the <strong>longest side</strong> is opposite the <strong>largest angle</strong>, and the <strong>shortest side</strong> is opposite the <strong>smallest angle</strong>.</li>
+        <li><strong>Exterior Angle Inequality Theorem:</strong> An exterior angle of a triangle is strictly greater than either of its two remote interior angles.</li>
+        <li><strong>Hinge Theorem (SAS Inequality) &amp; Converse (SSS Inequality):</strong>
+          <ul>
+            <li><strong>Hinge:</strong> If two sides of <span class="math">&triangle;1</span> are congruent to two sides of <span class="math">&triangle;2</span>, and the included angle of <span class="math">&triangle;1</span> is larger, then the third side of <span class="math">&triangle;1</span> is longer.</li>
+            <li><strong>Converse:</strong> If two pairs of sides match and the third side of <span class="math">&triangle;1</span> is longer, then the included angle of <span class="math">&triangle;1</span> is larger.</li>
+          </ul>
+        </li>
+      </ol>
+    </article>
+
+    <article class="module t3-border" id="t3-m5">
+      <div class="module-header">
+        <h3>11. Right Triangle Trigonometry &amp; Angles of Elevation / Depression</h3>
+        <span class="week-tag t3">Term 3 • Weeks 5–8</span>
+      </div>
+
+      <h4>A. SOH–CAH–TOA &amp; Exact Special Angle Values</h4>
+      <div class="math-block">
+        sin &theta; = <span class="frac"><span class="num">Opp</span><span class="den">Hyp</span></span> &nbsp;&nbsp;&nbsp;
+        cos &theta; = <span class="frac"><span class="num">Adj</span><span class="den">Hyp</span></span> &nbsp;&nbsp;&nbsp;
+        tan &theta; = <span class="frac"><span class="num">Opp</span><span class="den">Adj</span></span>
+      </div>
+
+      <table class="center-table">
+        <thead>
+          <tr><th>Angle <span class="math">&theta;</span></th><th><span class="math">30&deg;</span></th><th><span class="math">45&deg;</span></th><th><span class="math">60&deg;</span></th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong><span class="math">sin &theta;</span></strong></td><td><span class="math"><span class="frac"><span class="num">1</span><span class="den">2</span></span></span></td><td><span class="math"><span class="frac"><span class="num">&radic;<span class="sqrt">2</span></span><span class="den">2</span></span></span></td><td><span class="math"><span class="frac"><span class="num">&radic;<span class="sqrt">3</span></span><span class="den">2</span></span></span></td></tr>
+          <tr><td><strong><span class="math">cos &theta;</span></strong></td><td><span class="math"><span class="frac"><span class="num">&radic;<span class="sqrt">3</span></span><span class="den">2</span></span></span></td><td><span class="math"><span class="frac"><span class="num">&radic;<span class="sqrt">2</span></span><span class="den">2</span></span></span></td><td><span class="math"><span class="frac"><span class="num">1</span><span class="den">2</span></span></span></td></tr>
+          <tr><td><strong><span class="math">tan &theta;</span></strong></td><td><span class="math"><span class="frac"><span class="num">&radic;<span class="sqrt">3</span></span><span class="den">3</span></span></span></td><td><span class="math">1</span></td><td><span class="math">&radic;<span class="sqrt">3</span></span></td></tr>
+        </tbody>
+      </table>
+
+      <h4>B. Solving Right Triangles (Including Any Acute Angle)</h4>
+      <p>Keep your calculator in <strong>DEGREE (DEG)</strong> mode. To find a missing angle from a ratio, use inverse trig (<span class="math">sin<sup>&minus;1</sup>, cos<sup>&minus;1</sup>, tan<sup>&minus;1</sup></span>):</p>
+      <ul>
+        <li><em>Example:</em> Right <span class="math">&triangle;</span> with legs <span class="math">5</span> and <span class="math">12</span>, hypotenuse <span class="math">13</span>. Angle opposite <span class="math">5</span> is <span class="math">&theta; = tan<sup>&minus;1</sup>(5/12) &approx; <strong>22.62&deg;</strong></span>; the other acute angle is <span class="math">90&deg; &minus; 22.62&deg; = <strong>67.38&deg;</strong></span>.</li>
+      </ul>
+
+      <h4>C. Angles of Elevation &amp; Depression</h4>
+      <div class="two-col">
+        <div class="diagram-box">
+          <svg viewBox="0 0 300 165" width="280">
+            <line x1="65" y1="35" x2="255" y2="35" stroke="#0f766e" stroke-width="1.8" stroke-dasharray="5,4"/>
+            <line x1="65" y1="135" x2="255" y2="135" stroke="#475569" stroke-width="2"/>
+            <line x1="65" y1="35" x2="65" y2="135" stroke="#475569" stroke-width="2.5"/>
+            <line x1="65" y1="35" x2="235" y2="135" stroke="#1d4ed8" stroke-width="2.5"/>
+            <path d="M 110 35 A 45 45 0 0 1 104 58" fill="none" stroke="#b91c1c" stroke-width="2"/>
+            <path d="M 190 135 A 45 45 0 0 1 196 112" fill="none" stroke="#7c3aed" stroke-width="2"/>
+            <text x="115" y="54" font-size="10.5" font-weight="bold" fill="#b91c1c">Angle of Depression</text>
+            <text x="138" y="127" font-size="10.5" font-weight="bold" fill="#7c3aed">Angle of Elevation</text>
+            <text x="38" y="88" font-size="11" font-weight="bold" fill="#0f172a">Height</text>
+          </svg>
+          <div class="diagram-caption">Both angles are measured from HORIZONTAL lines and are equal (Alternate Interior Angles)</div>
+        </div>
+        <div class="example" style="margin:0;">
+          <div class="example-head">Worked Word Problem (With Eye Height!)</div>
+          <p>A <span class="math">1.5 m</span> tall surveyor stands <span class="math">40 m</span> from a building and measures an angle of elevation of <span class="math">60&deg;</span> to the roof. Find the building's height.<br/>
+          &bull; Height above eye level: <span class="math">tan 60&deg; = <span class="frac"><span class="num">h</span><span class="den">40</span></span> &rArr; h = 40&radic;<span class="sqrt">3</span> &approx; 69.28 m</span>.<br/>
+          &bull; Add eye height: <span class="math">69.28 + 1.5 = <strong>70.78 m</strong></span>.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="module t3-border" id="t3-m6">
+      <div class="module-header">
+        <h3>12. Interpreting Misleading Data &amp; Simple / Compound Probability</h3>
+        <span class="week-tag t3">Term 3 • Weeks 9–10</span>
+      </div>
+
+      <h4>A. Assessing Misleading Tables &amp; Graphs in Digital Media</h4>
+      <p>Before trusting a viral infographic or chart, check for these <strong>5 red flags</strong>:</p>
+      <ol>
+        <li><strong>Truncated <span class="math">y</span>-axis:</strong> Vertical axis does not start at <span class="math">0</span>, exaggerating tiny differences.</li>
+        <li><strong>Non-uniform / Inconsistent Intervals:</strong> Jumping from <span class="math">10, 20, 50, 500</span> on the same spacing.</li>
+        <li><strong>3D / Area Distortion:</strong> 3D pie charts tilt front slices to look larger; pictographs scale both height &amp; width (doubling size makes area 4x bigger).</li>
+        <li><strong>Cherry-Picked Timeframes / Missing Context:</strong> Showing only 3 good months instead of the 5-year trend, or reporting raw counts instead of rates per capita.</li>
+        <li><strong>Percentages Not Summing to 100%</strong> in a pie chart, or misleading dual <span class="math">y</span>-axes.</li>
+      </ol>
+
+      <h4>B. Simple &amp; Compound Probability</h4>
+      <ul>
+        <li><strong>Simple Event &amp; Complement:</strong> <span class="math">P(E) = <span class="frac"><span class="num">n(E)</span><span class="den">n(S)</span></span></span> and <span class="math">P(E') = 1 &minus; P(E)</span>. Always between <span class="math">0</span> and <span class="math">1</span>.</li>
+        <li><strong>Compound Events ("OR" — Union <span class="math">A &cup; B</span>):</strong>
+          <ul>
+            <li><em>Mutually Exclusive</em> (no overlap): <span class="math">P(A or B) = P(A) + P(B)</span></li>
+            <li><em>Non-Mutually Exclusive</em> (overlap exists): <span class="math">P(A or B) = P(A) + P(B) &minus; P(A and B)</span></li>
+          </ul>
+        </li>
+        <li><strong>Compound Events ("AND" — Intersection <span class="math">A &cap; B</span>):</strong>
+          <ul>
+            <li><em>Independent</em> (with replacement, separate coin/die): <span class="math">P(A and B) = P(A) &middot; P(B)</span></li>
+            <li><em>Dependent</em> (without replacement): <span class="math">P(A and B) = P(A) &middot; P(B | A)</span></li>
+          </ul>
+        </li>
+      </ul>
+
+      <div class="example">
+        <div class="example-head">Worked Examples: Venn Diagram / Overlap &amp; Without Replacement</div>
+        <p><strong>1. Overlap ("OR"):</strong> In a MariSci class of <span class="math">40</span> students, <span class="math">24</span> join Math Club, <span class="math">18</span> join Science Club, and <span class="math">10</span> join both. Find the probability a random student joins Math or Science Club.<br/>
+        &bull; <span class="math">P(M or S) = <span class="frac"><span class="num">24</span><span class="den">40</span></span> + <span class="frac"><span class="num">18</span><span class="den">40</span></span> &minus; <span class="frac"><span class="num">10</span><span class="den">40</span></span> = <span class="frac"><span class="num">32</span><span class="den">40</span></span> = <strong><span class="frac"><span class="num">4</span><span class="den">5</span></span> (80%)</strong></span>. &nbsp; Neither club: <span class="math">1 &minus; <span class="frac"><span class="num">4</span><span class="den">5</span></span> = <strong><span class="frac"><span class="num">1</span><span class="den">5</span></span> (20%)</strong></span>.</p>
+        <p><strong>2. Dependent ("AND"):</strong> Draw 2 cards from a standard 52-card deck <em>without replacement</em>. Probability both are Aces:<br/>
+        &bull; <span class="math">P(Ace<sub>1</sub> and Ace<sub>2</sub>) = <span class="frac"><span class="num">4</span><span class="den">52</span></span> &middot; <span class="frac"><span class="num">3</span><span class="den">51</span></span> = <span class="frac"><span class="num">1</span><span class="den">13</span></span> &middot; <span class="frac"><span class="num">1</span><span class="den">17</span></span> = <strong><span class="frac"><span class="num">1</span><span class="den">221</span></span></strong></span>.</p>
+      </div>
+    </article>
+  </div>
+
+  <!-- ==================== MARISCI ENRICHMENT ==================== -->
+  <div class="view-group" data-group="marisci">
+    <div class="term-banner ms">
+      <h2>MARISCI ENRICHMENT: TRIGONOMETRY 9 &amp; SPSTEM</h2>
+      <span>Science High School Add-Ons &amp; Advanced Depth</span>
+    </div>
+
+    <article class="module ms-border" id="ms-trig">
+      <div class="module-header">
+        <h3>13. MariSci Trigonometry 9: All 6 Ratios, Standard Position, &amp; ASTC</h3>
+        <span class="week-tag ms">MariSci Math Elective / Enrichment</span>
+      </div>
+
+      <div class="two-col">
+        <div>
+          <h4>A. Reciprocal Ratios &amp; Cartesian Coordinates</h4>
+          <p>For an angle <span class="math">&theta;</span> in <strong>standard position</strong> (vertex at origin, initial side on <span class="math">+x</span>-axis) passing through <span class="math">P(x, y)</span> with radius <span class="math">r = &radic;<span class="sqrt">x<sup>2</sup> + y<sup>2</sup></span> &gt; 0</span>:</p>
+          <ul>
+            <li><span class="math">sin &theta; = <span class="frac"><span class="num">y</span><span class="den">r</span></span></span> &nbsp; &harr; &nbsp; <span class="math">csc &theta; = <span class="frac"><span class="num">r</span><span class="den">y</span></span></span></li>
+            <li><span class="math">cos &theta; = <span class="frac"><span class="num">x</span><span class="den">r</span></span></span> &nbsp; &harr; &nbsp; <span class="math">sec &theta; = <span class="frac"><span class="num">r</span><span class="den">x</span></span></span></li>
+            <li><span class="math">tan &theta; = <span class="frac"><span class="num">y</span><span class="den">x</span></span></span> &nbsp; &harr; &nbsp; <span class="math">cot &theta; = <span class="frac"><span class="num">x</span><span class="den">y</span></span></span></li>
+          </ul>
+          <h4>B. Reference Angles (<span class="math">&theta;'</span>)</h4>
+          <p>Acute positive angle between the terminal side and the <strong>x-axis</strong> (never the <span class="math">y</span>-axis!):</p>
+          <ul>
+            <li><strong>Q I:</strong> <span class="math">&theta;' = &theta;</span> &nbsp;|&nbsp; <strong>Q II:</strong> <span class="math">&theta;' = 180&deg; &minus; &theta;</span></li>
+            <li><strong>Q III:</strong> <span class="math">&theta;' = &theta; &minus; 180&deg;</span> &nbsp;|&nbsp; <strong>Q IV:</strong> <span class="math">&theta;' = 360&deg; &minus; &theta;</span></li>
+          </ul>
+        </div>
+        <div class="diagram-box">
+          <svg viewBox="0 0 240 210" width="230">
+            <line x1="15" y1="105" x2="225" y2="105" stroke="#475569" stroke-width="1.8"/>
+            <line x1="120" y1="15" x2="120" y2="195" stroke="#475569" stroke-width="1.8"/>
+            <line x1="120" y1="105" x2="60" y2="45" stroke="#b45309" stroke-width="2.5"/>
+            <circle cx="60" cy="45" r="4" fill="#b45309"/>
+            <line x1="60" y1="45" x2="60" y2="105" stroke="#94a3b8" stroke-dasharray="3,3" stroke-width="1.5"/>
+            <text x="35" y="37" font-size="11" font-weight="bold" fill="#b45309">P(x, y)</text>
+            <text x="93" y="70" font-size="11" font-weight="bold" fill="#b45309">r</text>
+            <text x="172" y="42" text-anchor="middle" font-size="12" font-weight="bold" fill="#15803d">Q I: ALL (+)</text>
+            <text x="65" y="25" text-anchor="middle" font-size="11" font-weight="bold" fill="#1d4ed8">Q II: SIN, CSC (+)</text>
+            <text x="65" y="165" text-anchor="middle" font-size="11" font-weight="bold" fill="#7c3aed">Q III: TAN, COT (+)</text>
+            <text x="175" y="165" text-anchor="middle" font-size="11" font-weight="bold" fill="#0f766e">Q IV: COS, SEC (+)</text>
+          </svg>
+          <div class="diagram-caption">"All Students Take Calculus" (ASTC) Sign Rule</div>
+        </div>
+      </div>
+
+      <div class="example">
+        <div class="example-head">Worked Examples (MariSci Exam Classics)</div>
+        <p><strong>1. Exact Value via Reference Angle:</strong> Find <span class="math">cos 240&deg;</span>.<br/>
+        &bull; <span class="math">240&deg;</span> is in <strong>Q III</strong> (cosine is negative). Reference angle <span class="math">&theta;' = 240&deg; &minus; 180&deg; = 60&deg;</span>.<br/>
+        &bull; <span class="math">cos 240&deg; = &minus;cos 60&deg; = <strong>&minus;<span class="frac"><span class="num">1</span><span class="den">2</span></span></strong></span>.</p>
+        <p><strong>2. Given One Ratio &amp; Quadrant Clue:</strong> Given <span class="math">sec &theta; = <span class="frac"><span class="num">5</span><span class="den">3</span></span></span> and <span class="math">sin &theta; &lt; 0</span>, find <span class="math">tan &theta;</span>.<br/>
+        &bull; <span class="math">sec &theta; &gt; 0</span> (so <span class="math">cos &gt; 0</span>) and <span class="math">sin &theta; &lt; 0</span> &rArr; <span class="math">&theta;</span> is in <strong>Q IV</strong> (<span class="math">x &gt; 0, y &lt; 0</span>).<br/>
+        &bull; <span class="math">r = 5, x = 3 &rArr; y = &minus;&radic;<span class="sqrt">5<sup>2</sup> &minus; 3<sup>2</sup></span> = &minus;4</span>. Therefore <span class="math">tan &theta; = <span class="frac"><span class="num">y</span><span class="den">x</span></span> = <strong>&minus;<span class="frac"><span class="num">4</span><span class="den">3</span></span></strong></span>.</p>
+      </div>
+    </article>
+
+    <article class="module ms-border" id="ms-spstem">
+      <div class="module-header">
+        <h3>14. MariSci SPSTEM Notes: Mathematical Investigation &amp; Research</h3>
+        <span class="week-tag ms">SPSTEM &amp; Grade 9 Research</span>
+      </div>
+      <ul>
+        <li><strong>Mathematical Investigation &amp; Modelling (MIM):</strong> Expect performance tasks where you derive patterns, form conjectures, prove them deductively, or fit a linear/quadratic/variation model to experimental data.</li>
+        <li><strong>Research Add-On Connection:</strong> Apply Term 3's <em>Misleading Data</em> and <em>Probability</em> concepts when designing survey charts, ensuring axes start at zero, sampling is unbiased, and findings report rates/percentages accurately.</li>
+      </ul>
+    </article>
+  </div>
+
+  <!-- ==================== PRACTICE QUIZ ==================== -->
+  <div class="view-group" data-group="quiz" id="quiz-sec">
+    <div class="term-banner qz">
+      <h2>INTERACTIVE MASTERY QUIZ (12 ITEMS)</h2>
+      <span>Covers Every Term 2, Term 3, &amp; MariSci Topic</span>
+    </div>
+
+    <div class="quiz-controls">
+      <button class="check-all-btn" onclick="gradeQuiz()">Check My Score</button>
+      <button class="sol-btn" onclick="toggleAllSolutions()">Show / Hide All Solutions</button>
+      <span class="score-pill" id="score-display">Score: Not checked yet</span>
+    </div>
+
+    <div class="quiz-card" data-answer="b">
+      <div class="quiz-q">1. (Term 2 – Kites) A kite has diagonals measuring 14 cm and 20 cm. What is its area?</div>
+      <div class="options">
+        <label><input type="radio" name="q1" value="a"> 280 cm²</label>
+        <label><input type="radio" name="q1" value="b"> 140 cm²</label>
+        <label><input type="radio" name="q1" value="c"> 70 cm²</label>
+        <label><input type="radio" name="q1" value="d"> 34 cm²</label>
+      </div>
+      <button class="sol-btn" onclick="toggleSol(this)">Show Solution</button>
+      <div class="sol-box"><strong>Answer: B (140 cm²).</strong> Area of a kite <span class="math">= <span class="frac"><span class="num">1</span><span class="den">2</span></span> d<sub>1</sub>d<sub>2</sub> = <span class="frac"><span class="num">1</span><span class="den">2</span></span>(14)(20) = 140 cm<sup>2</sup></span>.</div>
+    </div>
+
+    <div class="quiz-card" data-answer="c">
+      <div class="quiz-q">2. (Term 2 – Linear Pair Postulate) Angles 1 and 2 form a linear pair. If m&ang;1 = 3x + 15 and m&ang;2 = 2x + 15, find m&ang;1.</div>
+      <div class="options">
+        <label><input type="radio" name="q2" value="a"> 30°</label>
+        <label><input type="radio" name="q2" value="b"> 75°</label>
+        <label><input type="radio" name="q2" value="c"> 105°</label>
+        <label><input type="radio" name="q2" value="d"> 120°</label>
+      </div>
+      <button class="sol-btn" onclick="toggleSol(this)">Show Solution</button>
+      <div class="sol-box"><strong>Answer: C (105°).</strong> Linear pair sums to <span class="math">180&deg;</span>: <span class="math">(3x+15)+(2x+15)=180 &rArr; 5x+30=180 &rArr; x=30</span>. Then <span class="math">m&ang;1 = 3(30)+15 = 105&deg;</span>.</div>
+    </div>
+
+    <div class="quiz-card" data-answer="b">
+      <div class="quiz-q">3. (Term 2 – Triangle Centers) Which triangle center is the intersection of the three angle bisectors and is equidistant from all three sides?</div>
+      <div class="options">
+        <label><input type="radio" name="q3" value="a"> Circumcenter</label>
+        <label><input type="radio" name="q3" value="b"> Incenter</label>
+        <label><input type="radio" name="q3" value="c"> Centroid</label>
+        <label><input type="radio" name="q3" value="d"> Orthocenter</label>
+      </div>
+      <button class="sol-btn" onclick="toggleSol(this)">Show Solution</button>
+      <div class="sol-box"><strong>Answer: B (Incenter).</strong> Angle bisectors meet at the <strong>Incenter</strong> (equidistant from the 3 sides). Perpendicular bisectors meet at the Circumcenter (equidistant from the 3 vertices).</div>
+    </div>
+
+    <div class="quiz-card" data-answer="a">
+      <div class="quiz-q">4. (Term 2 – Congruence &amp; CPCTC) Given AB &cong; CB and BD bisects &ang;ABC. Which postulate proves &triangle;ABD &cong; &triangle;CBD before concluding AD &cong; CD by CPCTC?</div>
+      <div class="options">
+        <label><input type="radio" name="q4" value="a"> SAS</label>
+        <label><input type="radio" name="q4" value="b"> ASA</label>
+        <label><input type="radio" name="q4" value="c"> SSS</label>
+        <label><input type="radio" name="q4" value="d"> SSA</label>
+      </div>
+      <button class="sol-btn" onclick="toggleSol(this)">Show Solution</button>
+      <div class="sol-box"><strong>Answer: A (SAS).</strong> <span class="math">AB &cong; CB</span> (Given), <span class="math">&ang;ABD &cong; &ang;CBD</span> (Def. of angle bisector), and <span class="math">BD &cong; BD</span> (Reflexive). The angle is included between the two sides &rArr; <strong>SAS</strong>.</div>
+    </div>
+
+    <div class="quiz-card" data-answer="d">
+      <div class="quiz-q">5. (Term 2 – Vertex Form &amp; Intervals) For y = 3(x + 2)² &minus; 7, what is the vertex and on what interval is the function increasing?</div>
+      <div class="options">
+        <label><input type="radio" name="q5" value="a"> (2, &minus;7); increasing on (2, &infin;)</label>
+        <label><input type="radio" name="q5" value="b"> (&minus;2, &minus;7); increasing on (&minus;&infin;, &minus;2)</label>
+        <label><input type="radio" name="q5" value="c"> (2, 7); increasing on (&minus;&infin;, 2)</label>
+        <label><input type="radio" name="q5" value="d"> (&minus;2, &minus;7); increasing on (&minus;2, &infin;)</label>
+      </div>
+      <button class="sol-btn" onclick="toggleSol(this)">Show Solution</button>
+      <div class="sol-box"><strong>Answer: D.</strong> Rewrite <span class="math">(x+2) = (x &minus; (&minus;2))</span>, so vertex is <span class="math">(&minus;2, &minus;7)</span>. Since <span class="math">a = 3 &gt; 0</span>, it opens upward and increases to the right of the axis of symmetry: <span class="math">(&minus;2, &infin;)</span>.</div>
+    </div>
+
+    <div class="quiz-card" data-answer="c">
+      <div class="quiz-q">6. (Term 2 – Completing the Square &amp; Zeros) What is the vertex form and what are the zeros of f(x) = &minus;x² + 6x &minus; 5?</div>
+      <div class="options">
+        <label><input type="radio" name="q6" value="a"> &minus;(x &minus; 3)² &minus; 4; zeros: 1, 5</label>
+        <label><input type="radio" name="q6" value="b"> &minus;(x + 3)² + 4; zeros: &minus;1, &minus;5</label>
+        <label><input type="radio" name="q6" value="c"> &minus;(x &minus; 3)² + 4; zeros: 1, 5</label>
+        <label><input type="radio" name="q6" value="d"> &minus;(x &minus; 3)² + 14; zeros: 2, 3</label>
+      </div>
+      <button class="sol-btn" onclick="toggleSol(this)">Show Solution</button>
+      <div class="sol-box"><strong>Answer: C.</strong> <span class="math">f(x) = &minus;(x<sup>2</sup> &minus; 6x + 9) &minus; 5 + 9 = &minus;(x &minus; 3)<sup>2</sup> + 4</span>. Setting to <span class="math">0</span>: <span class="math">(x &minus; 3)<sup>2</sup> = 4 &rArr; x = 3 &plusmn; 2 &rArr; 1, 5</span>.</div>
+    </div>
+
+    <div class="quiz-card" data-answer="b">
+      <div class="quiz-q">7. (Term 3 – Geometric Mean) The altitude to the hypotenuse of a right triangle splits the hypotenuse into segments of 4 cm and 9 cm. Find the altitude.</div>
+      <div class="options">
+        <label><input type="radio" name="q7" value="a"> 5 cm</label>
+        <label><input type="radio" name="q7" value="b"> 6 cm</label>
+        <label><input type="radio" name="q7" value="c"> 6.5 cm</label>
+        <label><input type="radio" name="q7" value="d"> 36 cm</label>
+      </div>
+      <button class="sol-btn" onclick="toggleSol(this)">Show Solution</button>
+      <div class="sol-box"><strong>Answer: B (6 cm).</strong> <span class="math">h = &radic;<span class="sqrt">4 &middot; 9</span> = &radic;<span class="sqrt">36</span> = 6 cm</span>.</div>
+    </div>
+
+    <div class="quiz-card" data-answer="a">
+      <div class="quiz-q">8. (Term 3 – Special Right Triangles) In &triangle;ABC (&ang;C = 90°, &ang;A = 30°), side AC = 12 cm. Find BC and AB.</div>
+      <div class="options">
+        <label><input type="radio" name="q8" value="a"> BC = 4&radic;3 cm, AB = 8&radic;3 cm</label>
+        <label><input type="radio" name="q8" value="b"> BC = 6 cm, AB = 12&radic;3 cm</label>
+        <label><input type="radio" name="q8" value="c"> BC = 12&radic;3 cm, AB = 24 cm</label>
+        <label><input type="radio" name="q8" value="d"> BC = 6&radic;2 cm, AB = 12&radic;2 cm</label>
+      </div>
+      <button class="sol-btn" onclick="toggleSol(this)">Show Solution</button>
+      <div class="sol-box"><strong>Answer: A.</strong> <span class="math">AC</span> is opposite <span class="math">60&deg;</span> (long leg): <span class="math">s&radic;<span class="sqrt">3</span> = 12 &rArr; BC = s = <span class="frac"><span class="num">12</span><span class="den">&radic;<span class="sqrt">3</span></span></span> = 4&radic;<span class="sqrt">3</span> cm</span>, and hypotenuse <span class="math">AB = 2s = 8&radic;<span class="sqrt">3</span> cm</span>.</div>
+    </div>
+
+    <div class="quiz-card" data-answer="c">
+      <div class="quiz-q">9. (Term 3 – Variation from Table) A table gives points (2, 18), (3, 12), and (6, 6). What is the equation, and what is y when x = 9?</div>
+      <div class="options">
+        <label><input type="radio" name="q9" value="a"> y = 9x; y = 81</label>
+        <label><input type="radio" name="q9" value="b"> y = 36x; y = 324</label>
+        <label><input type="radio" name="q9" value="c"> y = 36/x; y = 4</label>
+        <label><input type="radio" name="q9" value="d"> y = 18/x; y = 2</label>
+      </div>
+      <button class="sol-btn" onclick="toggleSol(this)">Show Solution</button>
+      <div class="sol-box"><strong>Answer: C.</strong> Product <span class="math">xy = 2(18) = 3(12) = 6(6) = 36</span> is constant &rArr; inverse variation <span class="math">y = 36/x</span>. At <span class="math">x = 9</span>, <span class="math">y = 36/9 = 4</span>.</div>
+    </div>
+
+    <div class="quiz-card" data-answer="b">
+      <div class="quiz-q">10. (Term 3 – Triangle Inequality) Two sides of a triangle measure 7 cm and 12 cm. Which inequality gives all possible lengths c of the third side?</div>
+      <div class="options">
+        <label><input type="radio" name="q10" value="a"> 5 &le; c &le; 19</label>
+        <label><input type="radio" name="q10" value="b"> 5 &lt; c &lt; 19</label>
+        <label><input type="radio" name="q10" value="c"> 7 &lt; c &lt; 12</label>
+        <label><input type="radio" name="q10" value="d"> 12 &lt; c &lt; 19</label>
+      </div>
+      <button class="sol-btn" onclick="toggleSol(this)">Show Solution</button>
+      <div class="sol-box"><strong>Answer: B (5 &lt; c &lt; 19).</strong> Strictly between difference and sum: <span class="math">|12 &minus; 7| &lt; c &lt; 12 + 7</span>. (Equalities give a flat line, not a triangle!)</div>
+    </div>
+
+    <div class="quiz-card" data-answer="d">
+      <div class="quiz-q">11. (Term 3 – Special Angles &amp; Depression) What is the exact value of (sin 60° + cos 30°), and how far is a boat from a 30 m cliff if the angle of depression is 45°?</div>
+      <div class="options">
+        <label><input type="radio" name="q11" value="a"> 1; 15 m</label>
+        <label><input type="radio" name="q11" value="b"> &radic;3/2; 30&radic;2 m</label>
+        <label><input type="radio" name="q11" value="c"> 2; 30 m</label>
+        <label><input type="radio" name="q11" value="d"> &radic;3; 30 m</label>
+      </div>
+      <button class="sol-btn" onclick="toggleSol(this)">Show Solution</button>
+      <div class="sol-box"><strong>Answer: D.</strong> <span class="math">sin 60&deg; + cos 30&deg; = <span class="frac"><span class="num">&radic;<span class="sqrt">3</span></span><span class="den">2</span></span> + <span class="frac"><span class="num">&radic;<span class="sqrt">3</span></span><span class="den">2</span></span> = &radic;<span class="sqrt">3</span></span>. For the boat: <span class="math">tan 45&deg; = <span class="frac"><span class="num">30</span><span class="den">d</span></span> &rArr; 1 = <span class="frac"><span class="num">30</span><span class="den">d</span></span> &rArr; d = 30 m</span>.</div>
+    </div>
+
+    <div class="quiz-card" data-answer="a">
+      <div class="quiz-q">12. (MariSci Trig &amp; Probability) (a) If tan &theta; = &minus;5/12 and sin &theta; &gt; 0, find cos &theta;. (b) A box has 4 red and 6 blue marbles; 2 are drawn WITHOUT replacement. Find P(both red).</div>
+      <div class="options">
+        <label><input type="radio" name="q12" value="a"> (a) &minus;12/13; (b) 2/15</label>
+        <label><input type="radio" name="q12" value="b"> (a) 12/13; (b) 4/25</label>
+        <label><input type="radio" name="q12" value="c"> (a) &minus;5/13; (b) 2/15</label>
+        <label><input type="radio" name="q12" value="d"> (a) &minus;12/13; (b) 4/15</label>
+      </div>
+      <button class="sol-btn" onclick="toggleSol(this)">Show Solution</button>
+      <div class="sol-box"><strong>Answer: A.</strong> (a) <span class="math">tan &theta; &lt; 0</span> and <span class="math">sin &theta; &gt; 0</span> &rArr; <strong>Q II</strong> (<span class="math">x = &minus;12, y = 5, r = 13</span>), so <span class="math">cos &theta; = &minus;12/13</span>. (b) <span class="math">P(R<sub>1</sub> and R<sub>2</sub>) = <span class="frac"><span class="num">4</span><span class="den">10</span></span> &middot; <span class="frac"><span class="num">3</span><span class="den">9</span></span> = <span class="frac"><span class="num">12</span><span class="den">90</span></span> = <span class="frac"><span class="num">2</span><span class="den">15</span></span></span>.</div>
+    </div>
+  </div>
+
+</main>
+
+<script>
+
+  function toggleSol(btn) {
+    var box = btn.nextElementSibling;
+    var isOpen = box.classList.toggle('open');
+    btn.textContent = isOpen ? 'Hide Solution' : 'Show Solution';
+  }
+
+  var allShown = false;
+  function toggleAllSolutions() {
+    allShown = !allShown;
+    document.querySelectorAll('.quiz-card').forEach(function(card) {
+      var box = card.querySelector('.sol-box');
+      var btn = card.querySelector('.sol-btn');
+      if (allShown) {
+        box.classList.add('open');
+        btn.textContent = 'Hide Solution';
+      } else {
+        box.classList.remove('open');
+        btn.textContent = 'Show Solution';
+      }
+    });
+  }
+
+  function gradeQuiz() {
+    var cards = document.querySelectorAll('.quiz-card');
+    var score = 0;
+    cards.forEach(function(card) {
+      var correct = card.dataset.answer;
+      var chosen = card.querySelector('input[type="radio"]:checked');
+      card.style.borderColor = '#cbd5e1';
+      card.style.background = '#ffffff';
+      if (chosen) {
+        if (chosen.value === correct) {
+          score++;
+          card.style.borderColor = '#16a34a';
+          card.style.background = '#f0fdf4';
+        } else {
+          card.style.borderColor = '#dc2626';
+          card.style.background = '#fef2f2';
+          card.querySelector('.sol-box').classList.add('open');
+          card.querySelector('.sol-btn').textContent = 'Hide Solution';
+        }
+      } else {
+        card.style.borderColor = '#d97706';
+      }
+    });
+    var pill = document.getElementById('score-display');
+    var pct = Math.round((score / cards.length) * 100);
+    pill.textContent = 'Score: ' + score + ' / ' + cards.length + ' (' + pct + '%)';
+    pill.style.background = score >= 9 ? '#dcfce7' : (score >= 6 ? '#fef9c3' : '#fee2e2');
+  }
+</script>
+
+<script>
+(function () {
+  var field = document.getElementById('review-search');
+  var clear = document.getElementById('clear-search');
+  var status = document.getElementById('search-status');
+  var targets = Array.from(document.querySelectorAll('.module, .chapter, .quiz-card'));
+  var progress = document.querySelector('.reading-progress span');
+  var track = document.querySelector('.reading-progress');
+  function applySearch() {
+    var query = field.value.trim().toLocaleLowerCase();
+    var shown = 0;
+    targets.forEach(function (item) {
+      var match = !query || item.textContent.toLocaleLowerCase().includes(query);
+      item.hidden = !match;
+      if (match) shown++;
+    });
+    clear.disabled = !field.value;
+    status.textContent = query ? (shown ? shown + ' matching section' + (shown === 1 ? '' : 's') : 'No matching topics — try another search.') : 'All topics visible';
+  }
+  field.addEventListener('input', applySearch);
+  clear.addEventListener('click', function () { field.value = ''; applySearch(); field.focus(); });
+  field.addEventListener('keydown', function (event) { if (event.key === 'Escape' && field.value) { field.value = ''; applySearch(); } });
+  function updateProgress() {
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    var value = max > 0 ? Math.min(100, Math.max(0, window.scrollY / max * 100)) : 0;
+    progress.style.width = value + '%';
+    track.setAttribute('aria-valuenow', String(Math.round(value)));
+  }
+  window.addEventListener('scroll', updateProgress, { passive: true });
+  window.addEventListener('resize', updateProgress);
+  updateProgress();
+})();
+</script>
+</body>
+</html>

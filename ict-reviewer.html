@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Component testing, resistor codes, SMD capacitors, audio systems and speaker enclosures." />
+  <meta name="theme-color" content="#172033" />
+  <title>Electronics 9 | Reviewer Hub</title>
+  <style>
+:root{color-scheme:light;--accent:#138b80;--wash:#e8f6f3;--ink:#172033;--muted:#6b778c;--line:#e5e9f0;--paper:#fff;--canvas:#f5f7fb;--shadow:0 14px 40px rgba(24,38,65,.07);--radius:17px}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}body{margin:0;background:var(--canvas);color:var(--ink);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}a{color:var(--accent);text-underline-offset:3px}button,input{font:inherit}header{position:relative;isolation:isolate;overflow:hidden;padding:clamp(3.3rem,8vw,6rem) 1.25rem clamp(2.8rem,6vw,4.3rem);text-align:center;color:#fff;background:radial-gradient(ellipse at 15% 0%,#ffffff1a,transparent 40%),linear-gradient(135deg,#111a2f 0%,#202c49 65%,var(--accent) 160%)}header:after{content:"";position:absolute;z-index:-1;width:420px;height:420px;border:1px solid #ffffff17;border-radius:50%;right:-150px;top:-230px;box-shadow:0 0 0 38px #ffffff08,0 0 0 78px #ffffff06}header h1{margin:.7rem auto .75rem;max-width:950px;font-size:clamp(2rem,5vw,3.65rem);line-height:1.08;letter-spacing:-.045em;color:#fff}header p{max-width:740px;margin:.7rem auto 0;color:#d9e1f1;font-size:clamp(.95rem,1.5vw,1.1rem)}.eyebrow{font-size:.7rem;letter-spacing:.16em;font-weight:800;color:#d6def0;text-transform:uppercase}.hero-mark{display:inline-flex;align-items:center;gap:.55rem;padding:.38rem .75rem;border:1px solid #ffffff30;border-radius:999px;background:#ffffff12}.hero-mark i{width:7px;height:7px;border-radius:50%;background:#9ee8d9}.reading-progress{position:fixed;inset:0 0 auto;z-index:120;height:3px}.reading-progress span{display:block;width:0;height:100%;background:var(--accent);transition:width .08s linear}.sitebar{position:sticky;top:3px;z-index:80;display:flex;align-items:center;gap:.7rem;padding:.62rem max(1rem,calc((100vw - 1100px)/2));border-bottom:1px solid #e1e6ef;background:#fffffff0;backdrop-filter:blur(15px)}.back-home,.print-action,.clear-search{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);text-decoration:none;font-size:.83rem;font-weight:700;white-space:nowrap;padding:.53rem .75rem;transition:transform .18s,border-color .18s,background .18s}.back-home:hover,.print-action:hover,.clear-search:hover{transform:translateY(-1px);border-color:var(--accent);background:var(--wash)}.search-wrap{position:relative;display:flex;align-items:center;gap:.45rem;max-width:460px;flex:1;margin:auto}.search-wrap input{width:100%;min-width:90px;padding:.59rem .75rem .59rem 2.15rem;border:1px solid var(--line);border-radius:10px;background:#f8f9fc;outline:none}.search-wrap input:focus{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 15%,transparent)}.search-icon{position:absolute;left:.77rem;color:#8792a6;pointer-events:none}.clear-search{padding:.55rem .65rem;font-size:.78rem}.clear-search:disabled{opacity:.45;cursor:default;transform:none}.search-status{max-width:1100px;min-height:1.2rem;margin:.25rem auto 0;padding:0 1.25rem;color:var(--muted);font-size:.8rem}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}main,.container{max-width:1100px;margin:1.35rem auto 4rem;padding:0 1.25rem}.container{padding-top:.5rem}.toc-box,nav.toc{margin:1.4rem 0 2rem;padding:1.2rem 1.35rem;border:1px solid var(--line);border-radius:var(--radius);background:var(--paper);box-shadow:var(--shadow)}.toc-box>strong,nav.toc h2{display:block;margin:0 0 .7rem;color:var(--ink);font-size:1rem}nav.toc h2{border:0;padding:0}.toc-grid,nav.toc ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.35rem 1.2rem;margin:.5rem 0 0;padding-left:1.2rem;font-size:.88rem}.toc-grid a,nav.toc a{color:var(--accent);font-weight:600;text-decoration:none}.toc-grid a:hover,nav.toc a:hover{text-decoration:underline}.term-banner{display:flex;align-items:center;justify-content:space-between;gap:.55rem 1rem;flex-wrap:wrap;margin:2.15rem 0 1rem;padding:1.1rem 1.35rem;border-radius:var(--radius);background:linear-gradient(115deg,var(--accent),color-mix(in srgb,var(--accent) 70%,#111a2f));color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--accent) 13%,transparent)}.term-banner h2{margin:0;color:inherit;font-size:clamp(1rem,2vw,1.25rem);line-height:1.35}.term-banner span{font-size:.78rem;color:#ffffffd9;font-weight:650}.term-banner.t2,.term-banner.dg{background:linear-gradient(115deg,#117a74,#155c73)}.term-banner.t3,.term-banner.sm{background:linear-gradient(115deg,#6551ce,#443a91)}.term-banner.ms,.term-banner.au{background:linear-gradient(115deg,#ad6817,#76511d)}.term-banner.qz{background:linear-gradient(115deg,#202c43,#384762)}.term-banner.ex{background:linear-gradient(115deg,#2858aa,#3c79bf)}.module,.quiz-card,.chapter{margin:0 0 1rem;padding:clamp(1rem,3vw,1.55rem);border:1px solid var(--line);border-radius:var(--radius);background:var(--paper);box-shadow:0 7px 25px #18264109}.module:hover{box-shadow:var(--shadow)}.module-header{display:flex;align-items:flex-start;justify-content:space-between;gap:.5rem 1rem;flex-wrap:wrap;margin-bottom:.95rem;padding-bottom:.75rem;border-bottom:1px solid var(--line)}.module-header h3{margin:0;color:var(--ink);font-size:clamp(1.05rem,2vw,1.23rem);line-height:1.4;letter-spacing:-.02em}.week-tag,.tag{display:inline-flex;align-items:center;border-radius:999px;padding:.24rem .62rem;background:var(--wash);color:var(--accent);font-size:.72rem;font-weight:800}.week-tag.t2,.tag.dg{background:#e9f6f4;color:#117a74}.week-tag.t3,.tag.sm{background:#f0edff;color:#6551ce}.week-tag.ms,.tag.au{background:#fff4df;color:#9a6418}h2{color:var(--ink)}h4{margin:1.35rem 0 .5rem;padding-left:.7rem;border-left:3px solid var(--accent);font-size:1rem;line-height:1.42;color:#23304a}.module h4:first-child{margin-top:.45rem}p{margin:.55rem 0 .85rem}ul,ol{margin:.4rem 0 .9rem;padding-left:1.3rem}li{margin:.23rem 0}.callout,.formula-box,.math-block,.example,.example-box,.diagram-box{margin:.9rem 0;padding:.95rem 1.05rem;border:1px solid var(--line);border-radius:12px;background:#f9faff}.callout{font-size:.93rem}.callout-title,.example-head,.example-box .box-title{display:block;margin-bottom:.3rem;font-weight:800}.callout.formula,.callout.key,.formula-box{background:var(--wash);border-color:color-mix(in srgb,var(--accent) 18%,white)}.callout.tip{background:#eef9f5;border-color:#cceadd}.callout.warn,.note-box{background:#fff6ed;border-color:#f3d7b8}.callout.marisci,.callout.note{background:#fff8e9;border-color:#efdfb2}.example,.example-box{border-left:3px solid var(--accent)}.diagram-box{text-align:center}.diagram-box svg{max-width:100%;height:auto}.diagram-caption{margin-top:.35rem;color:var(--muted);font-size:.79rem;font-weight:650}.math,.chem{font-family:"Cambria Math","STIX Two Math",Georgia,serif}.math-block,.formula-box{text-align:center;overflow-x:auto;font-size:1rem}.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .15em;font-size:.92em;line-height:1.15}.frac .num{border-bottom:1.5px solid currentColor;padding:0 .25em 1px}.frac .den{padding:1px .25em 0}.sqrt{display:inline-block;border-top:1.5px solid currentColor;padding:0 2px;margin-left:1px}.seg{text-decoration:overline;text-decoration-thickness:1.5px}code{padding:.1rem .34rem;border-radius:5px;background:#eef1f6;color:#202b40;font:.88em ui-monospace,SFMono-Regular,Consolas,monospace}table{width:100%;border-collapse:collapse;margin:.9rem 0;font-size:.88rem}th,td{border:1px solid var(--line);padding:.58rem .68rem;text-align:left;vertical-align:top}th{background:#f2f4f9;color:#25324b;font-weight:750}tr:nth-child(even) td{background:#fafbfe}.center-table th,.center-table td{text-align:center}.table-wrap{max-width:100%;overflow-x:auto;margin:.9rem 0}.two-col{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));align-items:start;gap:.9rem;margin:.8rem 0}.two-col>*{min-width:0}.quiz-card{padding:1.05rem 1.15rem}.quiz-q{margin-bottom:.6rem;font-weight:750}.options{display:grid;gap:.4rem;margin-bottom:.65rem}.options label{display:flex;align-items:flex-start;gap:.5rem;padding:.5rem .65rem;border:1px solid var(--line);border-radius:9px;background:white;cursor:pointer}.options label:hover{background:var(--wash);border-color:color-mix(in srgb,var(--accent) 30%,white)}.options input{margin-top:.35rem;accent-color:var(--accent)}.sol-btn,.check-all-btn,.decoder-row button{border:0;border-radius:9px;padding:.52rem .82rem;background:#202c43;color:#fff;font-size:.83rem;font-weight:750;transition:transform .15s,opacity .15s}.sol-btn:hover,.check-all-btn:hover,.decoder-row button:hover{transform:translateY(-1px);opacity:.9}.check-all-btn{background:var(--accent);padding:.63rem .95rem}.sol-box{display:none;margin-top:.7rem;padding:.78rem .95rem;border:1px solid #cde8d9;border-radius:9px;background:#f0faf4;font-size:.91rem}.sol-box.open{display:block}.quiz-controls{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin:1rem 0}.score-pill{padding:.48rem .7rem;border-radius:9px;background:#edf0f5;font-size:.86rem;font-weight:750}.decoder-box{padding:1rem;border:1px solid #e2dafa;border-radius:12px;background:#f8f5ff}.decoder-row{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin:.6rem 0}.decoder-row input{max-width:240px;padding:.58rem .68rem;border:1px solid #c9b9f3;border-radius:9px}.decoder-row button{background:var(--accent)}.decoder-out{min-height:1.3em;font-weight:700}.c-chip{display:inline-block;width:12px;height:12px;margin-right:5px;border:1px solid #0003;border-radius:3px;vertical-align:middle}.chapter{margin:2rem 0;padding:1.15rem 1.3rem}h1.chapter-title{margin:.1rem 0 1.15rem;padding:.85rem 1.05rem;border-radius:12px;background:linear-gradient(115deg,var(--accent),color-mix(in srgb,var(--accent) 70%,#121a2c));color:#fff;font-size:clamp(1.25rem,3vw,1.7rem);line-height:1.3}h2{margin-top:1.65rem;padding-bottom:.38rem;border-bottom:1px solid var(--line);font-size:1.2rem}h3{font-size:1.1rem}.back-to-top{display:inline-block;margin:.6rem 0;color:var(--accent);font-size:.84rem;font-weight:650;text-decoration:none}.hidden-section,[hidden]{display:none!important}@media(max-width:720px){body{font-size:15px}.sitebar{gap:.4rem;padding:.52rem .65rem}.back-home,.print-action{padding:.52rem .58rem;font-size:.78rem}.search-wrap{max-width:none}.clear-search{font-size:0;padding:.55rem}.toc-grid,nav.toc ol{grid-template-columns:1fr}.term-banner{align-items:flex-start;flex-direction:column}.table-wrap,table{font-size:.82rem}th,td{padding:.48rem .52rem}}@media(max-width:420px){.sitebar{flex-wrap:wrap}.back-home{order:0}.print-action{order:1;margin-left:auto}.search-wrap{order:2;flex-basis:100%;max-width:none}.search-status{margin-top:.35rem}.hero-mark{font-size:.65rem}header p{font-size:.94rem}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}@media print{body{background:white;color:#111;font-size:10.5pt}.reading-progress,.sitebar,.search-status,.back-to-top,.sol-btn,.quiz-controls,.decoder-box{display:none!important}header{padding:1rem;background:white!important;color:#111!important}header h1,header p{color:#111!important}main,.container{max-width:none;margin:0;padding:0}.module,.quiz-card,.chapter,.toc-box,nav.toc{box-shadow:none;border-color:#bbb;break-inside:avoid}.hidden-section,[hidden]{display:block!important}.sol-box{display:block!important}a{color:#111;text-decoration:none}.term-banner,h1.chapter-title{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+</style>
+</head>
+<body>
+<div class="reading-progress" role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
+
+<header>
+  <div class="hero-mark"><i aria-hidden="true"></i><span class="eyebrow">ICT · ELECTRONICS · REVIEWER</span></div>
+  <h1>Electronics 9</h1>
+  <p>Component testing, resistor codes, SMD capacitors, audio systems and speaker enclosures.</p>
+</header>
+<div class="sitebar" aria-label="Reviewer tools">
+      <a class="back-home" href="index.html" aria-label="Return to the Reviewer Hub">← <span>Reviewer hub</span></a>
+      <form class="search-wrap" role="search" onsubmit="return false">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <label class="sr-only" for="review-search">Search this reviewer</label>
+        <input id="review-search" type="search" placeholder="Search topics, formulas, examples…" autocomplete="off" />
+        <button class="clear-search" id="clear-search" type="button" aria-label="Clear search" disabled>Clear</button>
+      </form>
+      <button class="print-action" type="button" onclick="window.print()">Print / PDF</button>
+    </div>
+    <p class="search-status" id="search-status" aria-live="polite">All topics visible</p>
+
+<main>
+
+  <section class="toc-box" id="topics">
+    <strong>Quick Jump — Matched to Your Teacher's "Student Review Guide &amp; Pointers"</strong>
+    <div class="toc-grid">
+      <div>
+        <strong>1. COMPONENT TESTING &amp; SAFETY</strong><br/>
+        <a href="#m-captest">Capacitor Testing (Analog Meter)</a><br/>
+        <a href="#m-diodetest">Diode Testing &amp; Physics</a><br/>
+        <a href="#m-safety">In-Circuit Pitfalls &amp; Workshop Safety</a>
+      </div>
+      <div>
+        <strong>2. RESISTORS &amp; SMD CAPACITORS</strong><br/>
+        <a href="#m-resistors">4-Band, 3/4-Digit, R-Code, &amp; EIA-96</a><br/>
+        <a href="#m-smdcap">SMD Capacitors (MLCC, Tantalum, V-Chip)</a>
+      </div>
+      <div>
+        <strong>3. AUDIO, ENCLOSURES, KEYS, &amp; QUIZ</strong><br/>
+        <a href="#m-audio">Audio Signal Chain &amp; Loudspeakers</a><br/>
+        <a href="#m-enclosures">Speaker Enclosures &amp; Materials</a><br/>
+        <a href="#m-keys">Solved Capacitor Quiz &amp; SMD Exercises</a><br/>
+        <a href="#quiz-sec">15-Item Exam Simulator</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 1: TESTING & SAFETY ==================== -->
+  <div class="view-group" data-group="diag">
+    <div class="term-banner dg">
+      <h2>UNIT 1: COMPONENT DIAGNOSTICS &amp; WORKSHOP SAFETY</h2>
+      <span>Analog Multimeter Testing (Capacitors &amp; Diodes), In-Circuit Traps, &amp; Power Supply Safety</span>
+    </div>
+
+    <!-- M1: Capacitor Testing -->
+    <article class="module dg-border" id="m-captest">
+      <div class="module-header">
+        <h3>1. Testing Capacitors with an Analog Multimeter</h3>
+        <span class="tag dg">Diagnostics • Ohmmeter Mode</span>
+      </div>
+
+      <div class="callout warn">
+        <span class="callout-title">CRITICAL PRE-TEST SAFETY &amp; DISCHARGING</span>
+        1. <strong>Turn OFF power</strong> and <strong>isolate (remove/desolder)</strong> the capacitor from the circuit.<br/>
+        2. <strong>Discharge completely</strong> before testing (capacitors act like temporary batteries and stored high voltage can destroy your meter or shock you!):<br/>
+        &bull; <strong>For classroom examples, follow your instructor’s procedure and verify zero voltage with an appropriate meter before any contact.</strong> Never discharge a capacitor by shorting its leads.<br/>
+        &bull; <strong>Heavy-duty AC / High-Voltage caps (e.g., 400V AC motor run caps):</strong> <strong>Do not handle high-voltage capacitors yourself.</strong> Have a qualified technician or teacher isolate and discharge them using correctly rated equipment.
+      </div>
+
+      <h4>A. Meter Setup, Range Selection, &amp; Calibration</h4>
+      <div class="two-col">
+        <div>
+          <p>Turn the selector knob to <strong>Ohm (&Omega;) mode</strong> and match the multiplier to the microfarad (&mu;F) rating:</p>
+          <table>
+            <thead><tr><th>Capacitance Range</th><th>Multiplier Setting</th></tr></thead>
+            <tbody>
+              <tr><td>0.001 &mu;F to 1 &mu;F</td><td><strong>&times;10k</strong></td></tr>
+              <tr><td>1 &mu;F to 100 &mu;F</td><td><strong>&times;1k</strong> or <strong>&times;100</strong></td></tr>
+              <tr><td>100 &mu;F to 1000 &mu;F</td><td><strong>&times;10</strong></td></tr>
+              <tr><td>Over 1000 &mu;F</td><td><strong>&times;1</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div>
+          <div class="callout tip" style="margin-top:0;">
+            <span class="callout-title">Range Selection Edge Cases (From Your Slides!)</span>
+            &bull; <strong>Boundary 1.0 &mu;F film cap:</strong> <code>&times;1k</code> gives a faster, clearer kick; <code>&times;100</code> gives a slightly slower, easier-to-read sweep.<br/>
+            &bull; <strong>680 &mu;F cap:</strong> Select <code>&times;10</code>. Leaving it on <code>&times;100</code> creates high internal resistance, making charge time painfully slow or look like an open circuit.<br/>
+            &bull; <strong>Zero Ohm Calibration:</strong> Touch black &amp; red leads together and rotate the <strong>Zero Ohm Adjuster Knob</strong> to <code>0 &Omega;</code> (far right). <strong>ALWAYS re-zero after switching multipliers</strong> because changing ranges switches internal shunt resistors and batteries!
+          </div>
+        </div>
+      </div>
+
+      <h4>B. Performing the Test &amp; Interpreting Needle Deflection</h4>
+      <ul>
+        <li><strong>The Analog Meter Reverse-Polarity Twist:</strong> On many analog ohmmeters, the internal battery polarity is reversed: black is positive and red is negative. <strong>Check the meter manual</strong> before testing a polarized capacitor. For polarized electrolytic caps, connect <strong>Red to Negative (&minus;)</strong> and <strong>Black to Positive (+)</strong>.</li>
+        <li><strong>Hands Off Metal Tips:</strong> Never pinch both metallic probe tips with bare fingers—your body's resistance creates a parallel path, yielding lower resistance readings and erratic sweep behavior.</li>
+      </ul>
+
+      <table>
+        <thead><tr><th>Condition</th><th>Needle Behavior</th><th>Scientific Reason / Verdict</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>GOOD Capacitor</strong></td>
+            <td>Quickly deflects right (toward <code>0 &Omega;</code>), then slowly sweeps back left to <strong>Infinity (&infin;)</strong>.</td>
+            <td>Meter's battery charges the cap. Initially current flows freely (low R); once full, DC current stops completely (&infin; R).</td>
+          </tr>
+          <tr>
+            <td><strong>SHORTED Capacitor</strong></td>
+            <td>Flies hard right (near <code>0 &Omega;</code>) and <strong>stays pinned there permanently</strong>.</td>
+            <td>Internal dielectric insulation has failed; behaves like a plain wire. Replace!</td>
+          </tr>
+          <tr>
+            <td><strong>OPEN Capacitor</strong></td>
+            <td><strong>Does not budge</strong>; stays frozen at far-left <strong>&infin;</strong>.</td>
+            <td>Internal connections are broken; cannot store charge. Replace!</td>
+          </tr>
+          <tr>
+            <td><strong>LEAKY Capacitor</strong></td>
+            <td>Deflects right, sweeps left, but <strong>stops short</strong> (e.g., at <code>500 &Omega;</code> or <code>50 k&Omega;</code>) and never reaches &infin;.</td>
+            <td>Insulation is compromised; drops/leaks charge prematurely. Replace!</td>
+          </tr>
+        </tbody>
+      </table>
+    </article>
+
+    <!-- M2: Diode Testing -->
+    <article class="module dg-border" id="m-diodetest">
+      <div class="module-header">
+        <h3>2. Testing Diodes &amp; Semiconductor Physics</h3>
+        <span class="tag dg">Diagnostics • Forward vs. Reverse Bias</span>
+      </div>
+
+      <div class="two-col">
+        <div>
+          <h4>A. Identification, Setup, &amp; Isolation</h4>
+          <ul>
+            <li><strong>Terminals:</strong> <strong>Anode (+)</strong> (non-striped side) and <strong>Cathode (&minus;)</strong> (marked by a distinct silver/black/white <strong>band/stripe</strong>).</li>
+            <li><strong>Isolation:</strong> Turn off power and <strong>desolder at least one leg</strong> from the PCB so parallel resistors, capacitors, or transformer coils don't skew readings.</li>
+            <li><strong>Meter Setup:</strong> Ohm (&Omega;) mode at <strong>&times;1, &times;10, or &times;100</strong>. Zero the meter. <em>(Avoid <code>&times;10k</code> for standard diode checks because its higher internal voltage can give misleading readings or fail to trigger properly.)</em></li>
+          </ul>
+        </div>
+        <div class="diagram-box">
+          <svg viewBox="0 0 280 155" width="265">
+            <text x="140" y="20" text-anchor="middle" font-size="11" font-weight="bold" fill="#0f766e">Analog &Omega; Twist: BLACK = (+) | RED = (&minus;)</text>
+            <!-- Forward Bias -->
+            <rect x="10" y="32" width="260" height="52" rx="6" fill="#f0fdf4" stroke="#15803d"/>
+            <text x="20" y="50" font-size="10.5" font-weight="bold" fill="#15803d">FORWARD BIAS (Low R: tens–hundreds &Omega;)</text>
+            <text x="20" y="69" font-size="10.5" fill="#1e293b">Black (+) &rarr; Anode &nbsp;|&nbsp; Red (&minus;) &rarr; Cathode (stripe)</text>
+            <!-- Reverse Bias -->
+            <rect x="10" y="92" width="260" height="52" rx="6" fill="#fef2f2" stroke="#b91c1c"/>
+            <text x="20" y="110" font-size="10.5" font-weight="bold" fill="#b91c1c">REVERSE BIAS (Infinite R: &infin;, no movement)</text>
+            <text x="20" y="129" font-size="10.5" fill="#1e293b">Black (+) &rarr; Cathode (stripe) &nbsp;|&nbsp; Red (&minus;) &rarr; Anode</text>
+          </svg>
+          <div class="diagram-caption">Healthy Diode = Strict One-Way Street</div>
+        </div>
+      </div>
+
+      <h4>B. Diode Semiconductor Physics &amp; Defective Patterns</h4>
+      <ul>
+        <li><strong>Why Reverse Bias Blocks Current:</strong> External reverse voltage pulls majority charge carriers <em>away</em> from the P-N junction, <strong>widening the depletion region</strong> into an insulative barrier.</li>
+        <li><strong>Normal Reverse Leakage on &times;10k (Summative Test Concept!):</strong> If you test a silicon diode on <code>R &times; 10k</code> and see a tiny deflection away from &infin;, the depletion region did <em>not</em> vanish—it actually widened, and that tiny current is normal reverse leakage from <strong>thermally generated minority carriers</strong> shaken free by environmental heat.</li>
+        <li><strong>Defective Diodes (on &times;1 / &times;10 / &times;100):</strong>
+          <ul>
+            <li><strong>Shorted Diode:</strong> Needle flies to <code>0 &Omega;</code> in <strong>BOTH</strong> directions (melted junction, acts like plain wire).</li>
+            <li><strong>Open Diode:</strong> Needle stays frozen at <code>&infin;</code> in <strong>BOTH</strong> directions (snapped/burned open inside).</li>
+            <li><strong>Leaky Diode:</strong> Forward bias reads normal, but reverse bias lets the needle drift slightly away from &infin; (causes circuit instability).</li>
+          </ul>
+        </li>
+      </ul>
+    </article>
+
+    <!-- M3: Safety & In-Circuit Traps -->
+    <article class="module dg-border" id="m-safety">
+      <div class="module-header">
+        <h3>3. Critical Testing Traps &amp; Power Supply Home Workshop Safety</h3>
+        <span class="tag dg">Summative Test Traps &amp; Workshop Rules</span>
+      </div>
+
+      <div class="callout warn">
+        <span class="callout-title">4 High-Risk Testing Mistakes (Straight From Summative Test 2!)</span>
+        <ol>
+          <li><strong>Red Lead in "10A" Port Across High Voltage (480 VAC):</strong> The current terminal connects directly to a heavy, low-impedance shunt path. Touching across voltage triggers a <strong>massive fault current, severe arc flash, and instantly destroys the meter/fuse</strong>!</li>
+          <li><strong>Testing &Omega; on a Live, Plugged-In Circuit:</strong> External voltage feeds back into the ohmmeter's battery-powered resistance circuit, <strong>corrupting the reading, damaging the meter, and risking severe electrical shock</strong>.</li>
+          <li><strong>In-Circuit Resistor Reads Lower (e.g., 22 k&Omega; instead of 47 k&Omega;):</strong> Parallel paths on the PCB give test current sneak routes. <strong>Desolder at least one leg</strong> to isolate and re-test before condemning it!</li>
+          <li><strong>Diode in Parallel with Transformer Secondary Reads 0.01V Both Ways:</strong> A transformer winding is a continuous wire coil with extremely low DC resistance, creating a <strong>parallel bypass loop</strong> that mimics a short. Lift one leg before declaring it shorted!</li>
+        </ol>
+      </div>
+
+      <h4>Power Supply Project — Home Workshop Guidelines</h4>
+      <ul>
+        <li><strong>Safety Zone &amp; Ventilation:</strong> Work on a clear, sturdy wooden desk or silicone mat—<strong>never</strong> on a bed, carpet, or near liquids. Keep siblings, pets, and flammables (paper, tissues, clothes) away. Position near an open window or use a desk fan to blow soldering/etching fumes away from your face.</li>
+        <li><strong>Personal Protection:</strong> Wear <strong>safety goggles</strong> (especially when drilling PCB pads), <strong>closed-toe shoes</strong> (never barefoot), and tie back long hair.</li>
+        <li><strong>PCB &amp; Hardware Specialists:</strong> Double-check trace widths/gaps to prevent shorts; etch cleanly and scrub off excess tape/ferric chloride; drill straight down; observe component polarities; file smooth enclosure cutouts (for transformer, AC switch, USB ports); <strong>bolt heavy transformers firmly</strong> to the base.</li>
+      </ul>
+    </article>
+  </div>
+
+  <!-- ==================== SECTION 2: RESISTORS & SMD CAPACITORS ==================== -->
+  <div class="view-group" data-group="smd">
+    <div class="term-banner sm">
+      <h2>UNIT 2: RESISTOR CODING, EIA-96 TABLE, &amp; SMD CAPACITORS</h2>
+      <span>4-Band Carbon, 3/4-Digit SMD, R-Codes, Full 01–96 Lookup Table, &amp; Capacitor Markings</span>
+    </div>
+
+    <!-- M4: Resistors -->
+    <article class="module sm-border" id="m-resistors">
+      <div class="module-header">
+        <h3>4. Resistor Color Coding &amp; Alphanumeric SMD Markings</h3>
+        <span class="tag sm">Cheat-Sheet + Interactive Decoder</span>
+      </div>
+
+      <h4>A. 4-Band Carbon Film Resistors</h4>
+      <p><strong>Band 1</strong> = 1st digit, <strong>Band 2</strong> = 2nd digit, <strong>Band 3</strong> = Multiplier (<span class="math">10<sup>n</sup></span> zeros), <strong>Band 4</strong> = Tolerance.</p>
+      <table>
+        <thead><tr><th>Color</th><th>Digit</th><th>Multiplier</th><th>Tolerance</th></tr></thead>
+        <tbody>
+          <tr><td><span class="c-chip" style="background:#000"></span>Black</td><td>0</td><td>&times; 1 (10&sup0;)</td><td>—</td></tr>
+          <tr><td><span class="c-chip" style="background:#78350f"></span>Brown</td><td>1</td><td>&times; 10 (10&sup1;)</td><td>&plusmn;1%</td></tr>
+          <tr><td><span class="c-chip" style="background:#dc2626"></span>Red</td><td>2</td><td>&times; 100 (10&sup2;)</td><td>&plusmn;2%</td></tr>
+          <tr><td><span class="c-chip" style="background:#f97316"></span>Orange</td><td>3</td><td>&times; 1,000 (10&sup3;)</td><td>—</td></tr>
+          <tr><td><span class="c-chip" style="background:#eab308"></span>Yellow</td><td>4</td><td>&times; 10,000 (10&sup4;)</td><td>—</td></tr>
+          <tr><td><span class="c-chip" style="background:#16a34a"></span>Green</td><td>5</td><td>&times; 100,000 (10&sup5;)</td><td>&plusmn;0.5%</td></tr>
+          <tr><td><span class="c-chip" style="background:#2563eb"></span>Blue</td><td>6</td><td>&times; 1,000,000 (10&sup6;)</td><td>&plusmn;0.25%</td></tr>
+          <tr><td><span class="c-chip" style="background:#7c3aed"></span>Violet</td><td>7</td><td>&times; 10,000,000 (10&sup7;)</td><td>&plusmn;0.1%</td></tr>
+          <tr><td><span class="c-chip" style="background:#64748b"></span>Gray</td><td>8</td><td>—</td><td>&plusmn;0.05%</td></tr>
+          <tr><td><span class="c-chip" style="background:#fff"></span>White</td><td>9</td><td>—</td><td>—</td></tr>
+          <tr><td><span class="c-chip" style="background:#d4af37"></span>Gold / <span class="c-chip" style="background:#cbd5e1"></span>Silver</td><td>—</td><td>&times;0.1 (Gold) / &times;0.01 (Silver)</td><td>&plusmn;5% (Gold) / &plusmn;10% (Silver)</td></tr>
+        </tbody>
+      </table>
+      <p><em>Teacher's Key Examples:</em> <strong>2.2 k&Omega; &plusmn;5%</strong> = Red, Red, Red, Gold &nbsp;|&nbsp; <strong>Green, Black, Yellow, Gold</strong> = 500 k&Omega; &plusmn;5% &nbsp;|&nbsp; <strong>Gray, Red, Orange, Gold</strong> = 82 k&Omega; &plusmn;5% &nbsp;|&nbsp; <strong>100 k&Omega; &plusmn;5%</strong> = Brown, Black, Yellow, Gold.</p>
+
+      <h4>B. 3-Digit, 4-Digit, &amp; "R" Decimal SMD Codes</h4>
+      <ul>
+        <li><strong>3-Digit Code:</strong> First 2 digits = significant digits; 3rd digit = zeros.<br/>
+          <em>Ex:</em> <code>101</code> = 10 &times; 10&sup1; = <strong>100 &Omega;</strong> &nbsp;|&nbsp; <code>473</code> = 47 &times; 10&sup3; = <strong>47 k&Omega;</strong>.</li>
+        <li><strong>4-Digit Code (Precision):</strong> First 3 digits = significant digits; 4th digit = zeros.<br/>
+          <em>Ex:</em> <code>1002</code> = 100 &times; 10&sup2; = <strong>10 k&Omega;</strong> &nbsp;|&nbsp; <code>2210</code> = 221 &times; 10&sup0; = <strong>221 &Omega;</strong>.</li>
+        <li><strong>Alphanumeric "R" Markings:</strong> Letter <code>R</code> acts as the decimal point (in &Omega;).<br/>
+          <em>Ex:</em> <code>4R7</code> = <strong>4.7 &Omega;</strong> &nbsp;|&nbsp; <code>R47</code> = <strong>0.47 &Omega;</strong> &nbsp;|&nbsp; <code>10R</code> = <strong>10 &Omega;</strong>.</li>
+      </ul>
+
+      <h4>C. EIA-96 High-Precision System (2 Digits + Multiplier Letter)</h4>
+      <p>Lookup the 2-digit code (<code>01–96</code>) for the 3-digit base value, then multiply by the letter code:</p>
+      <table class="center-table">
+        <thead>
+          <tr><th>Letter</th><th>Z</th><th>Y / R</th><th>X / S</th><th>A</th><th>B / H</th><th>C</th><th>D</th><th>E</th><th>F</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Multiplier</strong></td><td>&times;0.001 (10⁻³)</td><td>&times;0.01 (10⁻²)</td><td>&times;0.1 (10⁻¹)</td><td>&times;1 (10⁰)</td><td>&times;10 (10¹)</td><td>&times;100 (10²)</td><td>&times;1,000 (10³)</td><td>&times;10,000 (10⁴)</td><td>&times;100,000 (10⁵)</td></tr>
+        </tbody>
+      </table>
+      <p><em>Teacher's Key Examples:</em> <code>01A</code> = 100 &times; 1 = <strong>100 &Omega;</strong> &nbsp;|&nbsp; <code>39A</code> = 249 &times; 1 = <strong>249 &Omega;</strong> &nbsp;|&nbsp; <code>47C</code> = 301 &times; 100 = <strong>30.1 k&Omega;</strong> &nbsp;|&nbsp; <code>82D</code> = 698 &times; 1,000 = <strong>698 k&Omega;</strong>.</p>
+
+      <div class="decoder-box">
+        <strong>Interactive SMD Resistor Decoder (Offline Tool):</strong> Type any EIA-96 (<code>47C</code>, <code>82D</code>), 3-digit (<code>473</code>), 4-digit (<code>2210</code>), or R-code (<code>4R7</code>, <code>R47</code>):
+        <div class="decoder-row">
+          <input type="text" id="smd-in" placeholder="e.g. 47C or 2210" maxlength="6" />
+          <button onclick="decodeSMD()">Decode</button>
+        </div>
+        <div class="decoder-out" id="smd-out">Result will appear here.</div>
+      </div>
+
+      <details>
+        <summary style="cursor:pointer;font-weight:700;color:#5b21b6;margin-top:0.5rem;">Click to View Complete EIA-96 Base Values Table (01–96)</summary>
+        <table class="center-table" style="font-size:0.82rem;">
+          <thead><tr><th>Code</th><th>Base</th><th>Code</th><th>Base</th><th>Code</th><th>Base</th><th>Code</th><th>Base</th></tr></thead>
+          <tbody>
+            <tr><td><strong>01</strong></td><td>100</td><td><strong>25</strong></td><td>178</td><td><strong>49</strong></td><td>316</td><td><strong>73</strong></td><td>562</td></tr>
+            <tr><td><strong>02</strong></td><td>102</td><td><strong>26</strong></td><td>182</td><td><strong>50</strong></td><td>324</td><td><strong>74</strong></td><td>576</td></tr>
+            <tr><td><strong>03</strong></td><td>105</td><td><strong>27</strong></td><td>187</td><td><strong>51</strong></td><td>332</td><td><strong>75</strong></td><td>590</td></tr>
+            <tr><td><strong>04</strong></td><td>107</td><td><strong>28</strong></td><td>191</td><td><strong>52</strong></td><td>340</td><td><strong>76</strong></td><td>604</td></tr>
+            <tr><td><strong>05</strong></td><td>110</td><td><strong>29</strong></td><td>196</td><td><strong>53</strong></td><td>348</td><td><strong>77</strong></td><td>619</td></tr>
+            <tr><td><strong>06</strong></td><td>113</td><td><strong>30</strong></td><td>200</td><td><strong>54</strong></td><td>357</td><td><strong>78</strong></td><td>634</td></tr>
+            <tr><td><strong>07</strong></td><td>115</td><td><strong>31</strong></td><td>205</td><td><strong>55</strong></td><td>365</td><td><strong>79</strong></td><td>649</td></tr>
+            <tr><td><strong>08</strong></td><td>118</td><td><strong>32</strong></td><td>210</td><td><strong>56</strong></td><td>374</td><td><strong>80</strong></td><td>665</td></tr>
+            <tr><td><strong>09</strong></td><td>121</td><td><strong>33</strong></td><td>215</td><td><strong>57</strong></td><td>383</td><td><strong>81</strong></td><td>681</td></tr>
+            <tr><td><strong>10</strong></td><td>124</td><td><strong>34</strong></td><td>221</td><td><strong>58</strong></td><td>392</td><td><strong>82</strong></td><td>698</td></tr>
+            <tr><td><strong>11</strong></td><td>127</td><td><strong>35</strong></td><td>226</td><td><strong>59</strong></td><td>402</td><td><strong>83</strong></td><td>715</td></tr>
+            <tr><td><strong>12</strong></td><td>130</td><td><strong>36</strong></td><td>232</td><td><strong>60</strong></td><td>412</td><td><strong>84</strong></td><td>732</td></tr>
+            <tr><td><strong>13</strong></td><td>133</td><td><strong>37</strong></td><td>237</td><td><strong>61</strong></td><td>422</td><td><strong>85</strong></td><td>750</td></tr>
+            <tr><td><strong>14</strong></td><td>137</td><td><strong>38</strong></td><td>243</td><td><strong>62</strong></td><td>432</td><td><strong>86</strong></td><td>768</td></tr>
+            <tr><td><strong>15</strong></td><td>140</td><td><strong>39</strong></td><td>249</td><td><strong>63</strong></td><td>442</td><td><strong>87</strong></td><td>787</td></tr>
+            <tr><td><strong>16</strong></td><td>143</td><td><strong>40</strong></td><td>255</td><td><strong>64</strong></td><td>453</td><td><strong>88</strong></td><td>806</td></tr>
+            <tr><td><strong>17</strong></td><td>147</td><td><strong>41</strong></td><td>261</td><td><strong>65</strong></td><td>464</td><td><strong>89</strong></td><td>825</td></tr>
+            <tr><td><strong>18</strong></td><td>150</td><td><strong>42</strong></td><td>267</td><td><strong>66</strong></td><td>475</td><td><strong>90</strong></td><td>845</td></tr>
+            <tr><td><strong>19</strong></td><td>154</td><td><strong>43</strong></td><td>274</td><td><strong>67</strong></td><td>487</td><td><strong>91</strong></td><td>866</td></tr>
+            <tr><td><strong>20</strong></td><td>158</td><td><strong>44</strong></td><td>280</td><td><strong>68</strong></td><td>499</td><td><strong>92</strong></td><td>887</td></tr>
+            <tr><td><strong>21</strong></td><td>162</td><td><strong>45</strong></td><td>287</td><td><strong>69</strong></td><td>511</td><td><strong>93</strong></td><td>909</td></tr>
+            <tr><td><strong>22</strong></td><td>165</td><td><strong>46</strong></td><td>294</td><td><strong>70</strong></td><td>523</td><td><strong>94</strong></td><td>931</td></tr>
+            <tr><td><strong>23</strong></td><td>169</td><td><strong>47</strong></td><td>301</td><td><strong>71</strong></td><td>536</td><td><strong>95</strong></td><td>953</td></tr>
+            <tr><td><strong>24</strong></td><td>174</td><td><strong>48</strong></td><td>309</td><td><strong>72</strong></td><td>549</td><td><strong>96</strong></td><td>976</td></tr>
+          </tbody>
+        </table>
+      </details>
+    </article>
+
+    <!-- M5: SMD Capacitors -->
+    <article class="module sm-border" id="m-smdcap">
+      <div class="module-header">
+        <h3>5. SMD Capacitors: Types, Functions, Sizes, &amp; Coding</h3>
+        <span class="tag sm">MLCC • Tantalum • Aluminum V-Chip</span>
+      </div>
+
+      <h4>A. Functions, Units, &amp; MLCC Package Sizes</h4>
+      <ul>
+        <li><strong>3 Primary Functions:</strong> (1) <strong>Voltage Stabilization</strong> (smoothing power-rail ripples; larger &mu;F = smaller ripple), (2) <strong>Decoupling / Bypassing</strong> (shunting high-frequency electromagnetic noise to ground), (3) <strong>Signal Coupling</strong> (blocking DC while letting AC signals pass).</li>
+        <li><strong>Unit Conversions:</strong> <span class="math">1 F = 10<sup>6</sup> &mu;F = 10<sup>9</sup> nF = 10<sup>12</sup> pF</span>. Start at <strong>pF</strong> &rarr; divide by 1,000 (&larr; 3 decimals) for <strong>nF</strong> &rarr; divide by 1,000 again (&larr; 6 decimals from pF) for <strong>&mu;F</strong>.</li>
+        <li><strong>MLCC Imperial Sizes (hundredths of an inch) vs. Metric (mm):</strong> <code>0201</code> (0603, 0.6&times;0.3mm), <code>0402</code> (1005, 1.0&times;0.5mm), <code>0603</code> (1608, 1.6&times;0.8mm), <code>0805</code> (2012, 2.0&times;1.25mm), <code>1206</code> (3216, 3.2&times;1.6mm).</li>
+      </ul>
+
+      <h4>B. Three Types of SMD Capacitors &amp; Polarity Traps</h4>
+      <table>
+        <thead><tr><th>Type</th><th>Pros / Cons</th><th>Polarity Stripe Marks:</th><th>How to Decode Capacitance &amp; Voltage</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>Ceramic (MLCC)</strong></td>
+            <td><strong>Good:</strong> Fast, low ESR.<br/><strong>Bad:</strong> Loses capacitance as voltage rises.</td>
+            <td><strong>Non-polarized</strong> (no stripe)</td>
+            <td>3-digit code in <strong>pF</strong>. Ex: <code>153</code> = 15&times;10&sup3; pF = <strong>15 nF</strong>; <code>474</code> = 470,000 pF = <strong>470 nF (0.47 &mu;F)</strong>.</td>
+          </tr>
+          <tr>
+            <td><strong>Tantalum</strong></td>
+            <td><strong>Good:</strong> High energy in tiny size, stable.<br/><strong>Bad:</strong> Catastrophic short/fire if overloaded!</td>
+            <td><strong>POSITIVE (+) Anode!</strong></td>
+            <td>3-digit code in <strong>pF</strong> (ex: <code>106</code> = 10 &mu;F, <code>475</code> = 4.7 &mu;F). Voltage printed directly (<code>16V</code>, <code>6V3</code> = 6.3V) OR by letter prefix/code (<code>A</code> = 10V, <code>C</code> = 16V, <code>E</code> = 25V, <code>G</code> = 4V). <em>Note: On some packages like <code>A107 / 6V3K1</code>, <code>A</code> is EIA 3216-18 case size &amp; <code>K</code> = &plusmn;10% tolerance.</em></td>
+          </tr>
+          <tr>
+            <td><strong>Aluminum Electrolytic (V-Chip)</strong></td>
+            <td><strong>Good:</strong> Massive bulk storage, cheap.<br/><strong>Bad:</strong> Bulky, dries/wears out faster.</td>
+            <td><strong>NEGATIVE (&minus;) Cathode!</strong><br/><em>(Opposite of Tantalum!)</em></td>
+            <td>Numbers express capacitance <strong>DIRECTLY in &mu;F</strong> (NO multiplier! e.g., <code>100</code> = 100 &mu;F, <code>2200</code> = 2200 &mu;F). Voltage is direct (<code>50V</code>) or letter code below.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h4>C. SMD Capacitor Voltage Letter Code Table</h4>
+      <table class="center-table">
+        <thead>
+          <tr><th>Code</th><th>G</th><th>J</th><th>A</th><th>C</th><th>E</th><th>V</th><th>H</th><th>K</th><th>2A</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Rated V DC</strong></td><td>4V</td><td>6.3V</td><td>10V</td><td>16V</td><td>25V</td><td>35V</td><td>50V</td><td>63V</td><td>100V</td></tr>
+        </tbody>
+      </table>
+    </article>
+  </div>
+
+  <!-- ==================== SECTION 3: AUDIO & ENCLOSURES ==================== -->
+  <div class="view-group" data-group="audio">
+    <div class="term-banner au">
+      <h2>UNIT 3: ANATOMY OF SOUND, LOUDSPEAKERS, &amp; ENCLOSURES</h2>
+      <span>4-Stage Signal Chain, Transducer Types, Crossovers, &amp; Enclosure Physics</span>
+    </div>
+
+    <!-- M6: Audio Signal Chain & Loudspeakers -->
+    <article class="module au-border" id="m-audio">
+      <div class="module-header">
+        <h3>6. The Audio Signal Chain &amp; Loudspeaker Transducers</h3>
+        <span class="tag au">Anatomy of Sound + Loudspeakers</span>
+      </div>
+
+      <h4>A. The 4-Stage Audio Signal Chain (+ Power Supply Unit feeding all stages)</h4>
+      <table>
+        <thead><tr><th>Stage</th><th>Main Purpose</th><th>Signal Metric / Key Notes</th></tr></thead>
+        <tbody>
+          <tr><td><strong>1. Input Source</strong></td><td>Captures, converts, or reads sound variations.</td><td><strong>Mic-level:</strong> &mu;V–mV (tiny); <strong>Line-level:</strong> ~1 V (players/mixers); <strong>Instrument:</strong> high-impedance, variable (guitars/keys).</td></tr>
+          <tr><td><strong>2. Preamplifier (Pre-Amp)</strong></td><td>Boosts weak inputs to standard line level; houses <strong>Gain, Bass, Treble, EQ</strong>.</td><td><strong>Standard 1–2 V (Line Level)</strong> — voltage boost without heavy current. Requires <strong>ultra-clean circuitry</strong> because any noise added here gets aggressively multiplied later!</td></tr>
+          <tr><td><strong>3. Power Amplifier</strong></td><td>Provides massive <strong>current and voltage drive</strong> for low-impedance speaker loads.</td><td><strong>High Voltage &amp; Amperage (Watts)</strong>. Flow: Input/Driver &rarr; Phase Splitter (Push-Pull) &rarr; Power Output Stage &rarr; Speaker Load.</td></tr>
+          <tr><td><strong>4. Loudspeaker</strong></td><td>Electromechanical transducer turning electricity into longitudinal pressure waves.</td><td><strong>Acoustic Sound Pressure:</strong> Voice Coil (Electrical) &rarr; Cone (Mechanical linear travel) &rarr; Air Medium (Compressions [High P] &amp; Rarefactions [Low P]).</td></tr>
+        </tbody>
+      </table>
+
+      <h4>B. Dynamic Speaker Parts, Size, Frequency Drivers, &amp; Crossovers</h4>
+      <ul>
+        <li><strong>6 Foundational Parts:</strong> (1) <strong>Cone (Diaphragm)</strong> pushes air; (2) <strong>Voice Coil</strong> becomes a temporary electromagnet from AC signal (a break here halts all vibration!); (3) <strong>Permanent Magnet</strong> provides constant field; (4) <strong>Spider &amp; Surround</strong> flexible suspension keeping the cone/coil centered; (5) <strong>Basket (Frame)</strong> metal skeleton; (6) <strong>Dust Cover</strong> center dome protecting the coil.</li>
+        <li><strong>Speaker Size:</strong> A speaker’s nominal size is a model designation; check its datasheet for the frame diameter and the smaller baffle cutout. These measurements are not interchangeable.</li>
+        <li><strong>Categorization by Frequency:</strong>
+          <ul>
+            <li><strong>Tweeters (2 kHz – 20 kHz):</strong> Small drivers for crisp highs, cymbals, brass.</li>
+            <li><strong>Mid-range Drivers (250 Hz – 2 kHz):</strong> Crucial for clarity of the <strong>human speech spectrum</strong> / vocal presence.</li>
+            <li><strong>Woofers &amp; Subwoofers (20 Hz – 250 Hz):</strong> Large surface area to move heavy air volumes for bass.</li>
+          </ul>
+        </li>
+        <li><strong>Speaker Crossover:</strong> Filter network splitting frequency bands (Low-Pass &rarr; Woofer; Band-Pass &rarr; Mid-range; High-Pass &rarr; Tweeter to stop bass from distorting/damaging delicate tweeters!).</li>
+      </ul>
+
+      <h4>C. Four Transducer Architectures &amp; Passive vs. Active</h4>
+      <table>
+        <thead><tr><th>Transducer Type</th><th>Mechanism</th><th>Strengths &amp; Trade-offs</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Dynamic (Moving-Coil)</strong></td><td>AC in wire voice coil interacts with permanent magnet to move cone.</td><td>Cost-effective, highly durable, high power across wide dynamic range (most common).</td></tr>
+          <tr><td><strong>Electrostatic (ESL)</strong></td><td>Micro-thin charged film membrane between two stationary metal stators (needs high-voltage DC bias &amp; transformer).</td><td>Exceptional clarity, razor-sharp transients, near-zero distortion (no heavy cone mass).</td></tr>
+          <tr><td><strong>Planar Magnetic</strong></td><td>Flat thin diaphragm with <strong>printed serpentine wire traces</strong> between permanent magnet arrays.</td><td>Hybrid of electrostatic drive + magnetic field; fast, accurate imaging, deeper bass than ESL; expensive &amp; less efficient (needs strong amp).</td></tr>
+          <tr><td><strong>Ribbon</strong></td><td>Corrugated strip of <strong>aluminum foil</strong> in a strong magnetic field.</td><td>Foil acts as <strong>BOTH voice coil and diaphragm</strong>. Immaculate airy highs, but delicate—cannot handle high-power low bass!</td></tr>
+        </tbody>
+      </table>
+      <p><strong>Passive vs. Active Speakers:</strong> <strong>Passive</strong> = no built-in amp, uses external receiver/amp + speaker wires + passive crossover. <strong>Active (Powered)</strong> = custom-tuned built-in amps inside cabinet, often includes active electronic crossovers, DSP, and Bluetooth/Wi-Fi.</p>
+    </article>
+
+    <!-- M7: Enclosures -->
+    <article class="module au-border" id="m-enclosures">
+      <div class="module-header">
+        <h3>7. Engineering Sound: Speaker Enclosures &amp; Materials</h3>
+        <span class="tag au">Acoustics • Phase Cancellation</span>
+      </div>
+
+      <div class="callout tip">
+        <span class="callout-title">Core Physics: Why Enclosures Exist (Phase Cancellation)</span>
+        When a cone moves forward, it pushes a positive pressure wave forward and simultaneously creates an inverted (out-of-phase) wave from the back. Without an enclosure/barrier, these waves wrap around the edge and <strong>cancel each other out (acoustic phase cancellation)</strong>, destroying low-frequency bass!
+      </div>
+
+      <table>
+        <thead><tr><th>Enclosure Type</th><th>Design &amp; Acoustic Behavior</th><th>Pros &amp; Cons</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>Sealed (Acoustic Suspension)</strong></td>
+            <td>Completely airtight box; trapped air acts like an internal spring dampening cone motion.</td>
+            <td><strong>Pros:</strong> Tight, accurate, punchy bass; great transients; compact.<br/><strong>Cons:</strong> Lower efficiency (needs more amp power).</td>
+          </tr>
+          <tr>
+            <td><strong>Bass Reflex (Ported)</strong></td>
+            <td>Vented via a tuned tube/slot. Uses <strong>Helmholtz Resonance</strong>: air in port acts as secondary speaker flipping rear wave phase to reinforce bass.</td>
+            <td><strong>Pros:</strong> Higher efficiency, louder/deeper bass with less power.<br/><strong>Cons:</strong> Larger footprint; slower transient ("boomy" if poorly tuned).</td>
+          </tr>
+          <tr>
+            <td><strong>Bandpass (4th / 6th / 8th Order)</strong></td>
+            <td>Dual/multi-chamber mechanical filter allowing only a narrow low-frequency band to escape:<br/>&bull; <em>4th-Order:</em> 1 sealed + 1 ported chamber.<br/>&bull; <em>6th-Order:</em> Both chambers ported (+8 dB gain, harder to build).<br/>&bull; <em>8th-Order:</em> 3+ chambers / series-linked ports (extreme SPL).</td>
+            <td><strong>Pros:</strong> High efficiency &amp; punch in target band.<br/><strong>Cons:</strong> Narrow frequency band; very complex to calculate/build.</td>
+          </tr>
+          <tr>
+            <td><strong>Transmission Line / Horn Loaded</strong></td>
+            <td>Complex internal labyrinth pathways or expanding horn geometry to amplify waves mechanically.</td>
+            <td><strong>Pros:</strong> Exceptionally efficient.<br/><strong>Cons:</strong> Huge and complex to build.</td>
+          </tr>
+          <tr>
+            <td><strong>Infinite Baffle (Free-Air)</strong></td>
+            <td>Conceptually mounts driver on a giant wall; in free-air setups <em>without</em> an enclosure barrier (per teacher's Pointers PDF), rear waves wrap around.</td>
+            <td><strong>Warning (Pointers PDF):</strong> Operating free-air without a proper enclosure barrier causes <strong>acoustic phase cancellation</strong> that destroys bass!</td>
+          </tr>
+        </tbody>
+      </table>
+      <p><strong>Materials &amp; Construction:</strong> <strong>MDF</strong> (industry standard: uniform density, no knots), <strong>Plywood</strong> (stronger, lighter), <strong>3D Printing PLA/ABS</strong> (organic curves eliminate standing waves). Essentials: <strong>Airtight sealing</strong> (wood glue + silicone) and <strong>internal bracing</strong> (reduces wall vibration/coloration).</p>
+    </article>
+  </div>
+
+  <!-- ==================== SECTION 4: EXERCISE ANSWER KEYS ==================== -->
+  <div class="view-group" data-group="keys" id="m-keys">
+    <div class="term-banner ex">
+      <h2>SOLVED ANSWER KEYS: YOUR CLASS QUIZZES &amp; WORKSHEETS</h2>
+      <span>Capacitor Analog Meter Quiz (10 Items) + SMD Capacitor Decoding Exercises (Parts 1–3)</span>
+    </div>
+
+    <article class="module">
+      <div class="module-header">
+        <h3>8. Capacitor Analog Multimeter Assignment Quiz (Items 1–10)</h3>
+        <span class="tag">Reminder: Copy &amp; hand-write on intermediate paper if required!</span>
+      </div>
+      <ol>
+        <li><strong>Why current drops to zero as a good cap fills up:</strong> The meter's internal battery initially pushes charge onto the plates (low resistance); once the capacitor reaches full voltage equal to the meter battery, potential difference drops to zero and the dielectric blocks steady DC flow (infinite resistance).</li>
+        <li><strong>Testing live/in-circuit:</strong> Violates the <strong>De-energize &amp; Isolate Safety Rule</strong> (risks electric shock, destroying the meter, and parallel components skewing the test).</li>
+        <li><strong>0.47 &mu;F ceramic cap range:</strong> Select <strong>&times;10k</strong>, because 0.47 &mu;F falls inside the <code>0.001 &mu;F – 1 &mu;F</code> range and needs higher multiplier sensitivity to see a clear needle kick.</li>
+        <li><strong>Discharging a 400V AC run capacitor:</strong> Use a dedicated <strong>Capacitor Discharge Tool / Pen</strong> to bleed high voltage safely without arcing or internal damage.</li>
+        <li><strong>4700 &mu;F, 25V electrolytic lead polarity:</strong> Connect <strong>Red lead to Negative (&minus;)</strong> and <strong>Black lead to Positive (+)</strong> to match the analog ohmmeter's reversed internal battery polarity (also set range to <code>&times;1</code> for &gt;1000 &mu;F).</li>
+        <li><strong>Needle rests at +4 &Omega; when leads touch:</strong> Turn the <strong>Zero Ohm Adjuster Knob</strong> until the needle points exactly to <strong>0 &Omega;</strong> before testing.</li>
+        <li><strong>Needle flies to near 0 &Omega; and stays pinned:</strong> <strong>Shorted capacitor</strong> (internal dielectric insulation has broken down).</li>
+        <li><strong>Needle stays fixed at &infin; without budging:</strong> <strong>Open capacitor</strong> (broken internal connection; cannot store charge).</li>
+        <li><strong>Stops short at 50 k&Omega;, never reaches &infin;:</strong> <strong>Leaky capacitor</strong> (insulation is failing and dropping charge prematurely; must be replaced).</li>
+        <li><strong>Pinching metallic probe tips with bare fingers:</strong> <strong>Human body resistance</strong> formed a parallel path across the capacitor, lowering resistance and causing erratic readings.</li>
+      </ol>
+    </article>
+
+    <article class="module">
+      <div class="module-header">
+        <h3>9. SMD Capacitor Decoding Exercises — Complete Answer Key</h3>
+        <span class="tag sm">Parts 1, 2, &amp; 3 Verified</span>
+      </div>
+      <div class="two-col">
+        <div>
+          <h4>Part 1: SMD Ceramic (MLCC)</h4>
+          <ol>
+            <li><code>153</code> = 15,000 pF = <strong>15 nF</strong></li>
+            <li><code>221</code> = <strong>220 pF</strong> (0.22 nF)</li>
+            <li><code>474</code> = 470,000 pF = <strong>470 nF (0.47 &mu;F)</strong></li>
+            <li><code>101</code> = <strong>100 pF</strong></li>
+            <li><code>684</code> = 680,000 pF = <strong>680 nF (0.68 &mu;F)</strong></li>
+            <li><code>103</code> = 10,000 pF = <strong>10 nF</strong></li>
+            <li><code>472</code> = 4,700 pF = <strong>4.7 nF</strong></li>
+            <li><code>225</code> = 2,200,000 pF = <strong>2.2 &mu;F</strong></li>
+            <li><code>332</code> = 3,300 pF = <strong>3.3 nF</strong></li>
+            <li><code>473</code> = 47,000 pF = <strong>47 nF</strong></li>
+          </ol>
+        </div>
+        <div>
+          <h4>Part 2: SMD Tantalum</h4>
+          <ol>
+            <li><code>A106 (10V)</code> &rarr; <strong>10 &mu;F, 10V</strong></li>
+            <li><code>A225 (25V)</code> &rarr; <strong>2.2 &mu;F, 25V</strong></li>
+            <li><code>A475 (50V)</code> &rarr; <strong>4.7 &mu;F, 50V</strong></li>
+            <li><code>476 (25V)</code> &rarr; <strong>47 &mu;F, 25V</strong></li>
+            <li><code>107 (16V)</code> &rarr; <strong>100 &mu;F, 16V</strong></li>
+            <li><code>226 (16V)</code> &rarr; <strong>22 &mu;F, 16V</strong></li>
+            <li><code>476 (16V)</code> &rarr; <strong>47 &mu;F, 16V</strong></li>
+            <li><code>C106 (16V code)</code> &rarr; <strong>10 &mu;F, 16V</strong></li>
+            <li><code>E476 (25V code)</code> &rarr; <strong>47 &mu;F, 25V</strong></li>
+            <li><code>G226 (4V code)</code> &rarr; <strong>22 &mu;F, 4V</strong></li>
+          </ol>
+        </div>
+      </div>
+
+      <h4>Part 3: SMD Aluminum Electrolytic (V-Chips)</h4>
+      <div class="callout note">
+        <span class="callout-title">Teacher Slide Note on Item #4 (<code>PF 47 JZA</code>)</span>
+        Your teacher's Slides 28 &amp; 31 explicitly label <code>PF 47 JZA</code> as <strong>47 &mu;F, 63V</strong> (even though in the standard Voltage Code Table <code>J = 6.3V</code> and <code>K = 63V</code>). Memorize <strong>63V</strong> for that exact slide image, and <code>J = 6.3V / K = 63V</code> when reading from the general Voltage Table!
+      </div>
+      <ol>
+        <li><code>R1 2200 jZR</code> &rarr; <strong>2200 &mu;F, 6.3V</strong> (<code>j</code> = 6.3V)</li>
+        <li><code>TD 820 EZR</code> &rarr; <strong>820 &mu;F, 25V</strong> (<code>E</code> = 25V)</li>
+        <li><code>AP 100 VZA</code> &rarr; <strong>100 &mu;F, 35V</strong> (<code>V</code> = 35V)</li>
+        <li><code>PF 47 JZA</code> &rarr; <strong>47 &mu;F, 63V</strong> (per Slides 28 &amp; 31; standard table <code>J</code> = 6.3V)</li>
+        <li><code>22 HFK 1UD</code> &rarr; <strong>22 &mu;F, 50V</strong> (<code>H</code> = 50V)</li>
+        <li><code>4.7 50V VT</code> &rarr; <strong>4.7 &mu;F, 50V</strong></li>
+        <li><code>100 16V VT</code> &rarr; <strong>100 &mu;F, 16V</strong></li>
+        <li><code>10 35V VT</code> &rarr; <strong>10 &mu;F, 35V</strong></li>
+        <li><code>47 25V</code> &rarr; <strong>47 &mu;F, 25V</strong></li>
+        <li><code>220 10V</code> &rarr; <strong>220 &mu;F, 10V</strong></li>
+      </ol>
+    </article>
+  </div>
+
+  <!-- ==================== SECTION 5: 15-ITEM EXAM SIMULATOR ==================== -->
+  <div class="view-group" data-group="quiz" id="quiz-sec">
+    <div class="term-banner qz">
+      <h2>15-ITEM EXAM SIMULATOR (MATCHED TO YOUR PDFs)</h2>
+      <span>Summative Test 2 Traps, EIA-96, SMD Caps, Audio Signal Chain, &amp; Enclosures</span>
+    </div>
+
+    <div class="quiz-controls">
+      <button class="check-all-btn" onclick="gradeQuiz()">Check My Score</button>
+      <button class="sol-btn" onclick="toggleAllSolutions()">Show / Hide All Solutions</button>
+      <span class="score-pill" id="score-display">Score: Not checked yet</span>
+    </div>
+
+    <div class="quiz-card" data-answer="b">
+      <div class="quiz-q">1. An isolated 470 &mu;F capacitor is tested with an analog ohmmeter. The needle kicks hard right to 0 &Omega; and stays pinned there permanently. What is your diagnosis?</div>
+      <div class="options">
+        <label><input type="radio" name="q1" value="a"> Good capacitor holding full charge</label>
+        <label><input type="radio" name="q1" value="b"> Shorted capacitor (failed dielectric insulation; replace)</label>
+        <label><input type="radio" name="q1" value="c"> Open capacitor (broken internal lead)</label>
+        <label><input type="radio" name="q1" value="d"> Leaky capacitor needing 24V conditioning</label>
+      </div>
+      <button class="sol-btn" onclick="toggleSol(this)">Show Solution</button>
+      <div class="sol-box"><strong>Answer: B.</strong> A good cap sweeps back to &infin;. Staying permanently at 0 &Omega; means internal insulation failed (dead short).</div>
+    </div>
+
+    <div class="quiz-card" data-answer="c">
+      <div class="quiz-q">2. When testing a polarized 2200 &mu;F electrolytic capacitor on an analog ohmmeter, which multiplier range and lead polarity should you use?</div>
+      <div class="options">
+        <label><input type="radio" name="q2" value="a"> &times;10k; Red to (+), Black to (&minus;)</label>
+        <label><input type="radio" name="q2" value="b"> &times;100; Red to (+), Black to (&minus;)</label>
+        <label><input type="radio" name="q2" value="c"> &times;1; Red to (&minus;), Black to (+)</label>
+        <label><input type="radio" name="q2" value="d"> &times;10; either polarity works</label>
+      </div>
+      <button class="sol-btn" onclick="toggleSol(this)">Show Solution</button>
+      <div class="sol-box"><strong>Answer: C.</strong> Over 1000 &mu;F uses <code>&times;1</code>, and analog ohmmeters reverse internal battery polarity (Black = +, Red = &minus;).</div>
+    </div>
+
+    <div class="quiz-card" data-answer="a">
+      <div class="quiz-q">3. A technician leaves the red lead plugged into the "10A" current terminal, sets the dial to AC Volts, and touches across a 480VAC line. What happens immediately?</div>
+      <div class="options">
+        <label><input type="radio" name="q3" value="a"> Low-impedance shunt triggers massive fault current, severe arc flash, and destroys the meter/fuse</label>
+        <label><input type="radio" name="q3" value="b"> Negative voltage displays safely</label>
+        <label><input type="radio" name="q3" value="c"> Meter auto-ranges safely</label>
+        <label><input type="radio" name="q3" value="d"> Cabinet enters standby mode</label>
+      </div>
+      <button class="sol-btn" onclick="toggleSol(this)">Show Solution</button>
+      <div class="sol-box"><strong>Answer: A.</strong> The 10A jack bypasses high internal resistance straight through a low-resistance shunt.</div>
+    </div>
+
+    <div class="quiz-card" data-answer="d">
+      <div class="quiz-q">4. An in-circuit resistor expected to be 47 k&Omega; reads 22 k&Omega;, and a diode across a transformer secondary reads 0.01V both ways. What is the first logical troubleshooting step?</div>
+      <div class="options">
+        <label><input type="radio" name="q4" value="a"> Discard both parts immediately</label>
+        <label><input type="radio" name="q4" value="b"> Power on the board and re-test in &Omega; mode</label>
+        <label><input type="radio" name="q4" value="c"> Switch to &times;10k while holding probe tips</label>
+        <label><input type="radio" name="q4" value="d"> Desolder at least one leg of each component to isolate them from parallel circuit/winding paths</label>
+      </div>
+      <button class="sol-btn" onclick="toggleSol(this)">Show Solution</button>
+      <div class="sol-box"><strong>Answer: D.</strong> Parallel components and low-impedance transformer windings bypass the part under test.</div>
+    </div>
+
+    <div class="quiz-card" data-answer="b">
+      <div class="quiz-q">5. On R &times; 10k, a reverse-biased silicon diode causes the needle to deflect slightly off &infin;. Why does this happen?</div>
+      <div class="options">
+        <label><input type="radio" name="q5" value="a"> The depletion region vanished completely</label>
+        <label><input type="radio" name="q5" value="b"> The depletion region actually widened; the tiny current is normal reverse leakage from thermally generated minority carriers</label>
+        <label><input type="radio" name="q5" value="c"> The silicon turned into copper</label>
+        <label><input type="radio" name="q5" value="d"> Reverse-biased diodes always act as dead shorts</label>
+      </div>
+      <button class="sol-btn" onclick="toggleSol(this)">Show Solution</button>
+      <div class="sol-box"><strong>Answer: B.</strong> Reverse bias pulls majority carriers away (widening the barrier), while heat shakes free a few minority carriers.</div>
+    </div>
+
+    <div class="quiz-card" data-answer="c">
+      <div class="quiz-q">6. What is the value of a 4-band resistor colored Green, Black, Yellow, Gold?</div>
+      <div class="options">
+        <label><input type="radio" name="q6" value="a"> 50 k&Omega; &plusmn;5%</label>
+        <label><input type="radio" name="q6" value="b"> 5.0 M&Omega; &plusmn;5%</label>
+        <label><input type="radio" name="q6" value="c"> 500 k&Omega; &plusmn;5%</label>
+        <label><input type="radio" name="q6" value="d"> 540 &Omega; &plusmn;10%</label>
+      </div>
+      <button class="sol-btn" onclick="toggleSol(this)">Show Solution</button>
+      <div class="sol-box"><strong>Answer: C.</strong> Green (5), Black (0), Yellow (10⁴ = 4 zeros) &rarr; 500,000 &Omega; = 500 k&Omega;; Gold = &plusmn;5%.</div>
+    </div>
+
+    <div class="quiz-card" data-answer="a">
+      <div class="quiz-q">7. Using the EIA-96 table, decode the SMD resistor marked "47C" (47 maps to base 301).</div>
+      <div class="options">
+        <label><input type="radio" name="q7" value="a"> 30.1 k&Omega;</label>
+        <label><input type="radio" name="q7" value="b"> 3.01 k&Omega;</label>
+        <label><input type="radio" name="q7" value="c"> 301 k&Omega;</label>
+        <label><input type="radio" name="q7" value="d"> 4.7 k&Omega;</label>
+      </div>
+      <button class="sol-btn" onclick="toggleSol(this)">Show Solution</button>
+      <div class="sol-box"><strong>Answer: A (30.1 k&Omega;).</strong> Base <code>47</code> = 301; Multiplier <code>C</code> = &times;100 &rArr; 30,100 &Omega; = 30.1 k&Omega;.</div>
+    </div>
+
+    <div class="quiz-card" data-answer="d">
+      <div class="quiz-q">8. Decode the 4-digit SMD resistor "2210" and the R-marked resistor "R47".</div>
+      <div class="options">
+        <label><input type="radio" name="q8" value="a"> 2,210 &Omega; and 4.7 &Omega;</label>
+        <label><input type="radio" name="q8" value="b"> 221 k&Omega; and 47 &Omega;</label>
+        <label><input type="radio" name="q8" value="c"> 22.1 &Omega; and 0.47 &Omega;</label>
+        <label><input type="radio" name="q8" value="d"> 221 &Omega; and 0.47 &Omega;</label>
+      </div>
+      <button class="sol-btn" onclick="toggleSol(this)">Show Solution</button>
+      <div class="sol-box"><strong>Answer: D.</strong> <code>2210</code> = 221 &times; 10⁰ = 221 &Omega;; <code>R47</code> = 0.47 &Omega;.</div>
+    </div>
+
+    <div class="quiz-card" data-answer="b">
+      <div class="quiz-q">9. What is the capacitance of an MLCC ceramic capacitor marked "474", and what does the polarity stripe mark on a Tantalum vs. an Aluminum Electrolytic SMD capacitor?</div>
+      <div class="options">
+        <label><input type="radio" name="q9" value="a"> 474 pF; Tantalum stripe = (&minus;), Aluminum stripe = (+)</label>
+        <label><input type="radio" name="q9" value="b"> 0.47 &mu;F (470 nF); Tantalum stripe = (+), Aluminum stripe = (&minus;)</label>
+        <label><input type="radio" name="q9" value="c"> 4.7 &mu;F; both stripes mark (+)</label>
+        <label><input type="radio" name="q9" value="d"> 47 nF; both stripes mark (&minus;)</label>
+      </div>
+      <button class="sol-btn" onclick="toggleSol(this)">Show Solution</button>
+      <div class="sol-box"><strong>Answer: B.</strong> 47 &times; 10⁴ pF = 470,000 pF = 470 nF = 0.47 &mu;F. Tantalum stripe = Positive (+); Aluminum V-chip stripe = Negative (&minus;).</div>
+    </div>
+
+    <div class="quiz-card" data-answer="c">
+      <div class="quiz-q">10. Decode the SMD Aluminum Electrolytic V-Chip capacitor marked "AP 100 VZA".</div>
+      <div class="options">
+        <label><input type="radio" name="q10" value="a"> 10 pF, 25V</label>
+        <label><input type="radio" name="q10" value="b"> 10 &mu;F, 50V</label>
+        <label><input type="radio" name="q10" value="c"> 100 &mu;F, 35V</label>
+        <label><input type="radio" name="q10" value="d"> 100 nF, 16V</label>
+      </div>
+      <button class="sol-btn" onclick="toggleSol(this)">Show Solution</button>
+      <div class="sol-box"><strong>Answer: C (100 &mu;F, 35V).</strong> V-chips read directly in &mu;F (100 = 100 &mu;F), and voltage code <code>V</code> = 35V.</div>
+    </div>
+
+    <div class="quiz-card" data-answer="a">
+      <div class="quiz-q">11. In the Audio Signal Chain, which stage boosts weak mV signals up to standard 1–2V line level, houses EQ/tone controls, and requires ultra-clean circuitry so noise isn't multiplied later?</div>
+      <div class="options">
+        <label><input type="radio" name="q11" value="a"> Preamplifier (Pre-Amp)</label>
+        <label><input type="radio" name="q11" value="b"> Power Amplifier</label>
+        <label><input type="radio" name="q11" value="c"> Passive Crossover</label>
+        <label><input type="radio" name="q11" value="d"> Speaker Transducer</label>
+      </div>
+      <button class="sol-btn" onclick="toggleSol(this)">Show Solution</button>
+      <div class="sol-box"><strong>Answer: A (Preamplifier).</strong> Pre-amp handles voltage boost to 1–2V line level and EQ; Power Amp supplies heavy current/watts later.</div>
+    </div>
+
+    <div class="quiz-card" data-answer="b">
+      <div class="quiz-q">12. Human speech (250 Hz – 2 kHz) sounds muffled in a 3-way speaker. Which driver should you check, and what component stops low bass from bleeding into the tweeter?</div>
+      <div class="options">
+        <label><input type="radio" name="q12" value="a"> Subwoofer; dust cover</label>
+        <label><input type="radio" name="q12" value="b"> Mid-range driver; high-pass filter in the crossover network</label>
+        <label><input type="radio" name="q12" value="c"> Ribbon tweeter; spider suspension</label>
+        <label><input type="radio" name="q12" value="d"> Voice coil; permanent magnet</label>
+      </div>
+      <button class="sol-btn" onclick="toggleSol(this)">Show Solution</button>
+      <div class="sol-box"><strong>Answer: B.</strong> Mid-range drivers cover 250 Hz – 2 kHz (human speech), and a high-pass crossover filter blocks lows from the tweeter.</div>
+    </div>
+
+    <div class="quiz-card" data-answer="c">
+      <div class="quiz-q">13. Which speaker architecture uses a flat flexible diaphragm with printed serpentine wire traces between permanent magnet arrays for deeper bass than pure ESLs?</div>
+      <div class="options">
+        <label><input type="radio" name="q13" value="a"> Dynamic moving-coil speaker</label>
+        <label><input type="radio" name="q13" value="b"> Electrostatic speaker (ESL)</label>
+        <label><input type="radio" name="q13" value="c"> Planar Magnetic speaker</label>
+        <label><input type="radio" name="q13" value="d"> Ribbon tweeter</label>
+      </div>
+      <button class="sol-btn" onclick="toggleSol(this)">Show Solution</button>
+      <div class="sol-box"><strong>Answer: C (Planar Magnetic).</strong> Serpentine wire on a flat diaphragm between magnet arrays is the signature of planar magnetics.</div>
+    </div>
+
+    <div class="quiz-card" data-answer="d">
+      <div class="quiz-q">14. Why does operating a speaker in free-air (without an enclosure barrier) destroy low-frequency bass, and how does a Bass Reflex enclosure boost bass?</div>
+      <div class="options">
+        <label><input type="radio" name="q14" value="a"> Thermal runaway; uses DC bias stators</label>
+        <label><input type="radio" name="q14" value="b"> High-frequency clipping; uses trapped air spring</label>
+        <label><input type="radio" name="q14" value="c"> Impedance mismatch; seals rear waves airtight</label>
+        <label><input type="radio" name="q14" value="d"> Acoustic phase cancellation (rear wave cancels front wave); Bass Reflex uses a tuned port (Helmholtz resonance)</label>
+      </div>
+      <button class="sol-btn" onclick="toggleSol(this)">Show Solution</button>
+      <div class="sol-box"><strong>Answer: D.</strong> Without a barrier, inverted rear waves cancel front waves (phase cancellation); Bass Reflex uses a tuned port via Helmholtz resonance.</div>
+    </div>
+
+    <div class="quiz-card" data-answer="a">
+      <div class="quiz-q">15. When building your Power Supply Project at home, why must you discharge capacitors, use a desk fan near a window, and never work on a bed or carpet?</div>
+      <div class="options">
+        <label><input type="radio" name="q15" value="a"> Prevents electrical shock/meter destruction, clears toxic soldering/etching fumes, and prevents fire hazards</label>
+        <label><input type="radio" name="q15" value="b"> Increases capacitance of MLCCs</label>
+        <label><input type="radio" name="q15" value="c"> Helps ferric chloride evaporate faster onto fabric</label>
+        <label><input type="radio" name="q15" value="d"> Keeps the transformer loose for cooling</label>
+      </div>
+      <button class="sol-btn" onclick="toggleSol(this)">Show Solution</button>
+      <div class="sol-box"><strong>Answer: A.</strong> Follows all critical workshop safety rules from your Power Supply Workshop Guidelines &amp; Capacitor Diagnostics slides.</div>
+    </div>
+  </div>
+
+</main>
+
+<script>
+  var eia96Base = {
+    '01':100,'02':102,'03':105,'04':107,'05':110,'06':113,'07':115,'08':118,
+    '09':121,'10':124,'11':127,'12':130,'13':133,'14':137,'15':140,'16':143,
+    '17':147,'18':150,'19':154,'20':158,'21':162,'22':165,'23':169,'24':174,
+    '25':178,'26':182,'27':187,'28':191,'29':196,'30':200,'31':205,'32':210,
+    '33':215,'34':221,'35':226,'36':232,'37':237,'38':243,'39':249,'40':255,
+    '41':261,'42':267,'43':274,'44':280,'45':287,'46':294,'47':301,'48':309,
+    '49':316,'50':324,'51':332,'52':340,'53':348,'54':357,'55':365,'56':374,
+    '57':383,'58':392,'59':402,'60':412,'61':422,'62':432,'63':442,'64':453,
+    '65':464,'66':475,'67':487,'68':499,'69':511,'70':523,'71':536,'72':549,
+    '73':562,'74':576,'75':590,'76':604,'77':619,'78':634,'79':649,'80':665,
+    '81':681,'82':698,'83':715,'84':732,'85':750,'86':768,'87':787,'88':806,
+    '89':825,'90':845,'91':866,'92':887,'93':909,'94':931,'95':953,'96':976
+  };
+  var eia96Mult = {
+    'Z':0.001,'Y':0.01,'R':0.01,'X':0.1,'S':0.1,'A':1,
+    'B':10,'H':10,'C':100,'D':1000,'E':10000,'F':100000
+  };
+
+  function formatOhms(val) {
+    if (val >= 1000000) return (Math.round((val / 1000000) * 10000) / 10000) + ' M\u03A9 (' + val.toLocaleString() + ' \u03A9)';
+    if (val >= 1000) return (Math.round((val / 1000) * 10000) / 10000) + ' k\u03A9 (' + val.toLocaleString() + ' \u03A9)';
+    return (Math.round(val * 10000) / 10000) + ' \u03A9';
+  }
+
+  function decodeSMD() {
+    var raw = document.getElementById('smd-in').value.trim().toUpperCase();
+    var out = document.getElementById('smd-out');
+    if (!raw) { out.textContent = 'Enter a code like 47C, 473, 2210, or 4R7.'; return; }
+
+    if (/^\d{2}[A-Z]$/.test(raw)) {
+      var code = raw.slice(0, 2);
+      var letter = raw.slice(2);
+      if (eia96Base[code] && eia96Mult[letter] !== undefined) {
+        var val = eia96Base[code] * eia96Mult[letter];
+        out.textContent = 'EIA-96: Base(' + code + ') = ' + eia96Base[code] + ' \u00D7 ' + eia96Mult[letter] + ' = ' + formatOhms(val);
+        return;
+      }
+    }
+    if (/^[0-9]*R[0-9]*$/.test(raw) && raw !== 'R') {
+      var numStr = raw.replace('R', '.');
+      var rVal = parseFloat(numStr);
+      out.textContent = 'R-Code Decimal: ' + raw + ' = ' + formatOhms(rVal);
+      return;
+    }
+    if (/^\d{3}$/.test(raw)) {
+      var d3 = parseInt(raw.slice(0, 2), 10) * Math.pow(10, parseInt(raw.slice(2), 10));
+      out.textContent = '3-Digit SMD: ' + raw.slice(0, 2) + ' \u00D7 10^' + raw.slice(2) + ' = ' + formatOhms(d3);
+      return;
+    }
+    if (/^\d{4}$/.test(raw)) {
+      var d4 = parseInt(raw.slice(0, 3), 10) * Math.pow(10, parseInt(raw.slice(3), 10));
+      out.textContent = '4-Digit SMD: ' + raw.slice(0, 3) + ' \u00D7 10^' + raw.slice(3) + ' = ' + formatOhms(d4);
+      return;
+    }
+    out.textContent = 'Invalid or unsupported code format. Try 01A, 47C, 473, 2210, 4R7, or R47.';
+  }
+
+  function toggleSol(btn) {
+    var box = btn.nextElementSibling;
+    var isOpen = box.classList.toggle('open');
+    btn.textContent = isOpen ? 'Hide Solution' : 'Show Solution';
+  }
+
+  var allShown = false;
+  function toggleAllSolutions() {
+    allShown = !allShown;
+    document.querySelectorAll('.quiz-card').forEach(function(card) {
+      var box = card.querySelector('.sol-box');
+      var btn = card.querySelector('.sol-btn');
+      if (allShown) {
+        box.classList.add('open');
+        btn.textContent = 'Hide Solution';
+      } else {
+        box.classList.remove('open');
+        btn.textContent = 'Show Solution';
+      }
+    });
+  }
+
+  function gradeQuiz() {
+    var cards = document.querySelectorAll('.quiz-card');
+    var score = 0;
+    cards.forEach(function(card) {
+      var correct = card.dataset.answer;
+      var chosen = card.querySelector('input[type="radio"]:checked');
+      card.style.borderColor = '#cbd5e1';
+      card.style.background = '#ffffff';
+      if (chosen) {
+        if (chosen.value === correct) {
+          score++;
+          card.style.borderColor = '#16a34a';
+          card.style.background = '#f0fdf4';
+        } else {
+          card.style.borderColor = '#dc2626';
+          card.style.background = '#fef2f2';
+          card.querySelector('.sol-box').classList.add('open');
+          card.querySelector('.sol-btn').textContent = 'Hide Solution';
+        }
+      } else {
+        card.style.borderColor = '#d97706';
+      }
+    });
+    var pill = document.getElementById('score-display');
+    var pct = Math.round((score / cards.length) * 100);
+    pill.textContent = 'Score: ' + score + ' / ' + cards.length + ' (' + pct + '%)';
+    pill.style.background = score >= 12 ? '#dcfce7' : (score >= 8 ? '#fef9c3' : '#fee2e2');
+  }
+</script>
+
+<script>
+(function () {
+  var field = document.getElementById('review-search');
+  var clear = document.getElementById('clear-search');
+  var status = document.getElementById('search-status');
+  var targets = Array.from(document.querySelectorAll('.module, .chapter, .quiz-card'));
+  var progress = document.querySelector('.reading-progress span');
+  var track = document.querySelector('.reading-progress');
+  function applySearch() {
+    var query = field.value.trim().toLocaleLowerCase();
+    var shown = 0;
+    targets.forEach(function (item) {
+      var match = !query || item.textContent.toLocaleLowerCase().includes(query);
+      item.hidden = !match;
+      if (match) shown++;
+    });
+    clear.disabled = !field.value;
+    status.textContent = query ? (shown ? shown + ' matching section' + (shown === 1 ? '' : 's') : 'No matching topics — try another search.') : 'All topics visible';
+  }
+  field.addEventListener('input', applySearch);
+  clear.addEventListener('click', function () { field.value = ''; applySearch(); field.focus(); });
+  field.addEventListener('keydown', function (event) { if (event.key === 'Escape' && field.value) { field.value = ''; applySearch(); } });
+  function updateProgress() {
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    var value = max > 0 ? Math.min(100, Math.max(0, window.scrollY / max * 100)) : 0;
+    progress.style.width = value + '%';
+    track.setAttribute('aria-valuenow', String(Math.round(value)));
+  }
+  window.addEventListener('scroll', updateProgress, { passive: true });
+  window.addEventListener('resize', updateProgress);
+  updateProgress();
+})();
+</script>
+</body>
+</html>
