@@ -8,6 +8,35 @@
   <title>Reviewer Hub | Grade 9 Study Guides</title>
   <style>
 :root{color-scheme:light;--ink:#172033;--muted:#788399;--line:#e7ebf2;--surface:#fff;--canvas:#f5f7fb;--shadow:0 18px 48px rgba(20,31,55,.10)}*{box-sizing:border-box}body{margin:0;background:var(--canvas);color:var(--ink);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button,input{font:inherit}.hero{position:relative;isolation:isolate;overflow:hidden;padding:clamp(3.4rem,8vw,6.5rem) 1.25rem 3.4rem;color:white;background:radial-gradient(ellipse at 10% 0%,rgba(105,92,232,.55),transparent 43%),linear-gradient(135deg,#121a30,#222d49 68%,#344069)}.hero:after{content:"";position:absolute;z-index:-1;width:430px;height:430px;border:1px solid #ffffff17;border-radius:50%;right:-130px;top:-245px;box-shadow:0 0 0 42px #ffffff08,0 0 0 88px #ffffff06}.hero-inner,.content{width:min(1120px,calc(100% - 2.5rem));margin:auto}.brand{display:flex;align-items:center;gap:.65rem;color:#dce3f2;font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}.brand-mark{display:grid;place-items:center;width:32px;height:32px;border:1px solid #ffffff38;border-radius:10px;background:#ffffff13;color:white}.hero h1{max-width:770px;margin:1.3rem 0 .8rem;font-size:clamp(2.5rem,6vw,5rem);line-height:.98;letter-spacing:-.055em}.hero p{max-width:630px;margin:0;color:#d4dced;font-size:1.06rem}.hero-stat{display:flex;align-items:center;gap:.6rem;margin-top:1.5rem;color:#f5f6fa;font-size:.87rem;font-weight:650}.stat-dot{width:8px;height:8px;border-radius:50%;background:#9ce3c9;box-shadow:0 0 0 5px #9ce3c926}.content{padding:2.7rem 0 4rem}.section-head{display:flex;align-items:end;justify-content:space-between;gap:1rem;margin-bottom:1.15rem}.section-head h2{margin:0;font-size:1.35rem;letter-spacing:-.025em}.section-head p{margin:0;color:var(--muted);font-size:.88rem}.search{position:relative;display:block;margin:0 0 1.35rem}.search input{width:100%;padding:.95rem 1rem .95rem 3rem;border:1px solid var(--line);border-radius:14px;background:white;box-shadow:0 6px 22px #1c2d4b08;outline:none}.search input:focus{border-color:#a9a2f6;box-shadow:0 0 0 4px #665ce81a}.search-icon{position:absolute;left:1rem;top:50%;transform:translateY(-50%);color:#8a93a6;font-size:1.25rem;pointer-events:none}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.card{--subject:#6257e8;--wash:#efedff;display:flex;flex-direction:column;min-height:245px;padding:1.25rem 1.35rem;border:1px solid var(--line);border-radius:18px;background:var(--surface);box-shadow:0 9px 28px #18264108;transition:transform .2s,box-shadow .2s,border-color .2s}.card:hover,.card:focus-visible{transform:translateY(-3px);border-color:color-mix(in srgb,var(--subject) 36%,white);box-shadow:var(--shadow);outline:none}.card-top{display:flex;align-items:center;justify-content:space-between;gap:.6rem}.subject-mark{display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:var(--wash);color:var(--subject);font-size:.84rem;font-weight:850;letter-spacing:-.04em}.label{color:var(--subject);font-size:.7rem;font-weight:850;letter-spacing:.13em;text-transform:uppercase}.arrow{display:grid;place-items:center;width:34px;height:34px;border:1px solid var(--line);border-radius:50%;color:#707c91;transition:transform .2s,color .2s}.card:hover .arrow{transform:translate(2px,-2px);color:var(--subject)}.card h3{margin:1.1rem 0 .38rem;font-size:1.26rem;letter-spacing:-.025em}.card p{max-width:460px;margin:0;color:#69758a;font-size:.91rem}.topics{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:1rem}.topic{padding:.27rem .55rem;border:1px solid var(--line);border-radius:999px;color:#5f6c81;background:#fafbfe;font-size:.72rem;font-weight:650}.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;padding-top:1rem;color:#7a879a;font-size:.76rem}.tag{color:var(--subject);font-weight:750}.empty{display:none;margin:1.2rem 0;padding:1.4rem;text-align:center;border:1px dashed #d9deea;border-radius:14px;color:var(--muted)}.deploy-note{display:flex;align-items:flex-start;gap:.8rem;margin-top:2rem;padding:1rem 1.1rem;border:1px solid var(--line);border-radius:14px;background:#ffffff9c;color:#667289;font-size:.84rem}.deploy-note strong{color:var(--ink)}footer{border-top:1px solid var(--line);padding:1.25rem;color:#8a94a7;text-align:center;font-size:.78rem}@media(max-width:700px){.cards{grid-template-columns:1fr}.card{min-height:220px}.section-head{align-items:flex-start;flex-direction:column}.hero p{font-size:1rem}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+/* ---- Formula cheat sheet ---- */
+.fsheet{margin-top:2.9rem;padding-top:2.4rem;border-top:1px solid var(--line)}
+.fsheet .section-head{margin-bottom:.2rem}
+.tabs{display:inline-flex;gap:.25rem;padding:.25rem;border:1px solid var(--line);border-radius:12px;background:#fff;box-shadow:0 4px 14px #1c2d4b08}
+.tab{border:0;border-radius:9px;padding:.5rem .95rem;background:transparent;color:#69758a;font-size:.84rem;font-weight:750;white-space:nowrap;cursor:pointer;transition:background .18s,color .18s}
+.tab:hover{color:var(--ink)}
+.tab[aria-selected="true"]{background:var(--ink);color:#fff}
+.tab:focus-visible{outline:2px solid #6257e8;outline-offset:2px}
+.fpanel{display:grid;grid-template-columns:1fr;gap:.85rem;margin-top:1.2rem;align-items:start}
+.fpanel[hidden]{display:none}
+.fcard{--subject:#6257e8;--wash:#efedff;padding:1.05rem 1.15rem;border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:0 6px 20px #18264108}
+#panel-trig .fcard{--subject:#6551ce;--wash:#f0edff}
+.fcard-head{display:flex;align-items:flex-start;gap:.6rem}
+.fnum{display:grid;place-items:center;flex:none;width:26px;height:26px;border-radius:8px;background:var(--wash);color:var(--subject);font-size:.72rem;font-weight:850}
+.fcard h3{margin:.15rem 0 0;font-size:.95rem;line-height:1.35;letter-spacing:-.015em}
+.flist{margin:.75rem 0 0}
+.frow{display:grid;grid-template-columns:205px minmax(0,1fr);gap:.15rem 1rem;align-items:baseline;padding:.48rem 0}
+.frow+.frow{border-top:1px solid #eff2f7}
+.fname{color:var(--muted);font-size:.68rem;font-weight:800;letter-spacing:.075em;text-transform:uppercase}
+.fx{font-family:"Cambria Math","STIX Two Math",Georgia,serif;font-size:.95rem;line-height:1.65;color:#1b2437}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .15em;font-size:.9em;line-height:1.12}
+.frac .num{border-bottom:1.5px solid currentColor;padding:0 .25em 1px}
+.frac .den{padding:1px .25em 0}
+.sqrt{display:inline-block;border-top:1.5px solid currentColor;padding:0 2px;margin-left:1px}
+.fmore{display:inline-block;margin-top:.55rem;color:var(--subject);font-size:.76rem;font-weight:750}
+.fmore:hover{text-decoration:underline}
+.fnote{margin:1.2rem 0 0;color:var(--muted);font-size:.8rem}
+@media(max-width:700px){.tabs{width:100%}.tab{flex:1}.frow{grid-template-columns:1fr;gap:.1rem}}
 </style>
 </head>
 <body>
@@ -47,6 +76,269 @@
       <div class="card-foot"><span>12-question quiz</span><span class="tag">Open reviewer →</span></div>
     </a></div>
     <div class="empty" id="empty-state">No reviewer matches that search. Try a different subject or topic.</div>
+    <section class="fsheet" id="formulas">
+      <div class="section-head">
+        <div><h2>Formula cheat sheet</h2><p>The formulas that carry each lesson — Math first, then Trigonometry.</p></div>
+        <div class="tabs" role="tablist" aria-label="Formula sheet subject">
+          <button class="tab" id="tab-math" type="button" role="tab" aria-selected="true" aria-controls="panel-math">Mathematics · 14</button>
+          <button class="tab" id="tab-trig" type="button" role="tab" aria-selected="false" aria-controls="panel-trig" tabindex="-1">Trigonometry · 8</button>
+        </div>
+      </div>
+
+      <div class="fpanel" id="panel-math" role="tabpanel" aria-labelledby="tab-math">
+        <article class="fcard">
+          <div class="fcard-head"><span class="fnum">1</span><h3>Trapezoids, Kites &amp; Reasoning</h3></div>
+          <div class="flist">
+            <div class="frow"><span class="fname">Trapezoid median</span><span class="fx">m = <span class="frac"><span class="num">b<sub>1</sub> + b<sub>2</sub></span><span class="den">2</span></span></span></div>
+            <div class="frow"><span class="fname">Trapezoid area</span><span class="fx">A = <span class="frac"><span class="num">b<sub>1</sub> + b<sub>2</sub></span><span class="den">2</span></span> &middot; h = mh</span></div>
+            <div class="frow"><span class="fname">Kite area</span><span class="fx">A = <span class="frac"><span class="num">1</span><span class="den">2</span></span> d<sub>1</sub>d<sub>2</sub></span></div>
+            <div class="frow"><span class="fname">Isosceles trapezoid</span><span class="fx">AC = BD; base &ang;s &cong;; legs &cong;</span></div>
+          </div>
+          <a class="fmore" href="math-reviewer.html#t2-m1">Open lesson →</a>
+        </article>
+
+        <article class="fcard">
+          <div class="fcard-head"><span class="fnum">2</span><h3>Postulates &amp; Triangle Congruence</h3></div>
+          <div class="flist">
+            <div class="frow"><span class="fname">Segment / angle addition</span><span class="fx">AB + BC = AC &nbsp;|&nbsp; m&ang;ABD + m&ang;DBC = m&ang;ABC</span></div>
+            <div class="frow"><span class="fname">Angle sum / exterior angle</span><span class="fx">&ang;A + &ang;B + &ang;C = 180&deg; &nbsp;|&nbsp; m&ang;ext = m&ang;A + m&ang;B</span></div>
+            <div class="frow"><span class="fname">Congruence shortcuts</span><span class="fx">SSS &middot; SAS &middot; ASA &middot; AAS &nbsp;(SSA &amp; AAA &ne; valid)</span></div>
+            <div class="frow"><span class="fname">CPCTC</span><span class="fx">&triangle;ABC &cong; &triangle;DEF &rArr; any corresponding part &cong;</span></div>
+          </div>
+          <a class="fmore" href="math-reviewer.html#t2-m2">Open lesson →</a>
+        </article>
+
+        <article class="fcard">
+          <div class="fcard-head"><span class="fnum">3</span><h3>Right-Triangle Congruence &amp; Triangle Theorems</h3></div>
+          <div class="flist">
+            <div class="frow"><span class="fname">Right-triangle shortcuts</span><span class="fx">LL &middot; LA &middot; HL (HyL) &middot; HA (HyA)</span></div>
+            <div class="frow"><span class="fname">Isosceles Triangle Theorem</span><span class="fx">AB &cong; AC &rArr; &ang;B &cong; &ang;C &nbsp;(and converse)</span></div>
+            <div class="frow"><span class="fname">Perpendicular bisector</span><span class="fx">P on bisector of AB &hArr; PA = PB</span></div>
+            <div class="frow"><span class="fname">Midline theorem</span><span class="fx">DE &parallel; BC &nbsp;&amp;&nbsp; DE = <span class="frac"><span class="num">1</span><span class="den">2</span></span>BC</span></div>
+          </div>
+          <a class="fmore" href="math-reviewer.html#t2-m3">Open lesson →</a>
+        </article>
+
+        <article class="fcard">
+          <div class="fcard-head"><span class="fnum">4</span><h3>Constructions &amp; the Four Triangle Centers</h3></div>
+          <div class="flist">
+            <div class="frow"><span class="fname">Circumcenter</span><span class="fx">perpendicular bisectors &rarr; OA = OB = OC</span></div>
+            <div class="frow"><span class="fname">Incenter</span><span class="fx">angle bisectors &rarr; equal distance to all 3 sides</span></div>
+            <div class="frow"><span class="fname">Centroid</span><span class="fx">medians &rarr; vertex-to-centroid = <span class="frac"><span class="num">2</span><span class="den">3</span></span> of median</span></div>
+            <div class="frow"><span class="fname">Construction radius</span><span class="fx">perp. bisector of AB: r &gt; <span class="frac"><span class="num">1</span><span class="den">2</span></span>AB</span></div>
+          </div>
+          <a class="fmore" href="math-reviewer.html#t2-m4">Open lesson →</a>
+        </article>
+
+        <article class="fcard">
+          <div class="fcard-head"><span class="fnum">5</span><h3>Quadratic Functions &amp; Parabolas</h3></div>
+          <div class="flist">
+            <div class="frow"><span class="fname">Vertex form</span><span class="fx">y = a(x &minus; h)<sup>2</sup> + k &rArr; vertex (h, k)</span></div>
+            <div class="frow"><span class="fname">Vertex from standard form</span><span class="fx">h = &minus;<span class="frac"><span class="num">b</span><span class="den">2a</span></span>, &nbsp;k = f(h)</span></div>
+            <div class="frow"><span class="fname">Axis of symmetry</span><span class="fx">x = h &nbsp;(= &minus;b/2a)</span></div>
+            <div class="frow"><span class="fname">Range / openings</span><span class="fx">a &gt; 0: [k, &infin;) opens up &nbsp;|&nbsp; a &lt; 0: (&minus;&infin;, k] opens down</span></div>
+            <div class="frow"><span class="fname">Width</span><span class="fx">|a| &gt; 1 narrower &nbsp;|&nbsp; 0 &lt; |a| &lt; 1 wider</span></div>
+          </div>
+          <a class="fmore" href="math-reviewer.html#t2-m5">Open lesson →</a>
+        </article>
+
+        <article class="fcard">
+          <div class="fcard-head"><span class="fnum">6</span><h3>Zeros &amp; Solving Quadratic Equations</h3></div>
+          <div class="flist">
+            <div class="frow"><span class="fname">Quadratic formula</span><span class="fx">x = <span class="frac"><span class="num">&minus;b &plusmn; &radic;<span class="sqrt">b<sup>2</sup> &minus; 4ac</span></span><span class="den">2a</span></span></span></div>
+            <div class="frow"><span class="fname">Discriminant</span><span class="fx">b<sup>2</sup> &minus; 4ac &gt; 0: two &nbsp;|&nbsp; = 0: one &nbsp;|&nbsp; &lt; 0: none real</span></div>
+            <div class="frow"><span class="fname">Zero-product property</span><span class="fx">AB = 0 &rArr; A = 0 or B = 0</span></div>
+            <div class="frow"><span class="fname">Factored form</span><span class="fx">f(x) = a(x &minus; r<sub>1</sub>)(x &minus; r<sub>2</sub>) &rArr; zeros r<sub>1</sub>, r<sub>2</sub></span></div>
+            <div class="frow"><span class="fname">Max / min</span><span class="fx">at x = &minus;b/2a; value = f(&minus;b/2a)</span></div>
+          </div>
+          <a class="fmore" href="math-reviewer.html#t2-m6">Open lesson →</a>
+        </article>
+
+        <article class="fcard">
+          <div class="fcard-head"><span class="fnum">7</span><h3>Similarity &amp; Geometric Mean</h3></div>
+          <div class="flist">
+            <div class="frow"><span class="fname">Scale factor k = a/b</span><span class="fx">perimeter ratio = <span class="frac"><span class="num">a</span><span class="den">b</span></span> &nbsp;|&nbsp; area ratio = <span class="frac"><span class="num">a<sup>2</sup></span><span class="den">b<sup>2</sup></span></span></span></div>
+            <div class="frow"><span class="fname">Similarity tests</span><span class="fx">AA &middot; SAS~ &middot; SSS~</span></div>
+            <div class="frow"><span class="fname">Geometric mean rules</span><span class="fx">h<sup>2</sup> = pq &nbsp;|&nbsp; a<sup>2</sup> = pc &nbsp;|&nbsp; b<sup>2</sup> = qc</span></div>
+            <div class="frow"><span class="fname">Thales / BPT</span><span class="fx">DE &parallel; BC &rArr; <span class="frac"><span class="num">AD</span><span class="den">DB</span></span> = <span class="frac"><span class="num">AE</span><span class="den">EC</span></span></span></div>
+          </div>
+          <a class="fmore" href="math-reviewer.html#t3-m1">Open lesson →</a>
+        </article>
+
+        <article class="fcard">
+          <div class="fcard-head"><span class="fnum">8</span><h3>Special Right Triangles</h3></div>
+          <div class="flist">
+            <div class="frow"><span class="fname">45&deg;-45&deg;-90&deg;</span><span class="fx">legs s, s &nbsp;|&nbsp; hypotenuse = s&radic;2 &nbsp;(1 : 1 : &radic;2)</span></div>
+            <div class="frow"><span class="fname">30&deg;-60&deg;-90&deg;</span><span class="fx">short s, long s&radic;3, hyp 2s &nbsp;(1 : &radic;3 : 2)</span></div>
+            <div class="frow"><span class="fname">Square diagonal</span><span class="fx">d = s&radic;2 &rArr; s = d/&radic;2</span></div>
+          </div>
+          <a class="fmore" href="math-reviewer.html#t3-m2">Open lesson →</a>
+        </article>
+
+        <article class="fcard">
+          <div class="fcard-head"><span class="fnum">9</span><h3>Direct &amp; Inverse Variation</h3></div>
+          <div class="flist">
+            <div class="frow"><span class="fname">Direct</span><span class="fx">y = kx &nbsp;(k = y/x constant, line through origin)</span></div>
+            <div class="frow"><span class="fname">Inverse</span><span class="fx">y = <span class="frac"><span class="num">k</span><span class="den">x</span></span> &nbsp;(xy = k constant, hyperbola)</span></div>
+            <div class="frow"><span class="fname">Solving for a new pair</span><span class="fx">find k first, then substitute</span></div>
+          </div>
+          <a class="fmore" href="math-reviewer.html#t3-m3">Open lesson →</a>
+        </article>
+
+        <article class="fcard">
+          <div class="fcard-head"><span class="fnum">10</span><h3>Triangle Theorems &amp; Inequalities</h3></div>
+          <div class="flist">
+            <div class="frow"><span class="fname">Triangle inequality</span><span class="fx">|a &minus; b| &lt; c &lt; a + b</span></div>
+            <div class="frow"><span class="fname">Side–angle ordering</span><span class="fx">longest side &harr; largest angle</span></div>
+            <div class="frow"><span class="fname">Hinge theorem</span><span class="fx">equal sides, larger included angle &rArr; longer third side</span></div>
+            <div class="frow"><span class="fname">Equilateral triangle</span><span class="fx">h = <span class="frac"><span class="num">s&radic;3</span><span class="den">2</span></span> &nbsp;|&nbsp; A = <span class="frac"><span class="num">s<sup>2</sup>&radic;3</span><span class="den">4</span></span></span></div>
+          </div>
+          <a class="fmore" href="math-reviewer.html#t3-m4">Open lesson →</a>
+        </article>
+
+        <article class="fcard">
+          <div class="fcard-head"><span class="fnum">11</span><h3>Right Triangle Trigonometry</h3></div>
+          <div class="flist">
+            <div class="frow"><span class="fname">SOH–CAH–TOA</span><span class="fx">sin &theta; = <span class="frac"><span class="num">opp</span><span class="den">hyp</span></span>, cos &theta; = <span class="frac"><span class="num">adj</span><span class="den">hyp</span></span>, tan &theta; = <span class="frac"><span class="num">opp</span><span class="den">adj</span></span></span></div>
+            <div class="frow"><span class="fname">Special values</span><span class="fx">sin: &frac12;, &radic;2/2, &radic;3/2 &nbsp;|&nbsp; cos: &radic;3/2, &radic;2/2, &frac12; &nbsp;|&nbsp; tan 60&deg; = &radic;3</span></div>
+            <div class="frow"><span class="fname">Finding an angle</span><span class="fx">&theta; = sin<sup>&minus;1</sup>(opp/hyp), etc. (calculator in DEG)</span></div>
+            <div class="frow"><span class="fname">Elevation / depression</span><span class="fx">angle of elevation = angle of depression &nbsp;|&nbsp; tan &theta; = <span class="frac"><span class="num">height</span><span class="den">distance</span></span></span></div>
+          </div>
+          <a class="fmore" href="math-reviewer.html#t3-m5">Open lesson →</a>
+        </article>
+
+        <article class="fcard">
+          <div class="fcard-head"><span class="fnum">12</span><h3>Probability &amp; Misleading Data</h3></div>
+          <div class="flist">
+            <div class="frow"><span class="fname">Simple event &amp; complement</span><span class="fx">P(E) = <span class="frac"><span class="num">n(E)</span><span class="den">n(S)</span></span> &nbsp;|&nbsp; P(E&prime;) = 1 &minus; P(E)</span></div>
+            <div class="frow"><span class="fname">&ldquo;OR&rdquo; (union)</span><span class="fx">P(A &cup; B) = P(A) + P(B) &minus; P(A &cap; B)</span></div>
+            <div class="frow"><span class="fname">&ldquo;AND&rdquo; independent</span><span class="fx">P(A &cap; B) = P(A) &middot; P(B)</span></div>
+            <div class="frow"><span class="fname">&ldquo;AND&rdquo; dependent</span><span class="fx">P(A &cap; B) = P(A) &middot; P(B | A)</span></div>
+          </div>
+          <a class="fmore" href="math-reviewer.html#t3-m6">Open lesson →</a>
+        </article>
+
+        <article class="fcard">
+          <div class="fcard-head"><span class="fnum">13</span><h3>MariSci Trig 9: Six Ratios &amp; ASTC</h3></div>
+          <div class="flist">
+            <div class="frow"><span class="fname">Radius of P(x, y)</span><span class="fx">r = &radic;<span class="sqrt">x<sup>2</sup> + y<sup>2</sup></span> &gt; 0</span></div>
+            <div class="frow"><span class="fname">Six ratios</span><span class="fx">sin = y/r, cos = x/r, tan = y/x &nbsp;|&nbsp; csc = r/y, sec = r/x, cot = x/y</span></div>
+            <div class="frow"><span class="fname">Reference angle</span><span class="fx">QI &theta; &nbsp;|&nbsp; QII 180&deg; &minus; &theta; &nbsp;|&nbsp; QIII &theta; &minus; 180&deg; &nbsp;|&nbsp; QIV 360&deg; &minus; &theta;</span></div>
+            <div class="frow"><span class="fname">ASTC signs</span><span class="fx">QI all + &nbsp;|&nbsp; QII sin, csc + &nbsp;|&nbsp; QIII tan, cot + &nbsp;|&nbsp; QIV cos, sec +</span></div>
+          </div>
+          <a class="fmore" href="math-reviewer.html#ms-trig">Open lesson →</a>
+        </article>
+
+        <article class="fcard">
+          <div class="fcard-head"><span class="fnum">14</span><h3>MariSci SPSTEM: Investigation &amp; Modelling</h3></div>
+          <div class="flist">
+            <div class="frow"><span class="fname">Model families</span><span class="fx">linear y = mx + b &nbsp;|&nbsp; quadratic y = ax<sup>2</sup> + bx + c &nbsp;|&nbsp; y = kx, y = k/x</span></div>
+            <div class="frow"><span class="fname">Investigation cycle</span><span class="fx">observe &rarr; conjecture &rarr; test more cases &rarr; prove</span></div>
+            <div class="frow"><span class="fname">Reporting data</span><span class="fx">start axes at 0 &middot; report rates/percentages &middot; pattern &ne; causation</span></div>
+          </div>
+          <a class="fmore" href="math-reviewer.html#ms-spstem">Open lesson →</a>
+        </article>
+      </div>
+
+      <div class="fpanel" id="panel-trig" role="tabpanel" aria-labelledby="tab-trig" hidden>
+        <article class="fcard">
+          <div class="fcard-head"><span class="fnum">1</span><h3>Trigonometric Functions</h3></div>
+          <div class="flist">
+            <div class="frow"><span class="fname">Radius &amp; definitions</span><span class="fx">r = &radic;<span class="sqrt">x<sup>2</sup> + y<sup>2</sup></span> &nbsp;|&nbsp; sin &theta; = y/r, cos &theta; = x/r, tan &theta; = y/x</span></div>
+            <div class="frow"><span class="fname">Reciprocals</span><span class="fx">csc &theta; = r/y, sec &theta; = r/x, cot &theta; = x/y</span></div>
+            <div class="frow"><span class="fname">Signs by quadrant</span><span class="fx">QI all + &nbsp;|&nbsp; QII sin, csc + &nbsp;|&nbsp; QIII tan, cot + &nbsp;|&nbsp; QIV cos, sec +</span></div>
+            <div class="frow"><span class="fname">Reference angle &theta;&prime;</span><span class="fx">QI &theta; &nbsp;|&nbsp; QII 180&deg; &minus; &theta; &nbsp;|&nbsp; QIII &theta; &minus; 180&deg; &nbsp;|&nbsp; QIV 360&deg; &minus; &theta;</span></div>
+          </div>
+          <a class="fmore" href="trigonometry-reviewer.html#ch1">Open chapter →</a>
+        </article>
+
+        <article class="fcard">
+          <div class="fcard-head"><span class="fnum">2</span><h3>Acute Angles &amp; Right Triangles</h3></div>
+          <div class="flist">
+            <div class="frow"><span class="fname">Cofunctions</span><span class="fx">sin &theta; = cos(90&deg; &minus; &theta;), tan &theta; = cot(90&deg; &minus; &theta;), sec &theta; = csc(90&deg; &minus; &theta;)</span></div>
+            <div class="frow"><span class="fname">Acute angles of a right triangle</span><span class="fx">A + B = 90&deg; &rArr; B = 90&deg; &minus; A</span></div>
+            <div class="frow"><span class="fname">Case 1: side + acute angle</span><span class="fx">a = c sin A, &nbsp;b = c cos A, &nbsp;c = <span class="frac"><span class="num">a</span><span class="den">sin A</span></span></span></div>
+            <div class="frow"><span class="fname">Case 2: two sides</span><span class="fx">c = &radic;<span class="sqrt">a<sup>2</sup> + b<sup>2</sup></span>, &nbsp;A = tan<sup>&minus;1</sup>(a/b), &nbsp;B = 90&deg; &minus; A</span></div>
+          </div>
+          <a class="fmore" href="trigonometry-reviewer.html#ch2">Open chapter →</a>
+        </article>
+
+        <article class="fcard">
+          <div class="fcard-head"><span class="fnum">3</span><h3>Applications of Trigonometry</h3></div>
+          <div class="flist">
+            <div class="frow"><span class="fname">Law of sines</span><span class="fx"><span class="frac"><span class="num">a</span><span class="den">sin A</span></span> = <span class="frac"><span class="num">b</span><span class="den">sin B</span></span> = <span class="frac"><span class="num">c</span><span class="den">sin C</span></span></span></div>
+            <div class="frow"><span class="fname">Law of cosines</span><span class="fx">c<sup>2</sup> = a<sup>2</sup> + b<sup>2</sup> &minus; 2ab cos C &nbsp;|&nbsp; cos C = <span class="frac"><span class="num">a<sup>2</sup> + b<sup>2</sup> &minus; c<sup>2</sup></span><span class="den">2ab</span></span></span></div>
+            <div class="frow"><span class="fname">Area of oblique triangle</span><span class="fx">A = <span class="frac"><span class="num">1</span><span class="den">2</span></span>ab sin C &nbsp;|&nbsp; Heron: &radic;<span class="sqrt">s(s &minus; a)(s &minus; b)(s &minus; c)</span></span></div>
+            <div class="frow"><span class="fname">SSA ambiguous case</span><span class="fx">h = b sin A &rArr; 0 / 1 / 2 triangles</span></div>
+            <div class="frow"><span class="fname">Elevation &amp; depression</span><span class="fx">equal (alternate interior) &nbsp;|&nbsp; tan &theta; = <span class="frac"><span class="num">opposite</span><span class="den">adjacent</span></span></span></div>
+          </div>
+          <a class="fmore" href="trigonometry-reviewer.html#ch3">Open chapter →</a>
+        </article>
+
+        <article class="fcard">
+          <div class="fcard-head"><span class="fnum">4</span><h3>Trigonometric Identities</h3></div>
+          <div class="flist">
+            <div class="frow"><span class="fname">Pythagorean</span><span class="fx">sin<sup>2</sup>&theta; + cos<sup>2</sup>&theta; = 1 &nbsp;|&nbsp; 1 + tan<sup>2</sup>&theta; = sec<sup>2</sup>&theta; &nbsp;|&nbsp; 1 + cot<sup>2</sup>&theta; = csc<sup>2</sup>&theta;</span></div>
+            <div class="frow"><span class="fname">Quotient &amp; reciprocal</span><span class="fx">tan &theta; = <span class="frac"><span class="num">sin &theta;</span><span class="den">cos &theta;</span></span>, &nbsp;cot &theta; = <span class="frac"><span class="num">cos &theta;</span><span class="den">sin &theta;</span></span>, &nbsp;sec &theta; = <span class="frac"><span class="num">1</span><span class="den">cos &theta;</span></span>, &nbsp;csc &theta; = <span class="frac"><span class="num">1</span><span class="den">sin &theta;</span></span></span></div>
+            <div class="frow"><span class="fname">Sum &amp; difference</span><span class="fx">sin(&alpha; &plusmn; &beta;) = sin &alpha; cos &beta; &plusmn; cos &alpha; sin &beta;<br />cos(&alpha; &plusmn; &beta;) = cos &alpha; cos &beta; &#8723; sin &alpha; sin &beta;<br />tan(&alpha; &plusmn; &beta;) = <span class="frac"><span class="num">tan &alpha; &plusmn; tan &beta;</span><span class="den">1 &#8723; tan &alpha; tan &beta;</span></span></span></div>
+            <div class="frow"><span class="fname">Double angle</span><span class="fx">sin 2&theta; = 2 sin &theta; cos &theta; &nbsp;|&nbsp; cos 2&theta; = cos<sup>2</sup>&theta; &minus; sin<sup>2</sup>&theta; = 1 &minus; 2sin<sup>2</sup>&theta;</span></div>
+            <div class="frow"><span class="fname">Half angle</span><span class="fx">sin <span class="frac"><span class="num">&theta;</span><span class="den">2</span></span> = &plusmn;&radic;<span class="sqrt"><span class="frac"><span class="num">1 &minus; cos &theta;</span><span class="den">2</span></span></span> &nbsp;|&nbsp; cos <span class="frac"><span class="num">&theta;</span><span class="den">2</span></span> = &plusmn;&radic;<span class="sqrt"><span class="frac"><span class="num">1 + cos &theta;</span><span class="den">2</span></span></span></span></div>
+          </div>
+          <a class="fmore" href="trigonometry-reviewer.html#ch4">Open chapter →</a>
+        </article>
+
+        <article class="fcard">
+          <div class="fcard-head"><span class="fnum">5</span><h3>Angular Measure</h3></div>
+          <div class="flist">
+            <div class="frow"><span class="fname">Degree &harr; radian</span><span class="fx">180&deg; = &pi; rad &nbsp;|&nbsp; &theta;<sub>rad</sub> = &theta;<sub>deg</sub> &middot; <span class="frac"><span class="num">&pi;</span><span class="den">180&deg;</span></span></span></div>
+            <div class="frow"><span class="fname">Arc length</span><span class="fx">s = r&theta; &nbsp;(&theta; in radians)</span></div>
+            <div class="frow"><span class="fname">Sector area</span><span class="fx">A = <span class="frac"><span class="num">1</span><span class="den">2</span></span>r<sup>2</sup>&theta;</span></div>
+            <div class="frow"><span class="fname">Velocities</span><span class="fx">&omega; = <span class="frac"><span class="num">&theta;</span><span class="den">t</span></span> &nbsp;|&nbsp; v = r&omega; = <span class="frac"><span class="num">s</span><span class="den">t</span></span></span></div>
+            <div class="frow"><span class="fname">Unit circle</span><span class="fx">x<sup>2</sup> + y<sup>2</sup> = 1 &rArr; (cos t, sin t); 1 rev = 2&pi; rad</span></div>
+          </div>
+          <a class="fmore" href="trigonometry-reviewer.html#ch5">Open chapter →</a>
+        </article>
+
+        <article class="fcard">
+          <div class="fcard-head"><span class="fnum">6</span><h3>Graphs of Trig Functions</h3></div>
+          <div class="flist">
+            <div class="frow"><span class="fname">General form</span><span class="fx">y = A sin(B(x &minus; C)) + D</span></div>
+            <div class="frow"><span class="fname">Amplitude &amp; period</span><span class="fx">amplitude = |A| &nbsp;|&nbsp; period = <span class="frac"><span class="num">2&pi;</span><span class="den">|B|</span></span></span></div>
+            <div class="frow"><span class="fname">Phase shift &amp; midline</span><span class="fx">C units (+ right, &minus; left) &nbsp;|&nbsp; midline y = D</span></div>
+            <div class="frow"><span class="fname">tan / cot</span><span class="fx">period = <span class="frac"><span class="num">&pi;</span><span class="den">|B|</span></span> &nbsp;|&nbsp; VAs where cos x = 0 (tan) / sin x = 0 (cot)</span></div>
+            <div class="frow"><span class="fname">sec / csc</span><span class="fx">period 2&pi; &nbsp;|&nbsp; VAs where guide = 0 &nbsp;|&nbsp; range (&minus;&infin;, &minus;1] &cup; [1, &infin;)</span></div>
+          </div>
+          <a class="fmore" href="trigonometry-reviewer.html#ch6">Open chapter →</a>
+        </article>
+
+        <article class="fcard">
+          <div class="fcard-head"><span class="fnum">7</span><h3>Inverse Trig Functions</h3></div>
+          <div class="flist">
+            <div class="frow"><span class="fname">Definition</span><span class="fx">y = sin<sup>&minus;1</sup>x &hArr; sin y = x &nbsp;(not 1/sin x!)</span></div>
+            <div class="frow"><span class="fname">Principal ranges</span><span class="fx">sin<sup>&minus;1</sup>: [&minus;&pi;/2, &pi;/2] &nbsp;|&nbsp; cos<sup>&minus;1</sup>: [0, &pi;] &nbsp;|&nbsp; tan<sup>&minus;1</sup>: (&minus;&pi;/2, &pi;/2)</span></div>
+            <div class="frow"><span class="fname">Cancellation</span><span class="fx">sin(sin<sup>&minus;1</sup>x) = x &nbsp;|&nbsp; sin<sup>&minus;1</sup>(sin &theta;) = &theta; only if &theta; is in range</span></div>
+            <div class="frow"><span class="fname">General solutions</span><span class="fx">sin, cos, sec, csc: + 2&pi;k &nbsp;|&nbsp; tan, cot: + &pi;k</span></div>
+          </div>
+          <a class="fmore" href="trigonometry-reviewer.html#ch7">Open chapter →</a>
+        </article>
+
+        <article class="fcard">
+          <div class="fcard-head"><span class="fnum">8</span><h3>Exponential &amp; Logarithmic Functions</h3></div>
+          <div class="flist">
+            <div class="frow"><span class="fname">Definition</span><span class="fx">log<sub>b</sub> x = y &hArr; b<sup>y</sup> = x &nbsp;(x &gt; 0, b &gt; 0, b &ne; 1)</span></div>
+            <div class="frow"><span class="fname">Product &amp; quotient laws</span><span class="fx">log<sub>b</sub>(xy) = log<sub>b</sub>x + log<sub>b</sub>y &nbsp;|&nbsp; log<sub>b</sub><span class="frac"><span class="num">x</span><span class="den">y</span></span> = log<sub>b</sub>x &minus; log<sub>b</sub>y</span></div>
+            <div class="frow"><span class="fname">Power law</span><span class="fx">log<sub>b</sub>x<sup>n</sup> = n log<sub>b</sub>x</span></div>
+            <div class="frow"><span class="fname">Change of base</span><span class="fx">log<sub>b</sub>x = <span class="frac"><span class="num">log x</span><span class="den">log b</span></span> = <span class="frac"><span class="num">ln x</span><span class="den">ln b</span></span></span></div>
+            <div class="frow"><span class="fname">Inverses</span><span class="fx">b<sup>log<sub>b</sub>x</sup> = x &nbsp;|&nbsp; log<sub>b</sub>b<sup>x</sup> = x &nbsp;|&nbsp; log<sub>b</sub>b = 1, log<sub>b</sub>1 = 0</span></div>
+            <div class="frow"><span class="fname">Solving</span><span class="fx">b<sup>u</sup> = b<sup>v</sup> &rArr; u = v &nbsp;|&nbsp; growth/decay: A = A<sub>0</sub>b<sup>t</sup></span></div>
+          </div>
+          <a class="fmore" href="trigonometry-reviewer.html#ch8">Open chapter →</a>
+        </article>
+      </div>
+
+      <p class="fnote">Quick recall only — each lesson's full derivation, worked examples and practice are in the reviewer.</p>
+    </section>
+
     <aside class="deploy-note"><span aria-hidden="true">↗</span><div><strong>Ready to publish.</strong> This is a static HTML site—no build tools or server required. Upload the project files to a GitHub repository and enable GitHub Pages.</div></aside>
   </main>
   <footer>Made for focused review · Browse subjects, search topics, study at your pace.</footer>
@@ -62,6 +354,27 @@
       cards.forEach(function(card){var match=!query||card.dataset.search.includes(query);card.hidden=!match;if(match)visible++;});
       count.textContent=visible+' reviewer'+(visible===1?'':'s');
       empty.style.display=visible?'none':'block';
+    });
+
+    // Formula sheet tabs
+    var tabs=Array.prototype.slice.call(document.querySelectorAll('.tab'));
+    function selectTab(tab){
+      tabs.forEach(function(t){
+        var on=t===tab;
+        t.setAttribute('aria-selected',on?'true':'false');
+        t.tabIndex=on?0:-1;
+        document.getElementById(t.getAttribute('aria-controls')).hidden=!on;
+      });
+    }
+    tabs.forEach(function(tab,index){
+      tab.addEventListener('click',function(){selectTab(tab);});
+      tab.addEventListener('keydown',function(e){
+        if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;
+        e.preventDefault();
+        var next=tabs[(index+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];
+        selectTab(next);
+        next.focus();
+      });
     });
   })();
   </script>
